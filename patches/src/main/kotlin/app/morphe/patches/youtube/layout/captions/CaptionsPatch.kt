@@ -63,7 +63,6 @@ val captionsPatch = patch(
             }
         }
         if (is_21_15_or_greater) {
-            copyNekoCapAssResources()
             hookCommunityCaptionMenu()
             resourceXml("res/values/styles.xml").use { styles ->
                 styles.root.appendChild("style") {

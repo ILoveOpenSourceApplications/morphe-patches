@@ -1418,6 +1418,8 @@ internal object CaptionMenuItemRowFingerprint : Fingerprint(
             returnType = "V",
             location = MatchAfterImmediately()
         ),
+        // The row field is read again for the return, and the register of this is reused for it.
+        fieldAccess(opcode = Opcode.IGET_OBJECT, definingClass = "this", location = MatchAfterWithin(5)),
         opcode(Opcode.RETURN_OBJECT),
     )
 )

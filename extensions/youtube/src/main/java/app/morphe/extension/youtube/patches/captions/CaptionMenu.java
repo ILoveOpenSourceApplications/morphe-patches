@@ -69,6 +69,8 @@ public final class CaptionMenu {
 
     public interface WatchEntry {
         void patch_refreshCommunityCaptionEntry();
+
+        void patch_refreshCommunityCaptionRow();
     }
 
     private static WeakReference<WatchEntry> watchEntry = new WeakReference<>(null);

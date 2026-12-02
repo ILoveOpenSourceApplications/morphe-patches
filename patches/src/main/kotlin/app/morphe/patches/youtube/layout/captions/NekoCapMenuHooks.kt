@@ -110,22 +110,28 @@ internal fun hookCommunityCaptionMenu() {
         )
     }
 
-    // Update the summary of a reused row.
+    // Update the summary of a reused row. The method reuses the register of this for the row
+    // before it returns, so the update runs before the row field is read for the return.
     CaptionMenuItemRowFingerprint.let {
-        it.method.apply {
-            val setSummary = it.instructionMatches[1].methodReference
-            val returnIndex = it.instructionMatches.last().index
-            val row = getInstruction<OneRegisterInstruction>(returnIndex).registerA
-            val summary = if (row == 0) 1 else 0
-            addInstructionsAtControlFlowLabel(
-                returnIndex,
-                """
-                    iget-object v$summary, p0, $summaryField
-                    invoke-static { v$summary }, $EXTENSION_CLASS->communityMenuSummary(Ljava/lang/String;)Ljava/lang/String;
-                    move-result-object v$summary
-                    invoke-virtual { v$row, v$summary }, $setSummary
-                """
-            )
-        }
+        val setSummary = it.instructionMatches[1].methodReference
+        val rowField = it.instructionMatches[2].fieldReference
+        provider.addPatchInterface(
+            EXTENSION_ENTRY_INTERFACE,
+            "patch_refreshCommunityCaptionRow",
+            """
+                iget-object v0, p0, $rowField
+                if-eqz v0, :done
+                iget-object v1, p0, $summaryField
+                invoke-static { v1 }, $EXTENSION_CLASS->communityMenuSummary(Ljava/lang/String;)Ljava/lang/String;
+                move-result-object v1
+                invoke-virtual { v0, v1 }, $setSummary
+                :done
+                return-void
+            """
+        )
+        it.method.addInstructionsAtControlFlowLabel(
+            it.instructionMatches[2].index,
+            "invoke-interface/range { p0 .. p0 }, $EXTENSION_ENTRY_INTERFACE->patch_refreshCommunityCaptionRow()V"
+        )
     }
 }
