@@ -131,6 +131,55 @@ Sakatu AD to Android System WebView irekitzeko."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Bezero lehenetsia</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Erabili QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Erabili QuackJS yt-dlp-ejs-en (WebView) ordez deobfuskazioa egiteko</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScript motorraren scriptlet-ak</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"JavaScript kodea WebView-ren JavaScript motorrean (V8)ra executezatuko da, sehailariaren JavaScripta kargatu aurretik
+
+Motorrak behar duten bezeroen bideo-fluxuak soilik deobfuskatu egingo ditu"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Behan behinra executezatuko da JavaScript motorra hasi denean, scope globalean, sehailari buruzko JavaScripta kargatu aurretik
+// Akats bat erakutsiko da jakinarazpen batean. Berraktarazi aplikazioa aldaketa bat egin ondoren
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScript motorraren scriptlet-ak huts egin dute: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Webgunearen orrialdeko scriptlet-ak</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Web eta Mobile Web bezeroek streaming saioa lortzeko irekitzen duten webgune orrian exekutatzen den JavaScript kodea, orria kargatzen hasten denean
+
+Erro batzuek bezero hauen bideo streamak stopatu ditzake"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Behin exekutatzen da orrian, orria kargatzen hasten denean, orriaren playeraren aurretik
+// Erro bat jakinarazten da toast baten bidez. Berraktzak aplikazioa berrifiziatu
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Webgune orriaren scriptletak huts egin dute: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\'Android VR\' sarrera</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\'-k saio bakarra eta berezia eskatzen du. Sakatu hemen jarraitzeko</string>

@@ -131,6 +131,55 @@ Klepněte na OK pro otevření Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Výchozí klient</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Použít QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Pro deobfuskaci použít QuackJS místo yt-dlp-ejs (WebView)</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptlety JavaScript enginu</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Kód JavaScript spuštěný v JavaScript enginu WebView (V8) před načtením JavaScriptu přehrávače
+
+Engine provádí deobfuskaci videoproudů pouze u klientů, kteří ji vyžadují"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Spustí se jednou při startu JavaScript enginu, v globálním rozsahu, před načtením JavaScriptu přehrávače
+// Chyba se zobrazí v oznámení. Po změně aplikaci restartujte
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Scriptlety JavaScript enginu selhaly: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Skripty stránek webu</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScript kód spuštěný na stránce webu, kterou klienti Web a Mobile Web otevírají pro získání streamovací relace, když se stránka začíná načítat
+
+Chyba může zastavit videostreamy těchto klientů"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Spustí se jednou na každé stránce, když se stránka začíná načítat, před přehrávačem stránky
+// Chyba se zobrazí v oznámení. Po změně aplikaci restartujte
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Skriptlety stránky webu selhaly: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Přihlášení do \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\"Android VR\" vyžaduje samostatné přihlášení. Klepněte sem pro pokračování</string>

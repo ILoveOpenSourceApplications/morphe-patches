@@ -1067,10 +1067,10 @@ Fon rejimida ijro etilayotgan vaqtda ishlashini ta'minlash uchun YouTube Music'n
   <string name="morphe_music_discord_rpc_templates_category_title">Matn</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Sinxronizatsiya qilingan so\"zlarni silliq animatsiya qilish</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Har bir so\"z aytilganda uni yumshoq oqim, nur va biroz ko\"tarilish bilan ajratib ko\"rsatadi. Batareyani tejash yoki sekinroq qurilmalarda aniq to\"ldirish uchun o\"chiring</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Musicида кулиланг силоланг</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Musicдан сизок силолланнинг</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Musicдан топсмана топширинди</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify havolasi topilmadi</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Musicавикланда иккилинг</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Musicдан сизланфинг</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Musicдан топшилманинг топшилманди</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify, Apple Music yoki Deezer havolasi topilmadi</string>
 </resources>

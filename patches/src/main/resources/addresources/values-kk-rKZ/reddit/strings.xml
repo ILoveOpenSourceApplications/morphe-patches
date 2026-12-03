@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Шеттері толық дөңгелек</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Шеттері дөңгеленген</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Іздеу түймесі</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Іздеу — телефондарда навигациялық жолақтың жанындағы дөңгелек батырма. Оны жолақтың ішіне қою үшін «Навигациялық жолақты өңдеу» бөлімінде «Іздеуді» қосыңыз</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Іздеу — навигациялық жолақтың жанындағы немесе планшеттердегі бүйірлік панельдің астындағы дөңгелек батырма. Оны жолақтың ішіне қою үшін «Навигациялық жолақты өңдеу» бөлімінде «Іздеуді» қосыңыз</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Іздеу Басты беттің жоғарғы жағында орналасқан</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Іздеу</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Таңбаларды көрсету</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ жазбаны ашқанда ересектерге арналған мазмұн туралы ескертуді автоматты түрде қабылдайды. Reddit баптауларында ересектерге арналған мазмұн қосу қажет</string>
   <string name="morphe_remove_notification_dialog_title">Хабарлама ұсынысы диалогын жою</string>
   <string name="morphe_remove_notification_dialog_summary">Subreddit-ке кірген кезде хабарлама ұсынысы диалогын автоматты түрде жабады</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW мазмұнын біржола өшіру</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Барлық аккаунттар мен анонимді браузинг үшін NSFW мазмұнын және NSFW іздеу нәтижелерін өшіреді. Бұл әрекетті қайтару мүмкін емес</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Барлық аккаунттар мен анонимді браузинг үшін NSFW мазмұны және NSFW іздеу нәтижелері өшіріледі.
+
+Бұны қолданбада өшіру мүмкін емес. Тек қолданба деректерін тазалау арқылы қайтаруға болады."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW мазмұны біржола өшірілді</string>
+  <string name="morphe_nsfw_blocked_message">NSFW мазмұны біржола өшірілгендіктен, бұл мазмұн қолжетімсіз.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW ескерту диалогын жою</string>
   <string name="morphe_remove_nsfw_dialog_summary">Subreddit-ке кірген кезде NSFW контент ескертуін автоматты түрде қабылдайды</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (Негізгі)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Екінші)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (Үшінші)</string>
+  <string name="morphe_theme_wallpaper_title">Тұсқағаз түстерін қолдану</string>
+  <string name="morphe_theme_wallpaper_summary_off">Фондар мен акценттік түсті тұсқағазыңыздағы түстерге сәйкестендіріңіз</string>
+  <string name="morphe_theme_wallpaper_summary_on">Тақырып түстері тұсқағазыңызға сәйкес келеді</string>
+  <string name="morphe_theme_wallpaper_applied">Тақырып тұсқағаз түстеріне орнатылды</string>
+  <string name="morphe_theme_material_you_strength_title">Material You түсінің қарқындылығы</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Ашық</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Орташа</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Ашық-жарық</string>
   <string name="morphe_theme_entry_dark_pink">Қою қызғылт</string>
   <string name="morphe_theme_entry_dark_blue">Қою көк</string>
   <string name="morphe_theme_entry_dark_green">Қою жасыл</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Ашық қызғылт сары</string>
   <string name="morphe_theme_entry_light_red">Ашық қызыл</string>
   <string name="morphe_theme_accent_title">Акценттік түс</string>
+  <string name="morphe_theme_accent_summary">Сілтемелер, ерекшелеулер, дауыстар және толтырылған түймелер</string>
   <string name="morphe_theme_accent_color_title">Жеке accent түсі</string>
   <string name="morphe_theme_accent_color_summary">Сілтемелердің, ерекшелеулердің, дауыс беру қызғылт сары түсінің және толтырылған батырмалардың түсі</string>
-  <string name="morphe_theme_dark_title">Қараңғы тақырыптың фоны</string>
+  <string name="morphe_theme_dark_title">Қараңғы тақырып: негізгі фон</string>
+  <string name="morphe_theme_dark_summary">Ленталардың, жазбалардың және пікірлердің артында</string>
   <string name="morphe_theme_dark_color_title">Теңшелетін қою фон</string>
   <string name="morphe_theme_dark_color_summary">Қою тақырыптың фон түсі</string>
-  <string name="morphe_theme_dark_secondary_title">Қою тақырыптың қосалқы фоны</string>
+  <string name="morphe_theme_dark_secondary_title">Қараңғы тақырып: қораптар мен түймелер</string>
+  <string name="morphe_theme_dark_secondary_summary">Іздеу өрісі, түймелер, карталар және басқа көтерілген қораптар</string>
   <string name="morphe_theme_dark_secondary_color_title">Теңшелетін қою қосалқы фон</string>
   <string name="morphe_theme_dark_secondary_color_summary">Қою тақырыптың іздеу өрісі, батырмалары және көтерілген қораптары</string>
-  <string name="morphe_theme_light_title">Ашық тақырып фоны</string>
+  <string name="morphe_theme_light_title">Ашық тақырып: негізгі фон</string>
+  <string name="morphe_theme_light_summary">Та feeds, жазбалар және пікірлердің артында</string>
   <string name="morphe_theme_light_color_title">Теңшелетін ашық фон</string>
   <string name="morphe_theme_light_color_summary">Ашық тақырыптың фон түсі</string>
-  <string name="morphe_theme_light_secondary_title">Ашық тақырыптың қосалқы фоны</string>
+  <string name="morphe_theme_light_secondary_title">Жарық тақырып: қораптар мен түймелер</string>
+  <string name="morphe_theme_light_secondary_summary">Іздеу өрісі, түймелер, карталар және басқа көтерілген қораптар</string>
   <string name="morphe_theme_light_secondary_color_title">Теңшелетін ашық қосалқы фон</string>
   <string name="morphe_theme_light_secondary_color_summary">Жарық тақырыптың іздеу өрісі, батырмалары және көтерілген қораптары</string>
   <string name="morphe_theme_logo_title">Reddit логотипін бояңыз</string>

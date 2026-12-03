@@ -1068,10 +1068,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">テキスト</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">同期した単語をスムーズにアニメーションさせる</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">歌われるタイミングに合わせて、各単語をソフトなスイープ、グロー、およびわずかなリフトでハイライトします。バッテリーを節約する場合や、低スペックデバイスでシャープな塗りつぶしを希望する場合はオフにしてください</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Musicで再生</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Musicで検索中</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Musicで見つかりませんでした</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotifyリンクが見つかりません</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music で再生</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music を検索中</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Music で見つかりませんでした</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify、Apple Music、または Deezer のリンクが見つかりませんでした</string>
 </resources>

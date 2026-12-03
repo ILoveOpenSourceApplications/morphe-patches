@@ -131,6 +131,55 @@ Myndspilun gæti mistekist þar til Android System WebView er uppfært í nýjas
   <string name="morphe_spoof_video_streams_client_type_title">Sjálfgefinn biðlari</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Nota QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Nota QuackJS í stað yt-dlp-ejs (WebView) fyrir afdulun</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptletar JavaScript-vélunar</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"JavaScript-kóði sem keyrist í JavaScript-vélinni í WebView (V8), áður en JavaScript spilaraverisins er hlaðið
+
+Vélin afkóðar að sameiginlega vídeostrauma þeirra viðskiptavina sem það krefst"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Keyrist einu sinni þegar JavaScript-vélin byrjar, í almennum scope, áður en JavaScript spilaraverisins er hlaðið
+// Villa er sýnd í tilkynningu. Endurræktu appið eftir breytingu
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Scriptletar JavaScript-vélunar misbáðust: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Skriptar fyrir vefsíðusíður</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScript-kóði sem keyrist í vefsíðunni sem vef- og farsímavefnum opna til að fá streymisloftsessjan þegar síðan byrjar að hlaðast
+
+Villa getur stöðvað myndbandastreyminguna hjá þessum viðskiptavenum"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Keyrist einu sinni í hverri síðu, þegar síðan byrjar að hlaðast, fyrir spilara síðunnar
+// Villa er sýnd í tilkynningu. Endurræktu forritið eftir breytingu
+
+// Setja gildi áður en spilari síðunnar les það
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrapa falli síðunnar, svo sem netbeiðnum hennar
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Breyta gögnum sem síðan les
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Keyra kóða þegar síðan er hlaðin. console.error er sýnd í debug-skrá
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Skriptletar vefsíðu mistust: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Innskráning á \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' krefst sérstakrar innskráningar. Ýttu hér til að halda áfram</string>

@@ -131,6 +131,55 @@ Android System WebView’ni ochish uchun OK tugmasini bosing."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Standart mijoz</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">QuackJS dan foydalanish</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Deobfuskatsiya uchun yt-dlp-ejs (WebView) o\'rniga QuackJS dan foydalanish</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScript dvigatelining skriptletlari</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"WebView (V8) JavaScript dvigatelida, pleyer JavaScript-i yuklanishidan oldin ishlaydigan JavaScript kodi
+
+Dvigatel faqat buni talab qiladigan mijozlarning video oqimlarini deobfuskatsiya qiladi"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// JavaScript dvigateli ishga tushganida, global doirada, pleyer JavaScript-i yuklanishidan oldin bir marta ishlaydi
+// Xato bildirishnoma ko'rinishida ko'rsatiladi. O'zgartirish kiritgandan so'ng ilovani qayta ishga tushiring
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) => playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScript dvigateli skriptletlari ishlamadi: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Veb-sayt sahifasi skriptletlari</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Web va Mobil Web mijozlari striming sessiyasini olish uchun ochgan veb-sayt sahifasida, sahifa yuklanishni boshlaganda ishga tushadigan JavaScript kodi
+
+Xatolik ushbu mijozlarning video striminglarini to'xtatishi mumkin"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Har bir sahifada, sahifa yuklanishni boshlaganda, sahifa pleyeridan oldin bir marta ishga tushadi
+// Xatolik bildirishnoma ko'rinishida ko'rsatiladi. O'zgarishdan so'ng ilovani qayta ishga tushiring
+
+// Sahifa pleyeri uni o'qishidan oldin qiymatni belgilang
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Sahifa funksiyasini, masalan, uning tarmoq so'rovlarini o'rab oling
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Sahifa o'qiydigan ma'lumotlarni o'zgartiring
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Sahifa yuklangandan so'ng kodni ishga tushiring. console.error debug logida ko'rsatiladi
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Veb-sayt sahifasi skriptletlari ishlamadi: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\"Android VR\"ga kirish</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' alohida tizimga kirishni talab qiladi. Davom etish uchun bu yerni bosing</string>

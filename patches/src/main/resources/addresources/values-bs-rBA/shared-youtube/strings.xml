@@ -131,6 +131,55 @@ Dodirnite OK da otvorite Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Zadani klijent</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Koristi QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Koristi QuackJS umjesto yt-dlp-ejs (WebView) za deobfuskaciju</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptletovi JavaScript enginea</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"JavaScript kod koji se izvršava u JavaScript engineu WebView-a (V8), prije učitavanja JavaScript-a playera
+
+Engine deobfuskira samo video streamove klijenata kojima je to potrebno"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Izvršava se jednom kada JavaScript engine pokrene, u globalnom opsegu, prije učitavanja JavaScript-a playera
+// Greška se prikazuje u obavještenju. Ponovo pokrenite aplikaciju nakon izmjene
+
+// Promijenite kod playera prije nego što se koristi
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Definišite šta player čita sa stranice: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Omotajte ugrađenu funkciju, koju pozivaju player i skripte za deobfuskaciju
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Scriptletovi JavaScript enginea su neuspjeli: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Skriptleti web stranice</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScript kod koji se izvršava na web stranici koju Web i Mobile Web klijenti otvaraju kako bi dobili streaming sesiju, kada stranica počne sa učitavanjem
+
+Greška može zaustaviti video streamove ovih klijenata"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Pokreće se jednom na svakoj stranici, kada stranica počne sa učitavanjem, prije playera na stranici
+// Greška se prikazuje u obavještenju. Ponovo pokrenite aplikaciju nakon izmjene
+
+// Postavite vrijednost prije nego što player na stranici pročita istu
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Omotajte funkciju stranice, kao što su njeni mrežni zahtjevi
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Promijenite podatke koje stranica čita
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Pokrenite kod nakon što se stranica učita. console.error se prikazuje u debug dnevniku
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Scriptleti web stranice su neuspjeli: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Prijava za \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">Za \'Android VR\' je potrebna posebna prijava. Dodirnite ovdje da nastavite</string>

@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Ծայրերը լիովին կլոր են</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Ծայրերն ունեն կլորացված անկյուններ</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Որոնման կոճակ</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Որոնումն հեռախոսների վրա կողմնաբարի կողքի կլոր կոճակն է: Այն բարի մեջ տեղադրելու համար ավելացրեք «Որոնումը» «Խմբագրել կողմնաբարը» բաժնում</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Որոնումը կլոր կոճակ է նավիգացիոն վահանակի կողքին, կամ պլանշետների դեպքում՝ կողային վահանակի տակ: Այն վահանակի ներսում տեղադրելու համար ավելացրեք «Որոնումը» «Խմբագրել նավիգացիոն վահանակը» բաժնում</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Որոնումը գտնվում է Գլխավոր էջի վերևում</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Որոնում</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Ցուցադրել պիտակները</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Ավտոմատ կերպով ընդունում է հասուն բովանդակության զգուշացումը 18+ գրառումը բացելիս: Պահանջվում է, որ Reddit-ի կարգավորումներում միացված լինի հասուն բովանդակության հնարավորությունը</string>
   <string name="morphe_remove_notification_dialog_title">Հեռացնել ծանուցումների առաջարկի երկխոսությունը</string>
   <string name="morphe_remove_notification_dialog_summary">Ավտոմատ կերպով փակում է ծանուցման առաջարկի պատուհանը subreddit այցելելիս</string>
+  <string name="morphe_permanently_disable_nsfw_title">Մշտապես անջատել NSFW բովանդակությունը</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Անջատում է NSFW բովանդակությունը և NSFW որոնման արդյունքները բոլոր հաշիվների և անանուն շրջայցի համար: Սա հնարավոր չէ չեղարկել</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW բովանդակությունը և NSFW որոնման արդյունքները կանջատվեն բոլոր հաշիվների և անանուն շրջայցի համար:
+
+Սա հնարավոր չէ անջատել հավելվածի միջոցով: Միայն հավելվածի տվյալների մաքրումը կչեղարկի այն:"</string>
+  <string name="morphe_nsfw_blocked_title">NSFW բովանդակությունը մշտապես անջատված է</string>
+  <string name="morphe_nsfw_blocked_message">Այս բովանդակությունը հասանելի չէ, քանի որ NSFW բովանդակությունը մշտապես անջատված է:</string>
   <string name="morphe_remove_nsfw_dialog_title">Հեռացնել NSFW զգուշացման երկխոսությունը</string>
   <string name="morphe_remove_nsfw_dialog_summary">Ավտոմատ կերպով ընդունում է NSFW բովանդակության զգուշացումը subreddit այցելելիս</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (Հիմնական)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Երկրորդական)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (Երրորդական)</string>
+  <string name="morphe_theme_wallpaper_title">Օգտագործել պատկերասրահի գույները</string>
+  <string name="morphe_theme_wallpaper_summary_off">Սահմանեք ֆոնն ու շեշտադրվող գույնը՝ Ձեր պատկերասրահի գույներով</string>
+  <string name="morphe_theme_wallpaper_summary_on">Թեմայի գույները համապատասխանում են Ձեր պատկերասրահին</string>
+  <string name="morphe_theme_wallpaper_applied">Թեման սահմանված է Ձեր պատկերասրահի գույներով</string>
+  <string name="morphe_theme_material_you_strength_title">Material You գույների հագեցվածությունը</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Թեթև precipitation</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Միջին</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Վառ</string>
   <string name="morphe_theme_entry_dark_pink">Մուգ վարդագույն</string>
   <string name="morphe_theme_entry_dark_blue">Մուգ կապույտ</string>
   <string name="morphe_theme_entry_dark_green">Մուգ կանաչ</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Բաց նարնջագույն</string>
   <string name="morphe_theme_entry_light_red">Բաց կարմիր</string>
   <string name="morphe_theme_accent_title">Շեշտադրվող գույն</string>
+  <string name="morphe_theme_accent_summary">Հղումներ, ընդգծումներ, ձայներ և լրացված կոճակներ</string>
   <string name="morphe_theme_accent_color_title">Անհատական շեշտադրվող գույն</string>
   <string name="morphe_theme_accent_color_summary">Հղումների, ընդգծումների, դրական ձայների նարնջագույնի և լցված կոճակների գույնը</string>
-  <string name="morphe_theme_dark_title">Մութ թեմայի ֆոն</string>
+  <string name="morphe_theme_dark_title">Մութ թեմա. հիմնական ֆոն</string>
+  <string name="morphe_theme_dark_summary">Լիգների, գրառումների և մեկնաբանությունների հետևում</string>
   <string name="morphe_theme_dark_color_title">Անհատական մուգ ֆոն</string>
   <string name="morphe_theme_dark_color_summary">Մութ թեմայի ֆոնի գույնը</string>
-  <string name="morphe_theme_dark_secondary_title">Մուգ թեմայի երկրորդային ֆոնը</string>
+  <string name="morphe_theme_dark_secondary_title">Մութ թեմա. բնարկղներ և կոճակներ</string>
+  <string name="morphe_theme_dark_secondary_summary">Որոնման դաշտ, կոճակներ, քարտեր և այլ բարձրացված բնարկղներ</string>
   <string name="morphe_theme_dark_secondary_color_title">Անհատական մուգ երկրորդային ֆոն</string>
   <string name="morphe_theme_dark_secondary_color_summary">Մուգ թեմայի որոնման դաշտը, կոճակները և բարձրացված տիպակները</string>
-  <string name="morphe_theme_light_title">Լուսավոր թեմայի ֆոնը</string>
+  <string name="morphe_theme_light_title">Լուսավոր թեմա. հիմնական ֆոն</string>
+  <string name="morphe_theme_light_summary">Լիարժեք հոսքերի, գրառումների և մեկնաբանությունների հետևում</string>
   <string name="morphe_theme_light_color_title">Հատուկ լուսավոր ֆոն</string>
   <string name="morphe_theme_light_color_summary">Լուսավոր թեմայի ֆոնի գույնը</string>
-  <string name="morphe_theme_light_secondary_title">Լուսավոր թեմայի երկրորդային ֆոնը</string>
+  <string name="morphe_theme_light_secondary_title">Լուսավոր թեմա. շրջանակներ և կոճակներ</string>
+  <string name="morphe_theme_light_secondary_summary">Որոնման դաշտ, կոճակներ, քարտեր և այլ բարձրացված շրջանակներ</string>
   <string name="morphe_theme_light_secondary_color_title">Հատուկ լուսավոր երկրորդային ֆոն</string>
   <string name="morphe_theme_light_secondary_color_summary">Լուսավոր թեմայի որոնման դաշտը, կոճ conclusionները և բարձրացված վանդակները</string>
   <string name="morphe_theme_logo_title">Գունավորել Reddit-ի լոգոն</string>

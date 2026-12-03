@@ -131,6 +131,55 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_client_type_title">العميل الافتراضي</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">استخدام QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">استخدام QuackJS بدلًا من yt-dlp-ejs (WebView) لإزالة التشويش</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">برمجيات JavaScript engine الصغيره</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"كود JavaScript يتم تشغيله في محرك JavaScript الخاص بـ WebView (V8)، قبل تحميل JavaScript الخاص بالمشغل
+
+يقوم المحرك فقط بإزالة التعمية من تدفقات الفيديو للعملاء الذين يتطلب الأمر ذلك"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// يتم التشغيل مرة واحدة عند بدء محرك JavaScript، في النطاق العام، قبل تحميل JavaScript الخاص بالمشغل
+// يتم عرض الخطأ في إشعار. أعد تشغيل التطبيق بعد إجراء أي تغيير
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) => playerSetter(code.replace('text to find', 'new text'), hash);
+
+// حدد ما يقرأه المشغل من الصفحة: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// غلف دالة مدمجة، والتي يستدعيها المشغل ونصوص إلغاء التعمية
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">فشلت برمجيات JavaScript engine الصغيرة: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">سكربتات صفحات الموقع الإلكتروني</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"يتم تشغيل كود JavaScript في صفحة الموقع الإلكتروني التي يفتحها عملاء الويب والويب للهاتف المحمول للحصول على جلسة البث، عند بدء تحميل الصفحة
+
+يمكن أن يتسبب حدوث خطأ في إيقاف تدفقات الفيديو لهؤلاء العملاء"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// يتم التشغيل مرة واحدة في كل صفحة، عند بدء تحميل الصفحة، وقبل مشغل الصفحة
+// يتم عرض الخطأ في إشعار. أعد تشغيل التطبيق بعد إجراء أي تغيير
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">فشلت سكربتات صفحة الموقع الإلكتروني: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">تسجيل الدخول إلى \'Android VR\'</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">يتطلب \'Android VR\' تسجيل دخول منفصل. انقر هنا للمتابعة</string>

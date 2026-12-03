@@ -131,6 +131,55 @@ Android System WebView খুলিবলৈ OK টিপক।"</string>
   <string name="morphe_spoof_video_streams_client_type_title">ডিফল্ট ক্লায়েন্ট</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">QuackJS ব্যৱহাৰ কৰক</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Deobfuscation-ৰ বাবে yt-dlp-ejs (WebView)-ৰ পৰিৱৰ্তে QuackJS ব্যৱহাৰ কৰক</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScript ইঞ্জিন স্ক্ৰিপ্টলেটছ</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"প্লেয়াৰ JavaScript লোড হোৱাৰ আগতে WebView (V8) ৰ JavaScript ইঞ্জিনত চলি থকা JavaScript কোড
+
+ইঞ্জিনটোৱে কেৱল সেইবোৰ ক্লায়েন্টৰ ভিডিঅ' ষ্ট্ৰিমৰ অবফাসকেচন দূৰ কৰে যাৰ বাবে ইয়াৰ প্ৰয়োজন হয়"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// JavaScript ইঞ্জিনটো আৰম্ভ হোৱাৰ সময়ত এবাৰ গ্লোবেল স্কোপত চলে, প্লেয়াৰ JavaScript লোড হোৱাৰ আগতে
+// এটা টোষ্টত ভুলটো দেখুওৱা হয়। পৰিৱৰ্তনৰ পিছত এপটো পুনৰ আৰম্ভ কৰক
+
+// ব্যৱহাৰ কৰাৰ আগতে প্লেয়াৰৰ কোডটো সলনি কৰক
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// প্লেয়াৰে পেজৰ পৰা কি পঢ়িব তাৰ সংজ্ঞা দিয়ক: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// এটা বিল্ট-ইন ফাংচনক ৰ্যাপ কৰক, যাক প্লেয়াৰ আৰু ডিঅবফাসকেচন স্ক্ৰিপ্টসমূহে কল কৰে
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScript ইঞ্জিন স্ক্ৰিপ্টলেটছ বিফল হৈছে: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">ৱেবছাইট পৃষ্ঠাৰ স্ক্ৰিপ্টলেটছ</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Web আৰু Mobile Web ক্লাইয়েণ্টসমূহে ষ্ট্ৰিমিং ছেছনটো পাবলৈ যিটো ৱেবছাইট পেজ খোলা হয়, সেই পেজটো লোড হ'বলৈ আৰম্ভ হোৱাৰ সময়ত JavaScript কোডটো চলে
+
+এটা ত্ৰুটিয়ে এই ক্লাইয়েণ্টসমূহৰ ভিডিঅ' ষ্ট্ৰীম বন্ধ কৰি দিব পাৰে"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// প্ৰতিটো পেজত এবাৰ চলে, যেতিয়া পেজটো লোড হ'বলৈ আৰম্ভ হয়, পেজৰ প্লেয়াৰটোৰ আগতে
+// এটা ত্ৰুটি এটা toast-ত দেখুওৱা হয়। পৰিৱৰ্তনৰ পিছত এপটো পুনৰ আৰম্ভ কৰক
+
+// পেজৰ প্লেয়াৰটোৱে পঢ়াৰ আগতে এটা মান নিৰ্ধাৰণ কৰক
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// পেজৰ এটা ফাংচনক ৱৰ্যাপ কৰক, যেনে ইয়াৰ নেটৱৰ্ক ৰিকুৱেষ্টসমূহ
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// পেজে পঢ়া ডাটাটো সলনি কৰক
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// পেজটো লোড হোৱাৰ পিছত কোডটো চলাওক। console.error ডিবাগ লগ-ত দেখুওৱা হয়
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">ৱেবছাইট পেজ স্ক্ৰিপ্টলেটসমূহ বিফল হৈছে: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\'Android VR\' ছাইন ইন</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\'-ৰ বাবে এক পৃথক ছাইন-ইনৰ প্ৰয়োজন। আগবাঢ়িবলৈ ইয়াত টেপ কৰক</string>

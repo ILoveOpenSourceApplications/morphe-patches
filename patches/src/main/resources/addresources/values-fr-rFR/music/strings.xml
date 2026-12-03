@@ -1067,10 +1067,10 @@ Pour que cela continue de fonctionner lors de la lecture en arrière-plan, régl
   <string name="morphe_music_discord_rpc_templates_category_title">Texte</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Animer fluidement les mots synchronisés</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Met chaque mot en évidence avec un balayage doux, une lueur et un léger soulèvement lorsqu\'il est chanté. Désactivez pour économiser la batterie ou pour obtenir un remplissage net sur les appareils plus lents</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Lire sur YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Recherche sur YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Introuvable sur YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Aucun lien Spotify trouvé</string>
+  <string name="morphe_music_open_music_links_share_label">Lire sur YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Recherche sur YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Introuvable sur YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Aucun lien Spotify, Apple Music ou Deezer trouvé</string>
 </resources>

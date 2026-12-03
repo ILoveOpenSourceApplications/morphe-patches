@@ -1062,10 +1062,10 @@ SponsorBlock सेगमेंट रिकॉर्ड करने के ल
   <string name="morphe_music_discord_rpc_templates_category_title">टेक्स्ट</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">सिंक किए गए शब्दों को सुचारू रूप से एनिमेट करें</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">गाने के दौरान प्रत्येक शब्द को सॉफ्ट स्वीप, ग्लो और थोड़े लिफ्ट के साथ हाईलाइट करता है। बैटरी बचाने के लिए या धीमी डिवाइसों पर शार्प फिल के लिए इसे बंद करें</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Music पर चलाएं</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music पर खोजा जा रहा है</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Music पर नहीं मिला</string>
-  <string name="morphe_music_open_spotify_links_no_link">कोई Spotify लिंक नहीं मिला</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music पर चलाएं</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music पर खोजा जा रहा है</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Music पर नहीं मिला</string>
+  <string name="morphe_music_open_music_links_no_link">कोई Spotify, Apple Music या Deezer लिंक नहीं मिला</string>
 </resources>

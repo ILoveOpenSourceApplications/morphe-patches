@@ -1067,10 +1067,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">Текст</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Плавная анимация синхронизированных слов</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Подсвечивает каждое слово мягким переливом, сиянием и небольшим подъемом в момент исполнения. Выключите для экономии заряда батареи или для более резкого заполнения на медленных устройствах</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Воспроизвести в YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Поиск в YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Не найдено в YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Ссылка Spotify не найдена</string>
+  <string name="morphe_music_open_music_links_share_label">Воспроизвести в YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Поиск в YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Не найдено в YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Ссылки на Spotify, Apple Music или Deezer не найдены</string>
 </resources>

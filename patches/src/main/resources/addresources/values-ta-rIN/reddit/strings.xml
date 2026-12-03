@@ -159,7 +159,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">முனைகள் முழுமையாக வட்டமாக இருக்கும்</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">முனைகள் வட்டமான மூலைகளைக் கொண்டுள்ளன</string>
   <string name="morphe_glass_navigation_bar_search_button_title">தேடல் பொத்தான்</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">போன்களில் தேடல் என்பது நேவிகேஷன் பாரிற்கு அருகில் உள்ள ஒரு வட்ட வடிவ பொத்தானாகும். அதை பாரிற்குள் வைக்க, நேவிகேஷன் பாரை திருத்து என்பதில் தேடலைச் சேர்க்கவும்</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">தேடல் என்பது நேவிகேஷன் பாரிற்கு அருகில் உள்ள ஒரு வட்ட வடிவ பொத்தானாகும், அல்லது டேப்லெட்களில் சைடு ரயிலுக்கு கீழே இருக்கும். அதை பாரிற்குள் வைக்க, \'Edit navigation bar\'-இல் Search-ஐச் சேர்க்கவும்</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">தேடல் முகப்புப் பக்கத்தின் மேல்பகுதியில் உள்ளது</string>
   <string name="morphe_glass_navigation_bar_search_button_label">தேடல்</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">லேபிள்களைக் காட்டு</string>
@@ -345,6 +345,13 @@ Second \"item\" text"</string>
   <!-- layout.subredditdialog.removeSubRedditDialogPatch -->
   <string name="morphe_remove_mature_post_dialog_title">முதிர்ந்த பதிவை நீக்கு உரையாடல்</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ பதிவை திறக்கும்போது முதிர்ந்த உள்ளடக்க எச்சரிக்கையைத் தானாகவே ஏற்கிறது. இதற்கு Reddit அமைப்புகளில் முதிர்ந்த உள்ளடக்கத்தை இயக்க வேண்டும்</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW உள்ளடக்கத்தை நிரந்தரமாக முடக்கவும்</string>
+  <string name="morphe_permanently_disable_nsfw_summary">அனைத்து கணக்குகளுக்கும் மற்றும் அநாமதேய உலாவலுக்கும் NSFW உள்ளடக்கம் மற்றும் NSFW தேடல் முடிவுகளை முடக்குகிறது. இதை மாற்ற முடியாது</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"அனைத்து கணக்குகளுக்கும் மற்றும் அநாமதேய உலாவலுக்கும் NSFW உள்ளடக்கம் மற்றும் NSFW தேடல் முடிவுகள் முடக்கப்படும்.
+
+இதை செயலியினூடாக ஆஃப் செய்ய முடியாது. செயலி தரவை அழித்தால் மட்டுமே இதை மாற்ற முடியும்."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW உள்ளடக்கம் நிரந்தரமாக முடக்கப்பட்டுள்ளது</string>
+  <string name="morphe_nsfw_blocked_message">NSFW உள்ளடக்கம் நிரந்தரமாக முடக்கப்பட்டுள்ளதால், இந்த உள்ளடக்கத்தைப் பெற முடியாது.</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
   <string name="morphe_hide_suspension_banner_title">தற்காலிக இடைநிறுத்த பேனரை மறைக்கவும்</string>
   <string name="morphe_hide_suspension_banner_summary">உங்கள் கணக்கு இடைநிறுத்தப்பட்டிருந்தாலோ அல்லது தடை செய்யப்பட்டிருந்தாலோ, முகப்பு மற்றும் உள்பெட்டகத்தில் உள்ள பேனரை இது மறைக்கும். இடைநிறுத்தம் இன்னும் நடைமுறையில் இருக்கும்</string>
@@ -362,6 +369,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (முதன்மை)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (இரண்டாம் நிலை)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (மூன்றாம் நிலை)</string>
+  <string name="morphe_theme_wallpaper_title">வால்பேப்பர் வண்ணங்களைப் பயன்படுத்தவும்</string>
+  <string name="morphe_theme_wallpaper_summary_off">பின்னணிகள் மற்றும் உச்சக்கட்ட வண்ணத்தை உங்கள் வால்பேப்பரிலிருந்து வண்ணங்களாக அமைக்கவும்</string>
+  <string name="morphe_theme_wallpaper_summary_on">தீம் வண்ணங்கள் உங்கள் வால்பேப்பரைப் பின்பற்றும்</string>
+  <string name="morphe_theme_wallpaper_applied">தீம் உங்கள் வால்பேப்பர் வண்ணங்களுக்கு அமைக்கப்பட்டது</string>
+  <string name="morphe_theme_material_you_strength_title">Material You வண்ண வலிமை</string>
+  <string name="morphe_theme_material_you_strength_entry_light">லேசானது</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">நடுத்தரமானது</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">தீவிரமானது</string>
   <string name="morphe_theme_entry_dark_pink">இருண்ட இளஞ்சிவப்பு</string>
   <string name="morphe_theme_entry_dark_blue">தடித்த நீலம்</string>
   <string name="morphe_theme_entry_dark_green">தடித்த பச்சை</string>
@@ -375,18 +390,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">லேசான ஆரஞ்சு</string>
   <string name="morphe_theme_entry_light_red">லேசான சிவப்பு</string>
   <string name="morphe_theme_accent_title">Accent நிறம்</string>
+  <string name="morphe_theme_accent_summary">இணைப்புகள், சிறப்பம்சங்கள், விருப்பக்குறிப்புகள் மற்றும் நிரப்பப்பட்ட பொத்தான்கள்</string>
   <string name="morphe_theme_accent_color_title">தனிப்பயன் accent நிறம்</string>
   <string name="morphe_theme_accent_color_summary">இணைப்புகள், சிறப்பம்சங்கள், upvote ஆரஞ்சு மற்றும் நிரப்பப்பட்ட பொத்தான்களின் நிறம்</string>
-  <string name="morphe_theme_dark_title">இருண்ட தீம் பின்னணி</string>
+  <string name="morphe_theme_dark_title">இருண்ட தீம்: முதன்மைப் பின்னணி</string>
+  <string name="morphe_theme_dark_summary">ஃபீட்கள், பதிவுகள் மற்றும் கருத்துக்களுக்குப் பின்னால்</string>
   <string name="morphe_theme_dark_color_title">தனிப்பயன் இருண்ட பின்னணி</string>
   <string name="morphe_theme_dark_color_summary">இருண்ட தீமின் பின்னணி நிறம்</string>
-  <string name="morphe_theme_dark_secondary_title">இருண்ட தீம் இரண்டாம் நிலை பின்னணி</string>
+  <string name="morphe_theme_dark_secondary_title">இருண்ட தீம்: பெட்டிகள் மற்றும் பொத்தான்கள்</string>
+  <string name="morphe_theme_dark_secondary_summary">தேடல் புலம், பொத்தான்கள், கார்டுகள் மற்றும் பிற உயர்ந்த பெட்டிகள்</string>
   <string name="morphe_theme_dark_secondary_color_title">தனிப்பயன் இருண்ட இரண்டாம் நிலை பின்னணி</string>
   <string name="morphe_theme_dark_secondary_color_summary">இருண்ட தீமின் தேடல் புலம், பொத்தான்கள் மற்றும் உயர்த்தப்பட்ட பெட்டிகள்</string>
-  <string name="morphe_theme_light_title">வெளிர் தீம் பின்னணி</string>
+  <string name="morphe_theme_light_title">வெளிச்சமான தீம்: முதன்மைப் பின்னணி</string>
+  <string name="morphe_theme_light_summary">பீட்கள், பதிவுகள் மற்றும் கருத்துக்களுக்குப் பின்னால்</string>
   <string name="morphe_theme_light_color_title">தனிப்பயன் வெளிர் பின்னணி</string>
   <string name="morphe_theme_light_color_summary">வெளிர் தீமின் பின்னணி நிறம்</string>
-  <string name="morphe_theme_light_secondary_title">வெளிச்சமான தீம் இரண்டாம் நிலை பின்னணி</string>
+  <string name="morphe_theme_light_secondary_title">லைட் தீம்: பெட்டிகள் மற்றும் பொத்தான்கள்</string>
+  <string name="morphe_theme_light_secondary_summary">தேடல் புலம், பொத்தான்கள், கார்டுகள் மற்றும் பிற உயர்த்தப்பட்ட பெட்டிகள்</string>
   <string name="morphe_theme_light_secondary_color_title">தனிப்பயன் வெளிச்சமான இரண்டாம் நிலை பின்னணி</string>
   <string name="morphe_theme_light_secondary_color_summary">லைட் தீமின் தேடல் புலம், பொத்தான்கள் மற்றும் உயர்த்தப்பட்ட பெட்டிகள்</string>
   <string name="morphe_theme_logo_title">Reddit லோகோவிற்கு வண்ணம் தீட்டுங்கள்</string>

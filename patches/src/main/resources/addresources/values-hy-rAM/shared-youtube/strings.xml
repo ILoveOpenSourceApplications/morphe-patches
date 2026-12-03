@@ -131,6 +131,34 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_client_type_title">Լռելյայն հաճախորդ</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Օգտագործել QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Դեոբֆուսկացիայի համար օգտագործեք QuackJS-ը yt-dlp-ejs-ի (WebView) փոխարեն</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScript կոդ, որն աշխատում է վեբ-կայքի էջում, որը Web և Mobile Web հաճախորդները բացում են սթրիմինգային սեսիան ստանալու համար, երբ էջը սկսում է բեռնվել
+
+Սխալը կարող է կանգնեցնել այս հաճախորդների տեսանյութերի հոսքերը"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Աշխատում է մեկ անգամ յուրաքանչյուր էջում, երբ էջը սկսում է բեռնվել, նախքան էջի նվագարկիչը
+// Սխալը ցուցադրվում է ծանուցման (toast) միջոցով: Փոփոխությունից հետո վերագործարկեք հավելվածը
+
+// Սահմանեք արժեք նախքան էջի նվագարկիչը կկարդա այն
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Փաթեթավորեք էջի ֆունկցիան, օրինակ՝ դրա ցանցային հարցումները
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Փոխեք տվյալները, որոնք կարդում է էջը
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Աշխատեցրեք կոդը, երբ էջը բեռնված է: console.error-ը ցուցադրվում է debug լոգում
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Վեբ-կայքի էջի սկրիպտլեթները ձախողվեցին. %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Մուտք \'Android VR\'</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\'-ը պահանջում է առանձին մուտք: Շարունակելու համար հպեք այստեղ</string>

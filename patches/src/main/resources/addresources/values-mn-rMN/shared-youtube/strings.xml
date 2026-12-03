@@ -132,6 +132,55 @@ Android System WebView-ийг нээхийн тулд OK дээр дарна у�
   <string name="morphe_spoof_video_streams_client_type_title">Үндсэн клиент</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">QuackJS ашиглах</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Деобфускаци хийхэд yt-dlp-ejs (WebView)-ийн оронд QuackJS ашиглах</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScript engine-ий скриптлетүүд</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"WebView-ийн JavaScript engine (V8)-д тоглуулагчийн JavaScript ачаалагдахаас өмнө ажиллах JavaScript код
+
+Engine нь зөвхөн шаардлагатай клиентүүдийн видео урсгалыг деобфускаци хийнэ"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// JavaScript хөдөлгүүр эхлэхэд, глобал хүрээнд, тоглуулагчийн JavaScript ачаалагдахаас өмнө нэг удаа ажиллана
+// Алдааг мэдэгдлээр харуулна. Өөрчлөлтийн дараа аппликейшнийг дахин ачаална
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScript engine-ий скриптлетүүд амжилтгүй боллоо: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Вэб хуудасны скриптлэтүүд</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Веб болон Мобайл Веб клиентууд стриминг сесс авахын тулд нээдэг веб хуудсыг ачаалах явцад ажиллах JavaScript код
+
+Алдаа гарвал эдгээр клиентийн видео стрим зогсох可能性があります"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Хуудас ачаалах эхлэлд, тоглуулагчаас өмнө хуудас бүр дээр нэг удаа ажиллана
+// Алдааг мэдэгдлээр харуулна. Өөрчлөлтийн дараа апп-ыг дахин ачаална
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Веб хуудасны скриптлетүүд амжилтгүй боллоо: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\'Android VR\'-ээр нэвтрэх</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\'-т тусад нь нэвтрэх шаардлагатай. Үргэлжлүүлэхийн тулд энд дарна уу</string>

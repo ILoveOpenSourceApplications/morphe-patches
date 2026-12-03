@@ -131,6 +131,55 @@ YouTube Premium istifadəçisisinizsə, bu tənzimləmə tələb olunmaya bilər
   <string name="morphe_spoof_video_streams_client_type_title">İlkin qəbuledici</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">QuackJS İstifadə Et</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Deobfuscation üçün yt-dlp-ejs (WebView) əvəzinə QuackJS istifadə et</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScript mühərriki skriptletləri</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Player-in JavaScript faylı yüklənməzdən əvvəl WebView-in JavaScript mühərrikində (V8) işləyən JavaScript kodu
+
+Mühərrik yalnız buna ehtiyacı olan müştərilərin video axınlarını obfuskasiyadan təmizləyir"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// JavaScript mühərriki başladıqda, qlobal sahədə, player-in JavaScript faylı yüklənməzdən əvvəl bir dəfə işləyir
+// Xəta bildirişdə göstərilir. Dəyişiklikdən sonra tətbiqi yenidən başladın
+
+// Player-in kodu istifadə edilməzdən əvvəl onu dəyişdirin
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Player-in səhifədən nələri oxuduğunu təyin edin: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Player-in və obfuskasiyadan təmizləmə skriptlərinin çağırdığı daxili funksiyanı paketləyin
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScript mühərriki skriptletləri uğursuz oldu: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Veb-sayt səhifə skriptletləri</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Veb və Mobil Veb kliyentləri strim sessiyasını əldə etmək üçün açdıqları vebsayt səhifəsində, səhifə yüklənməyə başlayanda icra olunan JavaScript kodu
+
+Xəta bu kliyentlərin video axınlarını dayandıra bilər"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Səhifə yüklənməyə başlayanda, səhifənin pleyerindən əvvəl hər səhifədə bir dəfə icra olunur
+// Xəta bildirişdə göstərilir. Dəyişiklikdən sonra tətbiqi yenidən başladın
+
+// Səhifənin pleyeri onu oxumazdan əvvəl dəyər təyin edin
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Səhifənin funksiyasını, məsələn, şəbəkə sorğularını bükün
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Səhifənin oxuduğu məlumatları dəyişdirin
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Səhifə yükləndikdən sonra kodu icra edin. console.error sazlama loqunda göstərilir
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Vebsayt səhifəsi skriptletləri uğursuz oldu: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\'Android VR\' girişi</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' ayrıca giriş tələb edir. Davam etmək üçün buraya toxun</string>

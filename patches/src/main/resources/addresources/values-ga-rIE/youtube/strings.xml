@@ -33,11 +33,7 @@ Second \"item\" text"</string>
   <string name="morphe_ask_summarize_failed">Níorbh fhéidir Iarrtas a oscoinnt don fhíseán seo</string>
   <string name="morphe_ask_summarize_flyout_menu_title">Cuir an mhír Fiafraigh leis an roghchlár aníos</string>
   <string name="morphe_ask_summarize_flyout_menu_summary">Cuireann sé mír achoimrithe físe leis an roghchlár aníos sa bhfotha</string>
-  <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
-  <string name="morphe_ask_summarize_flyout_menu_user_dialog_message">"Teastaíonn cuntas sionta incomesa chun Fiafraigh a úsáid.
-
-Sna tíortha ina bhfuil Fiafraigh complementarity nach bhfuil ar fáil, taispeántar an achoimre agus na ceisteanna molta, ach ní féidir ceist a chloípeáil."</string>
-  <string name="morphe_ask_summarize_loading">Achoimre ar an bhfíseán...</string>
+  <string name="morphe_ask_summarize_loading">Ag achoimriú an fhíseáin...</string>
   <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
   <string name="morphe_ask_summarize_unavailable">Níl Ask ar fáil do do chuntas nó don tír ina bhfuil tú faoi láthair.</string>
   <!-- interaction.autoplay.autoplayControlPatch -->
@@ -310,8 +306,8 @@ Eolas: Seans nach n-oibreoidh sé ar shruthanna beo"</string>
   <string name="morphe_playlist_long_press_drag_summary">Tapáil agus coinnigh físeán i do sheinmliosta chun é a tharraingt go dtí suíomh nua</string>
   <string name="morphe_playlist_wide_drag_handles_title">Leathnaigh láimhseálacha tarraingthe an tseinnliosta</string>
   <string name="morphe_playlist_wide_drag_handles_summary">Tá sé níos éasca greim a fháil ar láimhseálacha tarraingthe an liosta seinm</string>
-  <string name="morphe_restore_old_playlist_button_title">Athchuir in oibriú an cnaipe liosta pleanála sean</string>
-  <string name="morphe_restore_old_playlist_button_summary">Osclaíonn an barra leis an bhfíseán chéad eile an liosta pleanála faoinseallair, in ionad an chnaippe cruinn</string>
+  <string name="morphe_restore_old_playlist_button_title">Cnaipe chun an seinmliosta sean a chur ar ais</string>
+  <string name="morphe_restore_old_playlist_button_summary">Osclaíonn an barra leis an gcéad fhíseán eile an seinmliosta faoin seinnteoir, in áit an chnaipe chruinn.</string>
   <!-- interaction.playlistpanel.playlistPanelButtonPatch -->
   <string name="morphe_playlist_panel_button_title">Taispeáin cnaipe Seinmliosta</string>
   <string name="morphe_playlist_panel_button_summary">Tapáil chun an painéal seinmliosta a oscailt. Ní thaispeántar é ach nuair a bhíonn seinmliosta á sheinm.</string>
@@ -522,8 +518,8 @@ Chun é seo a shocrú, cuir 'Spoof video streams' ar siúl agus athraigh an 'Cli
   <!-- 'Connect' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_connect_button_title">Folaigh an cnaipe Connect</string>
   <!-- 'Comments' should be translated using the same localized wording YouTube displays for the Comments button under a video. -->
-  <string name="morphe_hide_disabled_comments_button_title">Folaigh cnaipe Tráchtanna easpaite</string>
-  <string name="morphe_hide_disabled_comments_button_summary">Folaíonn sé an cnaipe Tráchtanna nach ndéanann tada, mar shampla i bhfíseáin nach féidir tráchtanna a dhéanamh orthu</string>
+  <string name="morphe_hide_disabled_comments_button_title">Folaigh an cnaipe Tráchtanna díchumasaithe</string>
+  <string name="morphe_hide_disabled_comments_button_summary">Folaíonn sé an cnaipe Tráchtanna nach ndéanann tada, amhail na físeáin nach féidir tráchtanna a bheith orthu</string>
   <!-- 'Download' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_download_button_title">Folaigh an cnaipe Íoslódála</string>
   <!-- 'Hype' should be translated using the same localized wording YouTube displays for the button.
@@ -630,8 +626,6 @@ Chun rochtain a fháil ar na Socruithe, cuir an cnaipe Socruithe ar chumas trí 
   <string name="morphe_auto_captions_style_entry_3">Taispeáin nuair nach bhfuil sé díbhalbhaigh</string>
   <string name="morphe_auto_captions_style_entry_4">Taispeáin nuair a bhíonn sé balbhaithe</string>
   <!-- layout.captions.autoTranslateCaptionsPatch -->
-  <string name="morphe_auto_translate_additional_languages_title">Teangacha breise don uath-aistriúchán</string>
-  <string name="morphe_auto_translate_additional_languages_summary">Cuireann sé tuilleadh teangacha leis an roghchlár uath-aistriúcháin</string>
   <!-- layout.captions.captionCookiesPatch -->
   <string name="morphe_caption_cookies_title">Fianáin fotheidil</string>
   <string name="morphe_caption_cookies_summary">Fianáin le socrú in iarratais API Téacs Amaithe (API Sonraí Fotheideal)</string>
@@ -660,19 +654,23 @@ Ní mór 'fianáin fotheidil' a sholáthar."</string>
   <string name="morphe_copy_transcript_summary">Cuireann sé cnaipe leis an bpainéal tras-scríbhinní a chóipeálann an tras-scríbhinn i dteanga na bhfo-theideal</string>
   <string name="morphe_copy_transcript_copied">Tras-scríbhinn cóipeáilte chuig an ghearrthaisce</string>
   <string name="morphe_copy_transcript_empty">Níl trascríbhinn ar fáil</string>
+  <string name="morphe_export_transcript_title">Sábháil an tras-scríbhinn</string>
+  <string name="morphe_export_transcript_saved">Sábháilte an tras-scríbhinn</string>
+  <string name="morphe_export_transcript_error">Níorbh fhéidir an tras-scríbhinn a shábháil</string>
   <string name="morphe_copy_transcript_error">Níorbh fhéidir an trainscripte a chóipeáil</string>
   <string name="morphe_copy_transcript_shorts_flyout_title">Taispeáin i roghchláir Shorts</string>
   <string name="morphe_copy_transcript_shorts_flyout_summary">Cuireann sé mír \"Cóipeáil trascríbhinn\" i roghchláir Shorts</string>
   <string name="morphe_copy_transcript_timestamps_title">Cuir stampaí ama san áireamh</string>
   <string name="morphe_copy_transcript_timestamps_summary">Tosaíonn gach líne de thras-scríbhinn chóipeáilte leis an am a bhaineann léi</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
-  <string name="morphe_preferred_caption_language_title">Teanga na bhfo-theideal is fearr leat</string>
-  <string name="morphe_preferred_caption_language_summary">Roghnaíonn teanga fotheidil go huathoibríoch do gach físeán</string>
   <string name="morphe_preferred_caption_language_entry_off">As</string>
   <!-- layout.captions.stableCaptionBlocksPatch -->
   <string name="morphe_caption_block_translation_failed">Níl aistriúcháin ar fáil do roinnt fotheideal. Á dtaispeáint: na fotheidil atá ar fáil.</string>
   <string name="morphe_caption_blocks_too_large">Ní fheileann an dá theanga fotheideal don seinnteoir seo. Á thaispeáint: an phríomhtheanga.</string>
   <string name="morphe_dual_captions_enabled_title">Fotheidil dhátheangacha</string>
+  <string name="morphe_caption_secondary_status_preparing">Ag ullmhú an dara teanga…</string>
+  <string name="morphe_caption_secondary_status_unavailable">Níl an dara teanga arcáite don chapaillte seo</string>
+  <string name="morphe_caption_secondary_status_retry">Níor féidir an dara teanga a lucháid. Ag iarraidh arís…</string>
   <string name="morphe_secondary_caption_language_title">Teanga fho-theidil thánaisteach</string>
   <string name="morphe_secondary_caption_language_summary">Taispeánann sé an dara teanga i bhfo-theidil, agus cuireann sé rogha chun fo-theidil dhátheangacha a chasadh air nó as leis an roghchlár fo-theideal.</string>
   <string name="morphe_stable_caption_blocks_title">Bloic cheannscríbhne chobhsaí</string>
@@ -791,8 +789,8 @@ I measc na n-athruithe tá:
   <!-- layout.feedrefresh.disableAutoFeedRefreshPatch -->
   <string name="morphe_disable_auto_feed_refresh_title">Díchumasaigh athnuachan uathoibríoch fothaí</string>
   <string name="morphe_disable_auto_feed_refresh_summary">Cuireann sé cosc ar athnuachan uathoibríoch fothaí tar éis dóibh dul as dáta.</string>
-  <string name="morphe_disable_home_button_feed_refresh_title">Díchumasaigh athnuachan fothaí cnaipe Baile</string>
-  <string name="morphe_disable_home_button_feed_refresh_summary">Cosnaíonn sé iomháireacht an fothaí Baile ó athnuachan nuair a bhailítear dhúbail cnaipe Baile. Scoileáiltear an fothú go dtí an barr amháin</string>
+  <string name="morphe_disable_home_button_feed_refresh_title">Díchumasaigh athnuachan an fhotha ar an gcnaipe Baile</string>
+  <string name="morphe_disable_home_button_feed_refresh_summary">Cuireann sé cosc ​​ar an bhfotha Baile athnuachan a dhéanamh nuair a dhéantar sconna faoi dhó ar an gcnaipe Baile. Ní dhéantar ach an fotha a scrollú go dtí an barr.</string>
   <!-- layout.feedviews.feedViewCountPatch -->
   <string name="morphe_feed_view_count_title">Taispeáin líon na n-amharc ar mhionsamhlacha</string>
   <string name="morphe_feed_view_count_summary">Taispeántar líon na n-amharc ar fhíseáin sa fhotha ag bun na láimhe clé dá mionsamhla, seachas faoin teideal. I gcás físeáin áirithe, ar nós iad siúd atá i seilfeanna, d’fhéadfadh sé nach dtaispeánfar líon na n-amharc.</string>
@@ -1018,8 +1016,8 @@ Socruithe → Athsheinm (nó Uathsheinm) → Uathsheinm an chéad fhíseán eile
   <string name="morphe_hide_posts_shelf_title">Folaigh seilf na bpost</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">Folaigh an cnaipe \'Store\'</string>
-  <string name="morphe_disable_comment_replies_collapse_title">Díchumasaigh comhghleasú freagraí</string>
-  <string name="morphe_disable_comment_replies_collapse_summary">Ní chruaigheann bualadh ar thrácht a replies ná n-osclaíonn sé iad ar a n-leathanach féin, agus ní ghníomhhaíonn bualadh ar fhreagra é a ghníomhhaíú</string>
+  <string name="morphe_disable_comment_replies_collapse_title">Díchumasaigh titim isteach na bhfreagraí</string>
+  <string name="morphe_disable_comment_replies_collapse_summary">Má dhéantar sconna ar thrácht, ní dhúntar na freagraí air, ná ní osclaítear iad ar leathanach dá gcuid féin; agus má dhéantar sconna ar fhreagra, ní ghiorraítear é.</string>
   <string name="morphe_hide_comments_by_members_header_title">Folaigh ceanntásc \'Tuairimí ó bhaill\'</string>
   <string name="morphe_hide_comments_carousel_title">Cumasaigh scagaire carúséil tráchtanna</string>
   <string name="morphe_hide_comments_carousel_summary">"• Cuir isteach eochairfhocal nó ainm iomlán (m.sh. Ask, Community, Hype, Listen)
@@ -1315,8 +1313,8 @@ Chun an roghchlár ‘Audio Track’ a thaispeáint, athraigh ‘Spoof video str
   <string name="morphe_open_channel_of_live_avatar_summary">Coscann sé seo an sruth beo ó oscailt nuair a thapaítear ar avatar an chainéil.</string>
   <!-- layout.miniplayer.miniplayerPatch -->
   <string name="morphe_miniplayer_screen_summary">Saincheap cuma agus iompar an seinnteora físe íoslaghdaithe</string>
-  <string name="morphe_miniplayer_disable_auto_move_on_scroll_title">Ditheasaigh gluaiseacht an miniplayer nuair a scroláltar 그것</string>
-  <string name="morphe_miniplayer_disable_auto_move_on_scroll_summary">Coimeádann sé an miniplayer ina shuíomh reatha agus tú ag scroláil 그것</string>
+  <string name="morphe_miniplayer_disable_auto_move_on_scroll_title">Díchumasaigh gluaiseacht an mhionimreora agus tú ag scrollú</string>
+  <string name="morphe_miniplayer_disable_auto_move_on_scroll_summary">Coinníonn sé an mionimreoir ina shuíomh reatha agus tú ag scrollú</string>
   <string name="morphe_miniplayer_disable_drag_and_drop_title">Díchumasaigh tarraing agus scaoil</string>
   <string name="morphe_miniplayer_disable_drag_and_drop_summary">Coscann sé an t-imreoir íoslaghdaithe a tharraingt chuig coirnéil éagsúla den scáileán.</string>
   <string name="morphe_miniplayer_disable_horizontal_drag_title">Díchumasaigh gotha tarraingthe cothrománach</string>
@@ -1339,8 +1337,8 @@ Chun an roghchlár ‘Audio Track’ a thaispeáint, athraigh ‘Spoof video str
   <string name="morphe_miniplayer_opacity_title">Trédhearcacht forleagan</string>
   <string name="morphe_miniplayer_restore_session_title">Lean ort ag breathnú ar an tosaithe</string>
   <string name="morphe_miniplayer_restore_session_summary">Sábhálann sé do sheinm agus do scuaine ar an ngléas seo, agus osclaíonn sé iad ar sos nuair a thosaíonn YouTube.</string>
-  <string name="morphe_miniplayer_snap_to_sides_title">Snapáil go dtí an taobh is gaire 그것</string>
-  <string name="morphe_miniplayer_snap_to_sides_summary">Coimeádann sé an miniplayer ag an ardú a raibh sé ina chodladh agus snapálann sé go dtí an imeall priceless nó ceannraigh, in ionad an cúinne is gaire 그것</string>
+  <string name="morphe_miniplayer_snap_to_sides_title">Greamaigh den taobh is gaire</string>
+  <string name="morphe_miniplayer_snap_to_sides_summary">Coinníonn sé an mionimreoir ag an airde inar scaoileadh é, agus greamaíonn sé den imeall clé nó den imeall deas amháin, seachas den chúinne is gaire.</string>
   <string name="morphe_miniplayer_swipe_up_expand_title">Leathnaigh le svaidhpeáil suas</string>
   <string name="morphe_miniplayer_swipe_up_expand_summary">Trí an miniimreoir a shleamhnú suas, leathnaítear an t-imreoir, seachas é a bhogadh go barr an scáileáin.</string>
   <string name="morphe_miniplayer_type_title">Cineál Mion seinnteoir</string>
@@ -2185,4 +2183,136 @@ Tapáil anseo chun OpenRouter.ai a oscailt."</string>
   <string name="morphe_tablet">Táibléad</string>
   <!-- 'Watch later' should be translated using the same localized wording YouTube displays for the playlist. -->
   <string name="morphe_watch_later">Féach níos déanaí</string>
+  <string name="morphe_community_captions_title">Cumasaigh fotheidil phobail</string>
+  <string name="morphe_community_captions_summary">Seol ID an fhíseáin YouTube reatha chuig NekoCap chun fotheidil phoiblí a aimsiú. Tarraingtear ábhar na fotheidil nuair a roghnaíonn tú rian amháin.</string>
+  <string name="morphe_community_captions_provider">NekoCap</string>
+  <string name="morphe_community_captions_track">%1$s · %2$s\n%3$s · %4$d ismeire</string>
+  <string name="morphe_community_captions_unknown_author">Aistritheoir anaithnid</string>
+  <string name="morphe_community_captions_verified">Fíoraithe</string>
+  <string name="morphe_community_captions_unverified">Gan fíorú</string>
+  <string name="morphe_community_captions_active">NekoCap · %1$s</string>
+  <string name="morphe_community_captions_selected">Roghnaithe · %1$s</string>
+  <string name="morphe_community_captions_no_video">Cuir treoirlínte pobail i bhfeidhm agus oscail físeán sa bhualaithe féachana.</string>
+  <string name="morphe_community_captions_no_tracks">Níl aon rian NekoCap ar fáil go henüz. Fan go mbeidh siad aimsithe agus déan iarracht arís.</string>
+  <string name="morphe_community_captions_off">Múch NekoCap</string>
+  <string name="morphe_community_captions_loading">Ag luchtú fo-teiriscí pobail…</string>
+  <string name="morphe_community_captions_raw_format">Úsáideann an rian NekoCap seo fomhála comhad fo-teiriscí nach bhfuil tacaíocht aige. Coinntear na fo-teiriscí reatha.</string>
+  <string name="morphe_community_captions_error">Ní raith fo-teiriscí pobail a luchtú. Coinntear na fo-teiriscí reatha.</string>
+  <string name="morphe_community_captions_ready">Fo-teiriscí pobail curtha in áit don fhíseán seo</string>
+  <string name="morphe_caption_known_audio_languages_title">Teangacha aitheanta</string>
+  <string name="morphe_caption_original_language">Teanga bhunaidh an fhíseáin</string>
+  <string name="morphe_caption_language_order_title">Teangacha is fearr leat</string>
+  <string name="morphe_caption_language_order_empty">Roghnaíonn YouTube an teanga</string>
+  <string name="morphe_caption_favorites_title">Teangacha biosphere</string>
+  <string name="morphe_caption_favorites_empty">Níl aon theanga biosphere ann</string>
+  <string name="morphe_caption_language_add">Cuir teanga leis</string>
+  <string name="morphe_caption_language_up">Bog suas</string>
+  <string name="morphe_caption_language_down">Bog síos</string>
+  <string name="morphe_caption_language_remove">Bain</string>
+  <string name="morphe_caption_language_separator">", "</string>
+  <string name="morphe_caption_translation_menu_title">Roghroinnt uatho-aistriúcháin</string>
+  <string name="morphe_caption_translation_menu_options">Roghanna an rogrhoinnte</string>
+  <string name="morphe_caption_translation_menu_recent">Taispeáin teangacha leisiúil</string>
+  <string name="morphe_caption_translation_menu_additional">Taispeáin tuilleadh teangacha</string>
+  <string name="morphe_caption_language_search">Cuardaigh teangacha</string>
+  <string name="morphe_caption_known_languages_empty">Níl aon theangacha aitheanta roghnaithe</string>
+  <string name="morphe_caption_language_app">Teanga an aip</string>
+  <string name="morphe_caption_language_selected">Teangacha roghnaithe</string>
+  <string name="morphe_caption_language_no_matches">Gan aon teangacha comhoiriúnacha</string>
+  <string name="morphe_caption_language_action">%1$s: %2$s</string>
+  <string name="morphe_caption_language_priority_hint">Úsáidtear do chéad theanga ar fáil.</string>
+  <string name="morphe_caption_language_available">Teangacha ar fáil</string>
+  <string name="morphe_caption_language_limit">Suas le %d teanga. Bain ceann amháin chun ceann eile a chur leis.</string>
+  <string name="morphe_caption_language_modes">Módaí teanga</string>
+  <string name="morphe_caption_language_priority_row">Tosaíocht %1$d, %2$s</string>
+  <string name="morphe_caption_reset_cc_title">Athshocraigh roghanna treoirlíní láimhe</string>
+  <string name="morphe_caption_reset_cc_summary">Dearmadh an roghna sábháilte \"on\" nó \"off\" agus filleadh ar an mód físealaíochta reatha</string>
+  <string name="morphe_caption_reset_watch_cc">Dearmadh roghna do fhíseáin</string>
+  <string name="morphe_caption_reset_shorts_cc">Dearmadh roghna do Shorts</string>
+  <string name="morphe_caption_visibility_reset_hint">Nuair a athraítear an mód, glanfar roghanna treoirlíní láimhe a cuimhnítear do fhíseáin agus do Shorts.</string>
+  <string name="morphe_caption_language_unsaved_title">Athruithe gan sábháil</string>
+  <string name="morphe_caption_language_unsaved_message">An teastaíonn uait filleadh gan do roghanna teanga a shábháil?</string>
+  <string name="morphe_caption_language_discard">Diúltáil na n-athruithe</string>
+  <string name="morphe_caption_known_picker_hint">Cuir na hacapta túisceacha uathoibrí i bhfolach nuair a bhíonn an fhuaim i dteanga a roghnaíonn tú anseo.</string>
+  <string name="morphe_caption_secondary_picker_hint">Roghnaigh an dara teanga subtitle. Le linn seinmhíre, oscail ménu Captions an pleigheora agus cuir na hacapta túisceacha Ailíngneacha ar siúl.</string>
+  <string name="morphe_caption_reset_cc_empty">Níl aon roghnaí hacapta túisceacha láimhe sábháilte</string>
+  <string name="morphe_caption_reset_watch_done">Úsáideann físeáin an mód current caption visibility</string>
+  <string name="morphe_caption_reset_shorts_done">Úsáideann Shorts an mód current caption visibility</string>
+  <string name="morphe_caption_secondary_menu_hint">Cuir na hacapta túisceacha Ailíngneacha ar siúl i ménu an pleigheora.</string>
+  <string name="morphe_caption_menu_favorites_summary">Ceanáin: %s</string>
+  <string name="morphe_caption_menu_recent_enabled">Teangacha leisiúla uasctha</string>
+  <string name="morphe_caption_menu_additional_enabled">Tuilleadh teangacha uasctha</string>
+  <string name="morphe_caption_menu_default">Roghroinnt dhíreach YouTube</string>
+  <string name="morphe_caption_appearance_editor_title">Saincheap na habestitneacha</string>
+  <string name="morphe_caption_width_title">Leithead</string>
+  <string name="morphe_caption_size_slider_title">Méid</string>
+  <string name="morphe_caption_position_slider_title">Suíomh</string>
+  <string name="morphe_caption_appearance_style">Stíl</string>
+  <string name="morphe_caption_appearance_back">Ar ais</string>
+  <string name="morphe_caption_appearance_layout">Leagan Amach</string>
+  <string name="morphe_caption_appearance_background">Cúlra</string>
+  <string name="morphe_caption_appearance_edge">Immeall</string>
+  <string name="morphe_caption_appearance_profile_single">Singil</string>
+  <string name="morphe_caption_appearance_profile_bilingual">Dátheangach</string>
+  <string name="morphe_caption_appearance_primary">Príomh</string>
+  <string name="morphe_caption_appearance_secondary">Secondaire</string>
+  <string name="morphe_caption_appearance_independent">Saincheap gach teanga</string>
+  <string name="morphe_caption_appearance_match_primary">Meall an príomh-abestitneacha</string>
+  <string name="morphe_caption_appearance_automatic_width">Leithead uathoibríoch</string>
+  <string name="morphe_caption_appearance_automatic_position">Suíomh uathoibríoch</string>
+  <string name="morphe_caption_appearance_gap">Spás idir teangacha (dp)</string>
+  <string name="morphe_caption_appearance_primary_below">Príomhthéacs thíos</string>
+  <string name="morphe_caption_appearance_primary_above">Príomhthéacs thuas</string>
+  <string name="morphe_caption_appearance_none">Dada</string>
+  <string name="morphe_caption_menu_appearance_title">Méid agus stíl</string>
+  <string name="morphe_caption_menu_appearance_summary">Déan méid, dathanna, agus stíl na gcaptaintuitive a chóiriú</string>
+  <string name="morphe_caption_appearance_editor_summary">Déan méid, dathanna, agus stíleanna dátheangach a chóiriú</string>
+  <string name="morphe_caption_appearance_default_opacity">Úsáid tréaspéantacht dhéifhalt</string>
+  <string name="morphe_caption_appearance_opacity">Teimhneacht</string>
+  <string name="morphe_caption_appearance_shared_layout">Leआउट comhroinnte</string>
+  <string name="morphe_caption_appearance_bottom">Bun</string>
+  <string name="morphe_caption_appearance_top">Barr</string>
+  <string name="morphe_caption_appearance_accessibility_override">Ssiceáilte ag socruithe caption Android.</string>
+  <string name="morphe_caption_appearance_auto_save">Sábháiltear mósait go huathoibríoch</string>
+  <string name="morphe_caption_appearance_reset_primary">Athshocraigh stíl phríomhách</string>
+  <string name="morphe_caption_appearance_reset_secondary">Athshocraigh stíl shecondárach</string>
+  <string name="morphe_caption_appearance_reset_bilingual">Athshocraigh próifíl bhileingualach iomlán</string>
+  <string name="morphe_caption_appearance_reset_single">Athshocraigh próifíl singil</string>
+  <string name="morphe_caption_appearance_reset_primary_detail">Athchuir an téacs phríomhách, an méid, cúlra líne agus default an imeall ar ais. Fanann socruithe comhroinnte agus an cur i léir shecondárach mar atá siad.</string>
+  <string name="morphe_caption_appearance_reset_secondary_detail">Athchuir an téacs shecondárach, an méid, cúlra líne agus default an imeall ar ais. Fanann socruithe comhroinnte agus an cur i léir phríomhách mar atá siad.</string>
+  <string name="morphe_caption_appearance_reset_profile_detail">Athchuir gach socruithe don phróifíl seo ar ais chuig a ndeafaulta.</string>
+  <string name="morphe_caption_appearance_shared_window">Cúlra fuinneaire (comhroinnte)</string>
+  <string name="morphe_caption_appearance_matches_primary">Meaitheann primary (%s)</string>
+  <string name="morphe_caption_appearance_matches_primary_style">Meaitheann stíl primary</string>
+  <string name="morphe_caption_appearance_edge_default_detail">Réamhshocrú (úsáid an imeall orianta)</string>
+  <string name="morphe_caption_appearance_font">Teaghlach fontaí</string>
+  <string name="morphe_caption_appearance_text_color">Dath téacs</string>
+  <string name="morphe_caption_appearance_text_opacity">Teimhneacht téacs</string>
+  <string name="morphe_caption_appearance_line_color">Dath cúlrra líne</string>
+  <string name="morphe_caption_appearance_line_opacity">Teimhneacht chúlra líne</string>
+  <string name="morphe_caption_appearance_window_color">Dath cúlbra fhuinneoige</string>
+  <string name="morphe_caption_appearance_window_opacity">Teimhneacht chúlra fhuinneoige</string>
+  <string name="morphe_caption_appearance_shadow">Éifeacht imeall</string>
+  <string name="morphe_caption_appearance_shadow_color">Dath imeall</string>
+  <string name="morphe_caption_appearance_outline">Imlíne</string>
+  <string name="morphe_caption_appearance_text_group">Téacs</string>
+  <string name="morphe_caption_appearance_line_group">Cúlra líne</string>
+  <string name="morphe_caption_appearance_window_group">Cúlra fuinneoige</string>
+  <string name="morphe_caption_appearance_inherit">Oidhreacht</string>
+  <string name="morphe_caption_appearance_default">Réamhshocrú</string>
+  <string name="morphe_caption_appearance_sans_serif">Gan uncinn</string>
+  <string name="morphe_caption_appearance_serif">Cinn</string>
+  <string name="morphe_caption_appearance_monospace">Monospais</string>
+  <string name="morphe_caption_appearance_condensed">Cóisithe</string>
+  <string name="morphe_caption_appearance_hard_shadow">Scáth crua</string>
+  <string name="morphe_caption_appearance_soft_shadow">Scáth bog</string>
+  <string name="morphe_caption_appearance_white">Bán</string>
+  <string name="morphe_caption_appearance_black">Dubh</string>
+  <string name="morphe_caption_appearance_yellow">Buí</string>
+  <string name="morphe_caption_appearance_cyan">Cián</string>
+  <string name="morphe_caption_appearance_green">Glas</string>
+  <string name="morphe_caption_appearance_red">Dearg</string>
+  <string name="morphe_caption_appearance_blue">Gorm</string>
+  <string name="morphe_caption_preview_primary">Tá an loch sosnach an maidin seo.</string>
+  <string name="morphe_caption_preview_secondary">Tá an loch socair an mhaidin seo.</string>
 </resources>

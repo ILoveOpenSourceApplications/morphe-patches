@@ -1067,10 +1067,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">Κείμενο</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Ομαλή animation συγχρονισμένων λέξεων</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Υπογραμμίζει κάθε λέξη με μια απαλή κίνηση, λάμψη και ελαφρά ανύψωση καθώς τραγουδιέται. Απενεργοποιήστε για εξοικονόμηση μπαταρίας ή για πιο απότομη γέμισμα σε πιο αργές συσκευές</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Αναπαραγωγή στο YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Αναζήτηση στο YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Δεν βρέθηκε στο YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Δεν βρέθηκε σύνδεσμος Spotify</string>
+  <string name="morphe_music_open_music_links_share_label">Αναπαραγωγή στο YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Αναζήτηση στο YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Δεν βρέθηκε στο YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Δεν βρέθηκε σύνδεσμος Spotify, Apple Music ή Deezer</string>
 </resources>

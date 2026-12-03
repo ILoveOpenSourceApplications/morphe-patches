@@ -131,6 +131,55 @@ Puudutage OK, et avada Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Vaikimisi klient</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Kasuta QuackJS-i</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Kasuta deobfuskatsiooni jaoks QuackJS-i asemel yt-dlp-ejs-i (WebView)</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScripti mootori skriptletid</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"JavaScripti kood, mis käivitatakse WebView'i (V8) JavaScripti mootoris enne mängija JavaScripti laadimist
+
+Mootor desobfusteerib ainult nende klientide videovoolid, kellel seda on vaja"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Käivitatakse üks kord JavaScripti mootori käivitamisel, globaalses ulatuses, enne mängija JavaScripti laadimist
+// Viga kuvatakse teavituses. Pärast muudatust käia rakendus uuesti käivitatud
+
+// Muutke mängija koodi enne selle kasutamist
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Määrake, mida mängija lehelt loeb: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Mähike sisseelektrooniline funktsioon, mida kutsuvad mängija ja desobfusteerimisskriptid
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScripti mootori skriptletid ebaõnnestusid: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Veebilehe lehe skriptid</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScripti kood, mida käivitatakse veebilehel, mille Web- ja Mobile Web-kliendid avavad voimingu seansi saamiseks, kui leht hakkab laadima
+
+Viga võib peatada nende klientide videovoimud"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Käivitatakse üks kord igas lehes, kui leht hakkab laadima, enne lehe mängijat
+// Viga kuvatakse teavituses. Pärast muutmist taaskäivitage rakendus
+
+// Määrake väärtus enne, kui lehe mängija seda loeb
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Mähige lehe funktsioon, näiteks selle võrgupäringud
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Muutke andmeid, mida leht loeb
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Käivitage kood pärast lehe laadimist. console.error kuvatakse debugi logis
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Veebilehe skriptletid ebaõnnestusid: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\"Android VR\" sisselogimine</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' nõuab eraldi sisselogimist. Jätkamiseks puudutage siin</string>

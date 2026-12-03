@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Les extrémités sont complètement rondes</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Les extrémités ont des coins arrondis</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Bouton de recherche</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Sur téléphone, la recherche est un bouton rond à côté de la barre de navigation. Pour la placer dans la barre, ajoutez \'Rechercher\' dans \'Modifier la barre de navigation\'</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">La recherche est un bouton rond à côté de la barre de navigation, ou sous le rail latéral sur les tablettes. Pour la placer dans la barre, ajoutez \"Rechercher\" dans \"Modifier la barre de navigation\"</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">La recherche se trouve en haut de \'Accueil\'</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Rechercher</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Afficher les libellés</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Accepte automatiquement l\'avertissement relatif au contenu sensible lors de l\'ouverture d\'un post réservée aux 18 ans et plus. Nécessite que contenu sensible soit activé dans les paramètres de Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Supprimer la boîte de dialogue de suggestion de notification</string>
   <string name="morphe_remove_notification_dialog_summary">Ferme automatiquement la boîte de dialogue de suggestion de notifications lors de la visite d\'un subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Désactiver définitivement le contenu NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Désactive le contenu NSFW et les résultats de recherche NSFW pour tous les comptes et la navigation anonyme. Cette action est irréversible</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Le contenu NSFW et les résultats de recherche NSFW seront désactivés pour tous les comptes et la navigation anonyme.
+
+Ceci ne peut pas être désactivé dans l'application. Seul l'effacement des données de l'application permet d'annuler cela."</string>
+  <string name="morphe_nsfw_blocked_title">Le contenu NSFW est définitivement désactivé</string>
+  <string name="morphe_nsfw_blocked_message">Ce contenu est indisponible car le contenu NSFW est définitivement désactivé.</string>
   <string name="morphe_remove_nsfw_dialog_title">Supprimer la boîte de dialogue d\'avertissement NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Accepte automatiquement l\'avertissement de contenu NSFW lors de la visite d\'un subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (Principal)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Secondaire)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (Tertiaire)</string>
+  <string name="morphe_theme_wallpaper_title">Utiliser les couleurs du fond d\'écran</string>
+  <string name="morphe_theme_wallpaper_summary_off">Définir les arrière-plans et la couleur d\'accentuation selon les couleurs de votre fond d\'écran</string>
+  <string name="morphe_theme_wallpaper_summary_on">Les couleurs du thème suivent votre fond d\'écran</string>
+  <string name="morphe_theme_wallpaper_applied">Thème défini selon les couleurs de votre fond d\'écran</string>
+  <string name="morphe_theme_material_you_strength_title">Intensité des couleurs Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Clair</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Moyen</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Vif</string>
   <string name="morphe_theme_entry_dark_pink">Rose foncé</string>
   <string name="morphe_theme_entry_dark_blue">Bleu foncé</string>
   <string name="morphe_theme_entry_dark_green">Vert foncé</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Orange clair</string>
   <string name="morphe_theme_entry_light_red">Rouge clair</string>
   <string name="morphe_theme_accent_title">Couleur d\'accentuation</string>
+  <string name="morphe_theme_accent_summary">Liens, surbrillances, votes positifs et boutons pleins</string>
   <string name="morphe_theme_accent_color_title">Couleur d\'accentuation personnalisée</string>
   <string name="morphe_theme_accent_color_summary">Couleur des liens, des temps forts, du bouton upvote orange et des boutons pleins</string>
-  <string name="morphe_theme_dark_title">Arrière-plan du thème sombre</string>
+  <string name="morphe_theme_dark_title">Thème sombre : arrière-plan principal</string>
+  <string name="morphe_theme_dark_summary">Derrière les flux, les publications et les commentaires</string>
   <string name="morphe_theme_dark_color_title">Arrière-plan sombre personnalisé</string>
   <string name="morphe_theme_dark_color_summary">Couleur d\'arrière-plan du thème sombre</string>
-  <string name="morphe_theme_dark_secondary_title">Arrière-plan secondaire du thème sombre</string>
+  <string name="morphe_theme_dark_secondary_title">Thème sombre : boîtes et boutons</string>
+  <string name="morphe_theme_dark_secondary_summary">Champ de recherche, boutons, cartes et autres boîtes en relief</string>
   <string name="morphe_theme_dark_secondary_color_title">Arrière-plan secondaire sombre personnalisé</string>
   <string name="morphe_theme_dark_secondary_color_summary">Champ de recherche, boutons et encadrés en relief du thème sombre</string>
-  <string name="morphe_theme_light_title">Arrière-plan du thème clair</string>
+  <string name="morphe_theme_light_title">Thème clair : arrière-plan principal</string>
+  <string name="morphe_theme_light_summary">Derrière les flux, les publications et les commentaires</string>
   <string name="morphe_theme_light_color_title">Arrière-plan clair personnalisé</string>
   <string name="morphe_theme_light_color_summary">Couleur d\'arrière-plan du thème clair</string>
-  <string name="morphe_theme_light_secondary_title">Arrière-plan secondaire du thème clair</string>
+  <string name="morphe_theme_light_secondary_title">Thème clair : boîtes et boutons</string>
+  <string name="morphe_theme_light_secondary_summary">Champ de recherche, boutons, cartes et autres boîtes en relief</string>
   <string name="morphe_theme_light_secondary_color_title">Arrière-plan clair secondaire personnalisé</string>
   <string name="morphe_theme_light_secondary_color_summary">Champ de recherche, boutons et encadrés en relief du thème clair</string>
   <string name="morphe_theme_logo_title">Colorer le logo Reddit</string>

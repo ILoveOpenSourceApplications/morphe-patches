@@ -131,6 +131,55 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_client_type_title">کلاینت پیش‌فرض</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">استفاده از QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">برای رفع کدگذاری، به‌جای yt-dlp-ejs (WebView) از QuackJS استفاده کنید</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">اسکریپلت‌های موتور جاوااسکریپت</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"کدهای جاوااسکریپت که در موتور جاوااسکریپت WebView (V8)، پیش از بارگذاری جاوااسکریپت پلیر اجرا می‌شوند
+
+این موتور تنها استریم‌های ویدئویی کلاینت‌هایی را که به آن نیاز دارند، رمزگشایی می‌کند"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// یک بار هنگام شروع موتور جاوااسکریپت، در محدوده global و پیش از بارگذاری جاوااسکریپت پلیر اجرا می‌شود
+// خطا در یک نوتیفیکیشن نمایش داده می‌شود. پس از هر تغییر، برنامه را مجدداً اجرا کنید
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) => playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">اسکریپلت‌های موتور جاوااسکریپت با خطا مواجه شدند: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">اسکریپلت‌های صفحه وب‌سایت</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"کد JavaScript در صفحه وب‌سایتی که کلاینت‌های وب و وب موبایل برای دریافت جلسه استریم باز می‌کنند، هنگام شروع بارگذاری صفحه اجرا می‌شود
+
+یک خطا می‌تواند استریم‌های ویدئویی این کلاینت‌ها را متوقف کند"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// در هر صفحه یک‌بار، هنگام شروع بارگذاری صفحه و پیش از پلیر صفحه اجرا می‌شود
+// یک خطا در قالب یک نوتیفیکیشن نمایش داده می‌شود. پس از هر تغییر، اپلیکیشن را مجدداً راه‌اندازی کنید
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">اسکریپتلت‌های صفحه وب‌سایت با خطا مواجه شدند: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">ورود به \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\"Android VR\" به یک ورود جداگانه نیاز دارد. برای ادامه اینجا را لمس کنید</string>

@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">پایان‌ها کاملاً گرد هستند</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">پایان‌ها دارای گوشه‌های گرد هستند</string>
   <string name="morphe_glass_navigation_bar_search_button_title">دکمهٔ جست‌وجو</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">جستجو در گوشی‌ها یک دکمه گرد در کنار نوار ناوبری است. برای قرار دادن آن داخل نوار، در بخش ویرایش نوار ناوبری، گزینه جستجو را اضافه کنید</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">جستجو یک دکمه گرد در کنار نوار ناوبری، یا در تبلت‌ها زیر ریل کناری است. برای قرار دادن آن داخل نوار، گزینه Search را در Edit navigation bar اضافه کنید</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">جست‌وجو در بالای صفحهٔ اصلی قرار دارد</string>
   <string name="morphe_glass_navigation_bar_search_button_label">جست‌وجو</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">نمایش برچسب‌ها</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">هنگام باز کردن پست‌های ۱۸+، هشدار محتوای بزرگسال را به‌طور خودکار می‌پذیرد. این قابلیت مستلزم فعال بودن محتوای بزرگسال در تنظیمات Reddit است</string>
   <string name="morphe_remove_notification_dialog_title">حذف گفت‌وگوی پیشنهاد اعلان</string>
   <string name="morphe_remove_notification_dialog_summary">هنگام بازدید از یک ساب‌ردیت، گفت‌وگوی پیشنهاد اعلان را به‌طور خودکار می‌بندد</string>
+  <string name="morphe_permanently_disable_nsfw_title">غیرفعال کردن دائمی محتوای NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">محتوای NSFW و نتایج جستجوی NSFW را برای تمامی حساب‌ها و مرور ناشناس غیرفعال می‌کند. این عملیات قابل بازگشت نیست</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"محتوای NSFW و نتایج جستجوی NSFW برای تمامی حساب‌ها و مرور ناشناس غیرفعال خواهند شد.
+
+این قابلیت را نمی‌توان در برنامه خاموش کرد. تنها با پاک کردن داده‌های برنامه، این تغییر بازگردان می‌شود."</string>
+  <string name="morphe_nsfw_blocked_title">محتوای NSFW به‌طور دائمی غیرفعال است</string>
+  <string name="morphe_nsfw_blocked_message">این محتوا در دسترس نیست زیرا محتوای NSFW به‌طور دائمی غیرفعال شده است.</string>
   <string name="morphe_remove_nsfw_dialog_title">حذف گفت‌وگوی هشدار NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">هنگام بازدید از یک ساب‌ردیت، هشدار محتوای NSFW را به‌طور خودکار می‌پذیرد</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (اصلی)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (ثانویه)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (ثالثیه)</string>
+  <string name="morphe_theme_wallpaper_title">استفاده از رنگ‌های والپیپر</string>
+  <string name="morphe_theme_wallpaper_summary_off">پس‌زمینه‌ها و رنگ تأکیدی را بر روی رنگ‌های والپیپر شما تنظیم کنید</string>
+  <string name="morphe_theme_wallpaper_summary_on">رنگ‌های تم از والپیپر شما پیروی می‌کنند</string>
+  <string name="morphe_theme_wallpaper_applied">تم بر روی رنگ‌های والپیپر شما تنظیم شده است</string>
+  <string name="morphe_theme_material_you_strength_title">شدت رنگ Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">روشن</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">متوسط</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">زنده</string>
   <string name="morphe_theme_entry_dark_pink">صورتی تیره</string>
   <string name="morphe_theme_entry_dark_blue">آبی تیره</string>
   <string name="morphe_theme_entry_dark_green">سبز تیره</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">نارنجی روشن</string>
   <string name="morphe_theme_entry_light_red">قرمز روشن</string>
   <string name="morphe_theme_accent_title">رنگ تأکیدی</string>
+  <string name="morphe_theme_accent_summary">لینک‌ها، هایلایت‌ها، رای‌های مثبت و دکمه‌های پُر</string>
   <string name="morphe_theme_accent_color_title">رنگ تأکیدی سفارشی</string>
   <string name="morphe_theme_accent_color_summary">رنگ لینک‌ها، هایلایت‌ها، نارنجیِ رای مثبت و دکمه‌های توپر</string>
-  <string name="morphe_theme_dark_title">پس‌زمینهٔ طرح تاریک</string>
+  <string name="morphe_theme_dark_title">طرح تاریک: پس‌زمینه اصلی</string>
+  <string name="morphe_theme_dark_summary">پشت فیدها، پست‌ها و نظرات</string>
   <string name="morphe_theme_dark_color_title">پس‌زمینهٔ تاریک سفارشی</string>
   <string name="morphe_theme_dark_color_summary">رنگ پس‌زمینهٔ طرح تاریک</string>
-  <string name="morphe_theme_dark_secondary_title">پس‌زمینهٔ ثانویهٔ طرح تاریک</string>
+  <string name="morphe_theme_dark_secondary_title">طرح تاریک: باکس‌ها و دکمه‌ها</string>
+  <string name="morphe_theme_dark_secondary_summary">فیلد جستجو، دکمه‌ها، کارت‌ها و سایر باکس‌های برجسته</string>
   <string name="morphe_theme_dark_secondary_color_title">پس‌زمینهٔ ثانویهٔ تاریک سفارشی</string>
   <string name="morphe_theme_dark_secondary_color_summary">فیلد جستجو، دکمه‌ها و باکس‌های برجسته در طرح تاریک</string>
-  <string name="morphe_theme_light_title">پس‌زمینهٔ طرح روشن</string>
+  <string name="morphe_theme_light_title">طرح روشن: پس‌زمینه اصلی</string>
+  <string name="morphe_theme_light_summary">پشت فیدها، پست‌ها و نظرات</string>
   <string name="morphe_theme_light_color_title">پس‌زمینهٔ روشن سفارشی</string>
   <string name="morphe_theme_light_color_summary">رنگ پس‌زمینهٔ طرح روشن</string>
-  <string name="morphe_theme_light_secondary_title">پس‌زمینهٔ ثانویهٔ طرح روشن</string>
+  <string name="morphe_theme_light_secondary_title">تم روشن: جعبه‌ها و دکمه‌ها</string>
+  <string name="morphe_theme_light_secondary_summary">فیلد جستجو، دکمه‌ها، کارت‌ها و سایر جعبه‌های برجسته</string>
   <string name="morphe_theme_light_secondary_color_title">پس‌زمینهٔ ثانویهٔ روشن سفارشی</string>
   <string name="morphe_theme_light_secondary_color_summary">فیلد جست‌وجو، دکمه‌ها و کادرهای برجسته‌ی تم روشن</string>
   <string name="morphe_theme_logo_title">رنگ‌آمیزی لوگوی Reddit</string>

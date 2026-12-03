@@ -1067,10 +1067,10 @@ SponsorBlock विभाग रेकॉर्ड करण्यासाठ�
   <string name="morphe_music_discord_rpc_templates_category_title">मजकूर</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">सिंक केलेले शब्द गुळगुळीतपणे अ‍ॅनिमेट करा</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">गाले असताना प्रत्येक शब्दाला सॉफ्ट स्वीप, ग्लो आणि थोड्या लिफ्टसह हायलाइट करते. बॅटरी वाचवण्यासाठी किंवा संथ उपकरणांवर शार्प फिलसाठी हे बंद करा</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Music वर प्ले करा</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music वर शोधत आहे</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Music वर आढळले नाही</string>
-  <string name="morphe_music_open_spotify_links_no_link">कोणतीही Spotify लिंक आढळली नाही</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music वर प्ले करा</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music वर शोधत आहे</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Music वर सापडले नाही</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify, Apple Music किंवा Deezer लिंक सापडली नाही</string>
 </resources>

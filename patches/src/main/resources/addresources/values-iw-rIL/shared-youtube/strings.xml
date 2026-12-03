@@ -131,6 +131,55 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_client_type_title">לקוח ברירת מחדל</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">השתמש ב-QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">השתמש ב-QuackJS במקום ב-yt-dlp-ejs (WebView) עבור ביטול ערפול</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">סקריפטלטים של מנוע JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"קוד JavaScript שרץ במנוע ה-JavaScript של WebView (V8), לפני טעינת ה-JavaScript של הנגן
+
+המנוע מבצע דה-אובפוסקציה רק לזרמי הווידאו של לקוחות שדורשים זאת"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// רץ פעם אחת כאשר מנוע ה-JavaScript מתחיל, בהיקף הגלובלי, לפני טעינת ה-JavaScript של הנגן
+// שגיאה מוצגת בהודעת toast. הפעל מחדש את האפליקציה לאחר שינוי
+
+// שינוי הקוד של הנגן לפני השימוש בו
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// הגדר מה הנגן קורא מהדף: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// עטיפת פונקציה מובנית, שהנגן וסקריפטים של דה-אובפוסקציה קוראים לה
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">הסקריפטלטים של מנוע JavaScript נכשלו: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">סקריפטים של דפי אתר</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"קוד JavaScript שרץ בדף האתר שבו לקוחות Web ו-Mobile Web פותחים כדי לקבל את הפעלת הזרמת הווידאו, כאשר הדף מתחיל להיטען
+
+שגיאה עלולה להפסיק את הזרמות הווידאו של לקוחות אלה"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// רץ פעם אחת בכל דף, כאשר הדף מתחיל להיטען, לפני נגן הדף
+// שגיאה מוצגת בהודעת toast. הפעל מחדש את האפליקציה לאחר שינוי
+
+// הגדר ערך לפני שנגן הדף קורא אותו
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// עטוף פונקציה של הדף, כגון בקשות הרשת שלו
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// שנה את הנתונים שהדף קורא
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// הרץ קוד ברגע שהדף נטען. console.error מוצג ביומן הניפוי
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">סקריפטים של דף אתר נכשלו: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">כניסה ל-Android VR</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\"Android VR\" דורש כניסה נפרדת. הקש כאן כדי להמשיך</string>

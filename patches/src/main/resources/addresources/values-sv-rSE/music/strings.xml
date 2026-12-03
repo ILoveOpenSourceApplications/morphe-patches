@@ -1062,10 +1062,10 @@ För att det ska fortsätta fungera under uppspelning i bakgrunden, ställ in ba
   <string name="morphe_music_discord_rpc_templates_category_title">Text</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Animera synkroniserade ord mjukt</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Markerar varje ord med en mjuk svepning, glöd och ett lätt lyft när det sjungs. Stäng av för att spara batteri eller för en skarpare fyllning på långsammare enheter</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Spela på YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Söker på YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Hittades inte på YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Ingen Spotify-länk hittades</string>
+  <string name="morphe_music_open_music_links_share_label">Spela på YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Söker i YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Hittades inte på YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Ingen länk till Spotify, Apple Music eller Deezer hittades</string>
 </resources>

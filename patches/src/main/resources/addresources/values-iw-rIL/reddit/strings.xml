@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">הקצוות עגולים לחלוטין</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">לקצוות יש פינות מעוגלות</string>
   <string name="morphe_glass_navigation_bar_search_button_title">כפתור חיפוש</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">חיפוש הוא כפתור עגול לצד סרגל הניווט בטלפונים. כדי להכניס אותו לתוך הסרגל, הוסיפו את \"חיפוש\" ב\"עריכת סרגל ניווט\"</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">החיפוש הוא כפתור עגול לצד סרגל הניווט, או מתחת לסרגל הצד בטאבלטים. כדי להכניס אותו לתוך הסרגל, הוסף את \"חיפוש\" ב\"עריכת סרגל ניווט\"</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">החיפוש נמצא בחלק העליון של דף הבית</string>
   <string name="morphe_glass_navigation_bar_search_button_label">חיפוש</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">הצג תוויות</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">מאשר באופן אוטומטי את אזהרת התוכן למבוגרים בעת פתיחת פוסט 18+. דורש שהתוכן למבוגרים יהיה מאופשר בהגדרות Reddit</string>
   <string name="morphe_remove_notification_dialog_title">הסרת חלון ההצעה של התראות</string>
   <string name="morphe_remove_notification_dialog_summary">סוגר אוטומטית את תיבת ההצעה להפעלת התראות בעת ביקור בתת-רדיט</string>
+  <string name="morphe_permanently_disable_nsfw_title">השבתה קבועה של תוכן NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">משבית תוכן NSFW ותוצאות חיפוש NSFW עבור כל החשבונות וגלישה אנונימית. לא ניתן לבטל פעולה זו</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"תוכן NSFW ותוצאות חיפוש NSFW יושבתו עבור כל החשבונות וגלישה אנונימית.
+
+לא ניתן לבטל זאת בתוך האפליקציה. רק ניקוי נתוני האפליקציה יבטל זאת."</string>
+  <string name="morphe_nsfw_blocked_title">תוכן NSFW הושבת לצמיתות</string>
+  <string name="morphe_nsfw_blocked_message">תוכן זה אינו זמין מכיוון שתוכן NSFW הושבת לצמיתות.</string>
   <string name="morphe_remove_nsfw_dialog_title">הסרת חלון האזהרה NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">מקבל אוטומטית את אזהרת התוכן NSFW בעת ביקור בתת-רדיט</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (ראשי)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (משני)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (שלישוני)</string>
+  <string name="morphe_theme_wallpaper_title">השתמש בצבעי רקע</string>
+  <string name="morphe_theme_wallpaper_summary_off">הגדר את הרקעים ואת צבע הדגש לצבעים מהרקע שלך</string>
+  <string name="morphe_theme_wallpaper_summary_on">צבעי הנושא עוקבים אחר הרקע שלך</string>
+  <string name="morphe_theme_wallpaper_applied">הנושא מוגדר לפי צבעי הרקע שלך</string>
+  <string name="morphe_theme_material_you_strength_title">עוצמת צבע Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">בהיר</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">בינוני</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">עז</string>
   <string name="morphe_theme_entry_dark_pink">ורוד כהה</string>
   <string name="morphe_theme_entry_dark_blue">כחול כהה</string>
   <string name="morphe_theme_entry_dark_green">ירוק כהה</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">כתום בהיר</string>
   <string name="morphe_theme_entry_light_red">אדום בהיר</string>
   <string name="morphe_theme_accent_title">צבע הדגשה</string>
+  <string name="morphe_theme_accent_summary">קישורים, הדגשות, הצבעות חיוביות וכפתורים מלאים</string>
   <string name="morphe_theme_accent_color_title">צבע הדגשה מותאם אישית</string>
   <string name="morphe_theme_accent_color_summary">צבע של קישורים, הדגשות, הכתום של ההצבעה למעלה וכפתורים מלאים</string>
-  <string name="morphe_theme_dark_title">רקע ערכת נושא כהה</string>
+  <string name="morphe_theme_dark_title">ערכת נושא כהה: רקע ראשי</string>
+  <string name="morphe_theme_dark_summary">מאחורי פידים, פוסטים ותגובות</string>
   <string name="morphe_theme_dark_color_title">רקע כהה מותאם אישית</string>
   <string name="morphe_theme_dark_color_summary">צבע הרקע של הנושא הכהה</string>
-  <string name="morphe_theme_dark_secondary_title">רקע משני של ערכת נושא כהה</string>
+  <string name="morphe_theme_dark_secondary_title">ערכת נושא כהה: תיבות וכפתורים</string>
+  <string name="morphe_theme_dark_secondary_summary">שדה חיפוש, כפתורים, כרטיסים ותיבות בולטות אחרות</string>
   <string name="morphe_theme_dark_secondary_color_title">רקע כהה משני מותאם אישית</string>
   <string name="morphe_theme_dark_secondary_color_summary">שדה חיפוש, כפתורים ותיבות בולטות של ערכת הנושא הכהה</string>
-  <string name="morphe_theme_light_title">רקע של נושא בהיר</string>
+  <string name="morphe_theme_light_title">ערכת נושא בהירה: רקע ראשי</string>
+  <string name="morphe_theme_light_summary">מאחורי פידים, פוסטים ותגובות</string>
   <string name="morphe_theme_light_color_title">רקע בהיר מותאם אישית</string>
   <string name="morphe_theme_light_color_summary">צבע הרקע של הנושא הבהיר</string>
-  <string name="morphe_theme_light_secondary_title">רקע משני של ערכת נושא בהירה</string>
+  <string name="morphe_theme_light_secondary_title">ערכת נושא בהירה: תיבות וכפתורים</string>
+  <string name="morphe_theme_light_secondary_summary">שדה חיפוש, כפתורים, כרטיסיות ותיבות בולטות אחרות</string>
   <string name="morphe_theme_light_secondary_color_title">רקע בהיר משני מותאם אישית</string>
   <string name="morphe_theme_light_secondary_color_summary">שדה החיפוש, כפתורים ותיבות בולטות של ערכת הנושא הבהירה</string>
   <string name="morphe_theme_logo_title">צביעת לוגו Reddit</string>

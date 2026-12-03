@@ -1067,10 +1067,10 @@ Crossfade-ті қосу бұл параметрлерді сіз үшін өзг
   <string name="morphe_music_discord_rpc_templates_category_title">Мәтін</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Синхрондалған сөздерді бірқалыпты анимациялау</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Әр сөз айтылған кезде оны жұмсақ жылжу, жарқырау және сәл көтерілу арқылы ерекшелейді. Батареяны үнемдеу үшін немесе баяу құрылғыларда анық толтыру үшін өшіріңіз</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Music-та ойнату</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music-тен іздеу</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Music-тен табылмады</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify сілтемесі табылмады</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music-те ойнату</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music-тен іздеуде</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Music-тен табылмады</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify, Apple Music немесе Deezer сілтемелері табылмады</string>
 </resources>

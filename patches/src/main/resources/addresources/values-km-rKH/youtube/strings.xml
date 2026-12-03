@@ -21,7 +21,6 @@ Second \"item\" text"</string>
   <!-- 'Summarize the video' should be translated using the same localized wording YouTube displays for the suggestion of the Ask panel. -->
   <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
   <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
-  <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
   <!-- interaction.autoplay.autoplayControlPatch -->
   <!-- interaction.cast.castingPatch -->
   <!-- interaction.channelsearch.channelSearchPatch -->
@@ -262,4 +261,5 @@ Second \"item\" text"</string>
   <!-- %s is dollar cost, e.g., $0.10 per 100 hours -->
   <!-- Shared YouTube strings -->
   <!-- 'Watch later' should be translated using the same localized wording YouTube displays for the playlist. -->
+  <string name="morphe_caption_appearance_none">ឥតមាន</string>
 </resources>

@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Канцы цалкам закругленыя</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Канцы маюць закругленыя куты</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Кнопка пошуку</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Пошук — гэта круглая кнопка побач з панэллю навігацыі на тэлефонах. Каб размясціць яе ўнутры панэлі, дадайце «Пошук» у раздзеле «Рэдагаваць панэль навігацыі»</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Поиск прадстаўляе сабой круглую кнопку побач з панэллю навігацыі або пад бакавой панэллю на планшетах. Каб размясціць яе ўнутры панэлі, дадайце \"Поиск\" у раздзеле \"Рэдагаваць панэль навігацыі\"</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Пошук знаходзіцца ў верхняй частцы галоўнай старонкі</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Пошук</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Паказаць подпісы</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Аўтаматычна прымае папярэджанне пра кантэнт для дарослых пры адкрыцці паста 18+. Патрабуе ўключаэння кантэнту для дарослых у наладах Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Выдаліць дыялогавае акно з прапановай паведамленняў</string>
   <string name="morphe_remove_notification_dialog_summary">Аўтаматычна закрывае дыялогавае акно з прапановай паведамленняў пры наведванні ў сабрэдыт</string>
+  <string name="morphe_permanently_disable_nsfw_title">Назаўсёжды адключыць кантэнт NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Адключае кантэнт NSFW і вынікі пошуку NSFW для ўсіх уліхавак і анонімнага прагляда. Гэта нельга скасаваць</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Кантэнт NSFW і вынікі пошуку NSFW будуць адключаны для ўсіх уліхавак і анонімнага прагляда.
+
+Гэта нельга адключыць у праграме. Скасаваць гэта можна толькі ачысціўшы даныя праграмы."</string>
+  <string name="morphe_nsfw_blocked_title">Кантэнт NSFW назаўсёжды адключаны</string>
+  <string name="morphe_nsfw_blocked_message">Гэты кантэнт недаступны, паколькі кантэнт NSFW назаўсёжды адключаны.</string>
   <string name="morphe_remove_nsfw_dialog_title">Выдаліць дыялогавае акно з папярэджаннем NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Аўтаматычна прымае папярэджанне аб кантэнце NSFW пры наведванні ў сабрэдыт</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (асноўны)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (другасны)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (трэці)</string>
+  <string name="morphe_theme_wallpaper_title">Выкарыстоўваць колеры шпалер</string>
+  <string name="morphe_theme_wallpaper_summary_off">Усталяваць фоны і акцэнтны колер адпаведна колерам вашых шпалер</string>
+  <string name="morphe_theme_wallpaper_summary_on">Колеры тэмы адпавядаюць вашым шпалерам</string>
+  <string name="morphe_theme_wallpaper_applied">Тэма ўсталявана па колерах вашых шпалер</string>
+  <string name="morphe_theme_material_you_strength_title">Інтэнсіўнасць колеру Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Светлы</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Срэдняя</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Яркая</string>
   <string name="morphe_theme_entry_dark_pink">Цірвы рожавы</string>
   <string name="morphe_theme_entry_dark_blue">Цірвы сіні</string>
   <string name="morphe_theme_entry_dark_green">Цірвы зялёны</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Святлы памаранчавы</string>
   <string name="morphe_theme_entry_light_red">Святла-чырвоны</string>
   <string name="morphe_theme_accent_title">Акцэнтны колер</string>
+  <string name="morphe_theme_accent_summary">Спасылкі, падсвечкі, галасы «за» і запоўнены кнопкі</string>
   <string name="morphe_theme_accent_color_title">Свой акцэнтны колер</string>
   <string name="morphe_theme_accent_color_summary">Колер спасылак, падсветкі, аранжавага колеру галасавання \"за\" і запоўненых кнопак</string>
-  <string name="morphe_theme_dark_title">Фон цёмнай тэмы</string>
+  <string name="morphe_theme_dark_title">Цёмная тэма: асноўны фон</string>
+  <string name="morphe_theme_dark_summary">За стрычкамі навін, пастамі і каментарамі</string>
   <string name="morphe_theme_dark_color_title">Свой цёмны фон</string>
   <string name="morphe_theme_dark_color_summary">Колер фона цёмнай тэмы</string>
-  <string name="morphe_theme_dark_secondary_title">Другіны фон цёмнай тэмы</string>
+  <string name="morphe_theme_dark_secondary_title">Цёмная тэма: поля і кнопкі</string>
+  <string name="morphe_theme_dark_secondary_summary">Поле пошуку, кнопкі, карткі і іншыя прыпаднятыя поля</string>
   <string name="morphe_theme_dark_secondary_color_title">Уласны другіны фон цёмнай тэмы</string>
   <string name="morphe_theme_dark_secondary_color_summary">Поле пошуку, кнопкі і прыпасаваныя поля цёмнай тэмы</string>
-  <string name="morphe_theme_light_title">Фон светлай тэмы</string>
+  <string name="morphe_theme_light_title">Святлая тэма: асноўны фон</string>
+  <string name="morphe_theme_light_summary">За стужкамі, пастамі і каментарамі</string>
   <string name="morphe_theme_light_color_title">Свой светлы фон</string>
   <string name="morphe_theme_light_color_summary">Колер фона светлай тэмы</string>
-  <string name="morphe_theme_light_secondary_title">Другіны фон светлай тэмы</string>
+  <string name="morphe_theme_light_secondary_title">Святлая тэма: поля і кнопкі</string>
+  <string name="morphe_theme_light_secondary_summary">Поле пошуку, кнопкі, карткі і іншыя выступуючыя поля</string>
   <string name="morphe_theme_light_secondary_color_title">Уласны другіны фон светлай тэмы</string>
   <string name="morphe_theme_light_secondary_color_summary">Поле пошуку, кнопкі і выпуклыя поля светлай тэмы</string>
   <string name="morphe_theme_logo_title">Абравіце лагатып Reddit у колер</string>

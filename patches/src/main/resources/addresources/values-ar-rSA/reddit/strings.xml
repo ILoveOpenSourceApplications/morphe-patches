@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">الأطراف مستديرة بالكامل</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">الأطراف ذات زوايا مستديرة</string>
   <string name="morphe_glass_navigation_bar_search_button_title">زر البحث</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">البحث عبارة عن زر دائري بجوار شريط التنقل في الهواتف. لوضعه داخل الشريط، أضف \"البحث\" في \"تعديل شريط التنقل\"</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">البحث عبارة عن زر دائري بجوار شريط التنقل، أو أسفل السكة الجانبية في الأجهزة اللوحية. لوضعه داخل الشريط، أضف \"البحث\" في \"تعديل شريط التنقل\"</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">يوجد البحث في أعلى الصفحة الرئيسية</string>
   <string name="morphe_glass_navigation_bar_search_button_label">البحث</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">إظهار التسميات</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">يقبل تحذير المحتوى المخصص للبالغين تلقائيًا عند فتح منشور +18. يتطلب تفعيل المحتوى المخصص للبالغين في إعدادات Reddit</string>
   <string name="morphe_remove_notification_dialog_title">إزالة مربع حوار اقتراح الإشعارات</string>
   <string name="morphe_remove_notification_dialog_summary">يقوم بإخفاء حوار اقتراح الإشعار تلقائيًا عند زيارة subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">تعطيل محتوى NSFW نهائيًا</string>
+  <string name="morphe_permanently_disable_nsfw_summary">تعطيل محتوى NSFW ونتائج بحث NSFW لجميع الحسابات والتصفح المجهول. لا يمكن التراجع عن هذا الإجراء</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"سيتم تعطيل محتوى NSFW ونتائج بحث NSFW لجميع الحسابات والتصفح المجهول.
+
+لا يمكن إيقاف هذا الخيار من داخل التطبيق. مسح بيانات التطبيق هو الطريقة الوحيدة للتراجع عن ذلك."</string>
+  <string name="morphe_nsfw_blocked_title">محتوى NSFW معطل نهائيًا</string>
+  <string name="morphe_nsfw_blocked_message">هذا المحتوى غير متاح لأن محتوى NSFW معطل نهائيًا.</string>
   <string name="morphe_remove_nsfw_dialog_title">إزالة مربع حوار تحذير NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">يقبل تلقائيًا تحذير المحتوى غير اللائق (NSFW) عند زيارة subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (أساسي)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Secondary)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (ثالثي)</string>
+  <string name="morphe_theme_wallpaper_title">استخدام ألوان خلفية الشاشة</string>
+  <string name="morphe_theme_wallpaper_summary_off">تعيين الخلفيات ولون التمييز ليكونوا من ألوان خلفية الشاشة الخاصة بك</string>
+  <string name="morphe_theme_wallpaper_summary_on">ألوان المظهر تتبع خلفية الشاشة الخاصة بك</string>
+  <string name="morphe_theme_wallpaper_applied">تم تعيين المظهر وفقًا لألوان خلفية الشاشة الخاصة بك</string>
+  <string name="morphe_theme_material_you_strength_title">قوة لون Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">فاتح</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">متوسط</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">زاهٍ</string>
   <string name="morphe_theme_entry_dark_pink">وردي داكن</string>
   <string name="morphe_theme_entry_dark_blue">أزرق داكن</string>
   <string name="morphe_theme_entry_dark_green">أخضر داكن</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">برتقالي فاتح</string>
   <string name="morphe_theme_entry_light_red">أحمر فاتح</string>
   <string name="morphe_theme_accent_title">لون التمييز</string>
+  <string name="morphe_theme_accent_summary">الروابط، والعناصر المميزة، والتصويتات الإيجابية، والأزرار المعبأة</string>
   <string name="morphe_theme_accent_color_title">لون تمييز مخصص</string>
   <string name="morphe_theme_accent_color_summary">لون الروابط وعناصر التمييز واللون البرتقالي للتصويت الإيجابي والأزرار الممتلئة</string>
-  <string name="morphe_theme_dark_title">خلفية المظهر الداكن</string>
+  <string name="morphe_theme_dark_title">المظهر الداكن: الخلفية الرئيسية</string>
+  <string name="morphe_theme_dark_summary">خلف موجزات المحتوى والمنشورات والتعليقات</string>
   <string name="morphe_theme_dark_color_title">خلفية داكنة مخصصة</string>
   <string name="morphe_theme_dark_color_summary">لون الخلفية للمظهر المظلم</string>
-  <string name="morphe_theme_dark_secondary_title">خلفية المظهر الداكن الثانوية</string>
+  <string name="morphe_theme_dark_secondary_title">المظهر الداكن: المربعات والأزرار</string>
+  <string name="morphe_theme_dark_secondary_summary">حقل البحث، والأزرار، والبطاقات، والمربعات البارزة الأخرى</string>
   <string name="morphe_theme_dark_secondary_color_title">خلفية داكنة ثانوية مخصصة</string>
   <string name="morphe_theme_dark_secondary_color_summary">حقل البحث والأزرار والمربعات البارزة في المظهر الداكن</string>
-  <string name="morphe_theme_light_title">خلفية المظهر الفاتح</string>
+  <string name="morphe_theme_light_title">المظهر الفاتح: الخلفية الرئيسية</string>
+  <string name="morphe_theme_light_summary">خلف الخلاصات والمنشورات والتعليقات</string>
   <string name="morphe_theme_light_color_title">خلفية فاتحة مخصصة</string>
   <string name="morphe_theme_light_color_summary">لون الخلفية للمظهر الفاتح</string>
-  <string name="morphe_theme_light_secondary_title">خلفية المظهر الفاتح الثانوية</string>
+  <string name="morphe_theme_light_secondary_title">المظهر الفاتح: المربعات والأزرار</string>
+  <string name="morphe_theme_light_secondary_summary">حقل البحث والأزرار والبطاقات والمربعات المرتفعة الأخرى</string>
   <string name="morphe_theme_light_secondary_color_title">خلفية فاتحة ثانوية مخصصة</string>
   <string name="morphe_theme_light_secondary_color_summary">حقل البحث والأزرار والصناديق البارزة في المظهر الفاتح</string>
   <string name="morphe_theme_logo_title">تلوين شعار Reddit</string>

@@ -1067,10 +1067,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">文本</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">平滑地动画同步词汇</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">在演唱时，通过柔和的扫掠、发光和轻微提升来突出显示每个单词。关闭此项以节省电量，或在低端设备上使用清晰的填充效果</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">在 YouTube Music 上播放</string>
-  <string name="morphe_music_open_spotify_links_searching">正在搜索 YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">在 YouTube Music 上未找到</string>
-  <string name="morphe_music_open_spotify_links_no_link">未找到 Spotify 链接</string>
+  <string name="morphe_music_open_music_links_share_label">在 YouTube Music 上播放</string>
+  <string name="morphe_music_open_music_links_searching">正在搜索 YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">在 YouTube Music 上未找到</string>
+  <string name="morphe_music_open_music_links_no_link">未找到 Spotify、Apple Music 或 Deezer 链接</string>
 </resources>

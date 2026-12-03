@@ -1067,10 +1067,10 @@ Ili kuendelea kufanya kazi wakati wa uchezaji wa nyuma, weka matumizi ya betri y
   <string name="morphe_music_discord_rpc_templates_category_title">Maandishi</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Animate maneno yaliyosawazishwa kwa ulaini</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Huangazia kila neno kwa mswaki laini, mng\'ao, na kuinuliwa kidogo linapoimbwa. Zima ili kuokoa betri au kwa ujazishaji mkali kwenye vifaa vya polepole</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Cheza kwenye YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Inatafuta kwenye YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Haikupatikana kwenye YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Hakuna kiungo cha Spotify kilichopatikana</string>
+  <string name="morphe_music_open_music_links_share_label">Cheza kwenye YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Inatafuta kwenye YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Haipatikani kwenye YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Hakuna kiungo cha Spotify, Apple Music au Deezer kilichopatikana</string>
 </resources>

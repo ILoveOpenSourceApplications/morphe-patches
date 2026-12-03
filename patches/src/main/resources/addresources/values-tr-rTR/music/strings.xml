@@ -1067,10 +1067,10 @@ Arka planda oynatma sırasında çalışmaya devam etmesi için YouTube Music'in
   <string name="morphe_music_discord_rpc_templates_category_title">Metin</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Senkronize edilen kelimeleri pürüzsüzce hareketlendir</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Söylendiği sırada her kelimeyi yumuşak bir geçiş, parlama ve hafif bir yükselme ile vurgular. Pil tasarrufu yapmak veya daha yavaş cihazlarda keskin bir dolgu sağlamak için kapatın</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Music\'te oynat</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music\'te aranıyor</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Music\'te bulunamadı</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify bağlantısı bulunamadı</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music\'te oynat</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music\'te aranıyor</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Music\'te bulunamadı</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify, Apple Music veya Deezer bağlantısı bulunamadı</string>
 </resources>

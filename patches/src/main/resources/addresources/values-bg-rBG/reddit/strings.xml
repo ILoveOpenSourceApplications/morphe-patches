@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Краищата са напълно закръглени</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Краищата имат закръглени ъгли</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Бутон „Търсене“</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Търсенето е кръгъл бутон до навигационната лента при телефоните. За да го поставите вътре в лентата, добавете Търсене в Редактиране на навигационната лента</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Търсенето е кръгъл бутон до навигационната лента или под страничната лента при таблетите. За да го поставите вътре в лентата, добавете Търсене в Редактиране на навигационната лента</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Търсенето е в горната част на Начало</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Търсене</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Показване на етикети</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Автоматично приема предупреждението за съдържание за възрастни при отваряне на публикация 18+. Изисква съдържанието за възрастни да бъде разрешено в настройките на Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Премахване на диалоговия прозорец за предложения за известия</string>
   <string name="morphe_remove_notification_dialog_summary">Автоматично затваря диалоговия прозорец за предложение за известие при посещение на подреддит</string>
+  <string name="morphe_permanently_disable_nsfw_title">Постоянно деактивирай NSFW съдържание</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Деактивира NSFW съдържанието и резултатите от NSFW търсене за всички акаунти и анонимно разглеждане. Това действие не може да бъде отменено</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW съдържанието и резултатите от NSFW търсене ще бъдат деактивирани за всички акаунти и анонимно разглеждане.
+
+Това не може да бъде изключено от приложението. Единствено изчистването на данните на приложението отменя това действие."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW съдържанието е постоянно деактивирано</string>
+  <string name="morphe_nsfw_blocked_message">Това съдържание е недостъпно, тъй като NSFW съдържанието е постоянно деактивирано.</string>
   <string name="morphe_remove_nsfw_dialog_title">Премахване на диалоговия прозорец за NSFW предупреждение</string>
   <string name="morphe_remove_nsfw_dialog_summary">Автоматично приема предупреждението за NSFW съдържание при посещение на подреддит</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (Основен)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Вторичен)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (Третичен)</string>
+  <string name="morphe_theme_wallpaper_title">Използване на цветове от тапета</string>
+  <string name="morphe_theme_wallpaper_summary_off">Задайте фоновете и акцентния цвят с цветове от вашия тапет</string>
+  <string name="morphe_theme_wallpaper_summary_on">Цветовете на темата следват вашия тапет</string>
+  <string name="morphe_theme_wallpaper_applied">Темата е настроена според цветовете на вашия тапет</string>
+  <string name="morphe_theme_material_you_strength_title">Интензитет на цветовете на Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Светла</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Средно</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Ярко</string>
   <string name="morphe_theme_entry_dark_pink">Тъмно розово</string>
   <string name="morphe_theme_entry_dark_blue">Тъмно синьо</string>
   <string name="morphe_theme_entry_dark_green">Тъмно зелено</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Светлооранжев</string>
   <string name="morphe_theme_entry_light_red">Светлочервен</string>
   <string name="morphe_theme_accent_title">Акцентен цвят</string>
+  <string name="morphe_theme_accent_summary">Връзки, подчертавания, гласове „за“ и запълнени бутони</string>
   <string name="morphe_theme_accent_color_title">Персонализиран акцентен цвят</string>
   <string name="morphe_theme_accent_color_summary">Цвят на връзките, подчертаванията, оранжевото за гласуване „нагоре“ и запълнените бутони</string>
-  <string name="morphe_theme_dark_title">Фон на тъмна тема</string>
+  <string name="morphe_theme_dark_title">Тъмна тема: основен фон</string>
+  <string name="morphe_theme_dark_summary">Зад фидовете, публикациите и коментарите</string>
   <string name="morphe_theme_dark_color_title">Персонализиран тъмен фон</string>
   <string name="morphe_theme_dark_color_summary">Цвят на фона на тъмната тема</string>
-  <string name="morphe_theme_dark_secondary_title">Вторичен фон на тъмна тема</string>
+  <string name="morphe_theme_dark_secondary_title">Тъмна тема: полета и бутони</string>
+  <string name="morphe_theme_dark_secondary_summary">Поле за търсене, бутони, карти и други изпъкнали полета</string>
   <string name="morphe_theme_dark_secondary_color_title">Персонализиран тъмен вторичен фон</string>
   <string name="morphe_theme_dark_secondary_color_summary">Поле за търсене, бутони и изпъкнали полета на тъмната тема</string>
-  <string name="morphe_theme_light_title">Фон на светлата тема</string>
+  <string name="morphe_theme_light_title">Светла тема: основен фон</string>
+  <string name="morphe_theme_light_summary">Зад фидовете, публикациите и коментарите</string>
   <string name="morphe_theme_light_color_title">Персонализиран светъл фон</string>
   <string name="morphe_theme_light_color_summary">Цвят на фона на светлата тема</string>
-  <string name="morphe_theme_light_secondary_title">Вторичен фон на светла тема</string>
+  <string name="morphe_theme_light_secondary_title">Светла тема: полета и бутоните</string>
+  <string name="morphe_theme_light_secondary_summary">Поле за търсене, бутони, карти и други релефни полета</string>
   <string name="morphe_theme_light_secondary_color_title">Персонализиран светъл вторичен фон</string>
   <string name="morphe_theme_light_secondary_color_summary">Поле за търсене, бутони и релефни полета на светлата тема</string>
   <string name="morphe_theme_logo_title">Оцветяване на логото на Reddit</string>

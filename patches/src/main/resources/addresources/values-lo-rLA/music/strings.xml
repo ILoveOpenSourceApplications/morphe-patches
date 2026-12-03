@@ -1051,10 +1051,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">ຂໍ້ຄວາມ</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">ເຄື່ອນໄຫວຄຳສັບທີ່ຊິງກްກັນຢ່າງນຸ້ມນວນ</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">ເນັ້ນແຕ່ລະຄຳສັບດ້ວຍການກວາດທີ່ນຸ້ມນວນ, ແສງສະຫວ່າງ, ແລະ ຍົກຂຶ້ນເລັກນ້ອຍໃນຂະນະທີ່ຮ້ອງ. ປິດເພື່ອປະຢັດແບັດເຕີຣີ ຫຼື ເພື່ອການເຕີມທີ່ຊັດເຈນໃນອຸປະກອນທີ່ຊ້າກວ່າ</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">ຫຼິ້ນໃນ YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">ກຳລັງຄົ້ນຫາໃນ YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">ບໍ່ພົບໃນ YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">ບໍ່ພົບລິ້ງ Spotify</string>
+  <string name="morphe_music_open_music_links_share_label">ຫຼິ້ນໃນ YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">ກຳລັງຄົ້ນຫາໃນ YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">ບໍ່ພົບໃນ YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">ບໍ່ພົບລິ້ງຂອງ Spotify, Apple Music ຫຼື Deezer</string>
 </resources>

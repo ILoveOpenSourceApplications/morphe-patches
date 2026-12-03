@@ -1067,10 +1067,10 @@ Atzealdean erreproduzitzen ari den bitartean funtzionatzen jarraitzeko, YouTube 
   <string name="morphe_music_discord_rpc_templates_category_title">Testua</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Anima sinkronizatuko hitzak modu leunetan</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Hitz bakoitza nabMentoratzen du irrisa leun batekin, distirekin eta altxapen txiki batekin abestu zuenean. Desaktibu bateria aurrezteko edo gailu motelagoetan betetze zuzenago bat izateko</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Egin YouTube Music-en</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music-en bilatzen</string>
-  <string name="morphe_music_open_spotify_links_not_found">Ez da YouTube Music-en aurkitu</string>
-  <string name="morphe_music_open_spotify_links_no_link">Ez da Spotify-ren estekaik aurkitu</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music-en erreproduzi</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music bilatzen</string>
+  <string name="morphe_music_open_music_links_not_found">Ez da YouTube Music-en aurkitu</string>
+  <string name="morphe_music_open_music_links_no_link">Ez da Spotify, Apple Music edo Deezer estekarik aurkitu</string>
 </resources>

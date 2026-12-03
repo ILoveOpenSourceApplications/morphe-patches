@@ -131,6 +131,55 @@ I-tap ang OK para buksan ang Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Default na kliyente</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Gamitin ang QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Gamitin ang QuackJS sa halip na yt-dlp-ejs (WebView) para sa deobfuscation</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Mga scriptlet ng JavaScript engine</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"JavaScript code na tumatakbo sa JavaScript engine ng WebView (V8), bago i-load ang JavaScript ng player
+
+Ang engine ay nagde-deobfuscate lamang ng mga video stream ng mga client na nangangailangan nito"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Tumatakbo nang isang beses kapag nagsimula ang JavaScript engine, sa global scope, bago i-load ang JavaScript ng player
+// Isang error ang ipapakita sa isang notification. I-restart ang app pagkatapos ng pagbabago
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Nabigo ang mga scriptlet ng JavaScript engine: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Mga scriptlet ng pahina ng website</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScript code na tumatakbo sa website page na binubuksan ng mga Web at Mobile Web client para makuha ang streaming session, kapag nagsisimulang mag-load ang page
+
+Ang isang error ay maaaring magpahinto sa mga video stream ng mga client na ito"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Tumatakbo nang isang beses sa bawat page, kapag nagsisimulang mag-load ang page, bago ang player ng page
+// Ang isang error ay ipapakita sa isang notification. I-restart ang app pagkatapos ng pagbabago
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Nabigong mag-load ang mga scriptlet ng website page: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\'Pag-sign in sa Android VR</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">Nangangailangan ang \'Android VR\' ng hiwalay na pag-sign in. I-tap dito para magpatuloy</string>

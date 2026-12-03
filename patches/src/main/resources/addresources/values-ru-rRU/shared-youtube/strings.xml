@@ -131,6 +131,55 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_client_type_title">Клиент по умолчанию</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Использовать QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Использовать QuackJS вместо yt-dlp-ejs (WebView) для деобфускации</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Скриптлеты движка JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Код JavaScript, выполняемый в движке JavaScript WebView (V8) перед загрузкой JavaScript плеера
+
+Движок деобфусцирует видеопотоки только тех клиентов, которым это необходимо"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Выполняется один раз при запуске движка JavaScript в глобальной области видимости перед загрузкой JavaScript плеера
+// Ошибка отображается в уведомлении. Перезапустите приложение после внесения изменений
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Ошибка скриптлетов движка JavaScript: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Скриптлеты страниц веб-сайта</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScript-код, который выполняется на веб-странице, открываемой клиентами Web и Mobile Web для получения сеанса стриминга, при начале загрузки страницы
+
+Ошибка может привести к остановке видеопотоков в этих клиентах"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Выполняется один раз на каждой странице при начале ее загрузки, до инициализации плеера страницы
+// Ошибка отображается в уведомлении. Перезапустите приложение после внесения изменений
+
+// Установите значение до того, как плеер страницы его считает
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Оберните функцию страницы, например, ее сетевые запросы
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Измените данные, которые считывает страница
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Выполните код после загрузки страницы. console.error отображается в логе отладки
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Ошибка скриптлетов веб-страницы: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Вход в \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">Для \"Android VR\" требуется отдельный вход. Нажмите здесь, чтобы продолжить</string>

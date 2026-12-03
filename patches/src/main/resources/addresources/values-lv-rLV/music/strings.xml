@@ -1067,10 +1067,10 @@ Lai tas turpinātu darboties fona atskaņošanas laikā, YouTube Music akumulato
   <string name="morphe_music_discord_rpc_templates_category_title">Teksts</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Gluds sinhronizēto vārdu animēšana</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Izceļ katru vārdu ar mīkstu pāreju, mirdzēšanu un nelielu pacelšanu dziesmā. Izslēdziet, lai ietaupītu akumulatora uzlādi vai lai nodrošinātu precīzāku attēlošanu lēnakās ierīcēs</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Atskaņot YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Meklē YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Music servisā neatrasts</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify saite neatrasta</string>
+  <string name="morphe_music_open_music_links_share_label">Atskaņot YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Meklē YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Netika atrasts YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify, Apple Music vai Deezer saites netika atrasta</string>
 </resources>

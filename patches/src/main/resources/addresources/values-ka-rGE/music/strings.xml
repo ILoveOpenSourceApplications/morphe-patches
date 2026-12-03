@@ -1067,10 +1067,10 @@ Crossfade-ის ჩართვა თქვენთვის შეცვლ�
   <string name="morphe_music_discord_rpc_templates_category_title">ტექსტი</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">სინქრონიზებული სიტყვების გლუვი ანიმაცია</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">თითოეულ სიტყვას სინგირებისას ახლავს რბილი გადასვლა, განათება და მსუბუქი ამაღლება. გამორთეთ ელემენტის დასაზოგად ან უფრო ნელი მოწყობილობების შემთხვევაში მკვეთრი შევსებისთვის</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">გამოიყენეთ YouTube Music-ზე</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music-ზე ძებნა</string>
-  <string name="morphe_music_open_spotify_links_not_found">ვერ მოიძებნა YouTube Music-ზე</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify-ის ბმული ვერ მოიძებნა</string>
+  <string name="morphe_music_open_music_links_share_label">განათიბეთ YouTube Music-ზე</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music-ზე ძებნა</string>
+  <string name="morphe_music_open_music_links_not_found">ვერ მოიძებნა YouTube Music-ზე</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify-ის, Apple Music-ის ან Deezer-ის ბმული ვერ მოიძებნა</string>
 </resources>

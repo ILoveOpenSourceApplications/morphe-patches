@@ -1067,10 +1067,10 @@ Aby funkcia fungovala aj pri prehrávaní na pozadí, nastavte používanie bat�
   <string name="morphe_music_discord_rpc_templates_category_title">Text</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Hladko animovať synchronizované slová</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Každé slovo pri spievaní zvýrazní jemným prechodom, žiarou a miernym zdvihnutím. Vypnite pre úsporu batérie alebo pre ostré vyplnenie na pomalších zariadeniach</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Prehrať na YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Hľadanie v YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Na YouTube Music nenájdené</string>
-  <string name="morphe_music_open_spotify_links_no_link">Nenájdený žiadny odkaz na Spotify</string>
+  <string name="morphe_music_open_music_links_share_label">Prehrať na YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Hľadanie v YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Na YouTube Music nenájdené</string>
+  <string name="morphe_music_open_music_links_no_link">Nenájdený odkaz na Spotify, Apple Music alebo Deezer</string>
 </resources>

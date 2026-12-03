@@ -131,6 +131,55 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_client_type_title">ไคลเอ็นต์เริ่มต้น</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">ใช้ QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">ใช้ QuackJS แทน yt-dlp-ejs (WebView) สำหรับการถอดรหัส</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">สคริปต์เล็กของเอนจิน JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"รหัส JavaScript ที่ทำงานในเอนจิน JavaScript ของ WebView (V8) ก่อนที่จะโหลด JavaScript ของเครื่องเล่น
+
+เอนจินจะถอดรหัสสตรีมวิดีโอของไคลเอนต์ที่จำเป็นเท่านั้น"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// ทำงานครั้งเดียวเมื่อเอนจิน JavaScript เริ่มต้น ในขอบเขตส่วนกลาง ก่อนที่จะโหลด JavaScript ของเครื่องเล่น
+// ข้อผิดพลาดจะแสดงใน toast ให้รีสตาร์ตแอปหลังจากเปลี่ยนแปลง
+
+// เปลี่ยนรหัสของเครื่องเล่นก่อนที่จะถูกใช้งาน
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// กำหนดสิ่งที่เครื่องเล่นอ่านจากหน้าเว็บ: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// หุ้มฟังก์ชันในตัว ซึ่งเครื่องเล่นและสคริปต์การถอดรหัสจะเรียกใช้
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">สคริปต์เล็กของเอนจิน JavaScript ล้มเหลว: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">สคริปต์หน้าเว็บไซต์</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"รหัส JavaScript ที่รันในหน้าเว็บไซต์ที่ไคลเอนต์ Web และ Mobile Web เปิดเพื่อรับเซสชันการสตรีม เมื่อหน้าเว็บเริ่มโหลด
+
+ข้อผิดพลาดอาจทำให้การสตรีมวิดีโอของไคลเอนต์เหล่านี้หยุดทำงานได้"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// รันหนึ่งครั้งในแต่ละหน้า เมื่อหน้าเว็บเริ่มโหลด ก่อนที่โปรแกรมเล่นของหน้าเว็บจะทำงาน
+// จะแสดงข้อผิดพลาดในรูปแบบ toast ให้รีสตาร์ทแอปหลังการเปลี่ยนแปลง
+
+// ตั้งค่าก่อนที่โปรแกรมเล่นของหน้าเว็บจะอ่านค่า
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// ครอบฟังก์ชันของหน้าเว็บ เช่น การส่งคำขอเครือข่าย
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// เปลี่ยนแปลงข้อมูลที่หน้าเว็บอ่าน
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// รันโค้ดเมื่อหน้าเว็บโหลดเสร็จแล้ว console.error จะแสดงในบันทึกการดีบั็ก
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">สคริปต์เล็ตของหน้าเว็บไซต์ล้มเหลว: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">การลงชื่อเข้าใช้ \'Android VR\'</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' ต้องมีการลงชื่อเข้าใช้แยกต่างหาก แตะที่นี่เพื่อดำเนินการต่อ</string>

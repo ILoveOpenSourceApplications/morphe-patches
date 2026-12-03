@@ -1062,10 +1062,10 @@ Upang mapanatili itong gumagana habang naka-playback sa background, i-set ang ba
   <string name="morphe_music_discord_rpc_templates_category_title">Teksto</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">I-animate nang swabe ang mga synced na salita</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Binibigyang-diin ang bawat salita gamit ang soft sweep, glow, at bahagyang pag-angat habang kinakanta. I-off para makatipid sa baterya o para sa sharp fill sa mga mas mabagal na device</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">I-play sa YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Naghahanap sa YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Hindi nahanap sa YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Walang nahanap na Spotify link</string>
+  <string name="morphe_music_open_music_links_share_label">I-play sa YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Naghahanap sa YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Hindi nahanap sa YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Walang nahanap na link ng Spotify, Apple Music o Deezer</string>
 </resources>

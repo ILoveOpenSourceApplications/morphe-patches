@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Krajevi su potpuno zaobljeni</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Krajevi imaju zaobljene kutove</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Tipka za pretraživanje</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Pretraživanje je okrugli gumb pokraj navigacijske trake na telefonima. Da biste ga postavili unutar trake, dodajte Pretraživanje u Uredi navigacijsku traku</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Pretraživanje je okrugli gumb pokraj navigacijske trake ili ispod bočne trake na tabletima. Kako biste ga postavili unutar trake, dodajte Pretraživanje u Uredi navigacijsku traku</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Pretraživanje se nalazi na vrhu Početnog zaslona</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Traži</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Prikaži oznake</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Automatski prihvaća upozorenje o sadržaju za odrasle pri otvaranju objave 18+. Zahtijeva da sadržaj za odrasle bude omogućen u Reddit postavkama</string>
   <string name="morphe_remove_notification_dialog_title">Uklanja  dijalog s prijedlozima obavijesti</string>
   <string name="morphe_remove_notification_dialog_summary">Automatski zatvara dijalog s prijedlogom obavijesti pri posjetu subredditu</string>
+  <string name="morphe_permanently_disable_nsfw_title">Trajno onemogući NSFW sadržaj</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Onemogućuje NSFW sadržaj i NSFW rezultate pretraživanja za sve račune i anonimno pregledavanje. Ovo se ne može poništiti</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW sadržaj i NSFW rezultati pretraživanja bit će onemogućeni za sve račune i anonimno pregledavanje.
+
+Ovo se ne može isključiti u aplikaciji. Samo brisanje podataka aplikacije poništava ovu postavku."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW sadržaj je trajno onemogućen</string>
+  <string name="morphe_nsfw_blocked_message">Ovaj sadržaj nije dostupan jer je NSFW sadržaj trajno onemogućen.</string>
   <string name="morphe_remove_nsfw_dialog_title">Uklanja NSFW upozorenje</string>
   <string name="morphe_remove_nsfw_dialog_summary">Automatski prihvaća upozorenje o NSFW sadržaju pri posjetu subredditu</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (primarna)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (sekundarna)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (tercijarna)</string>
+  <string name="morphe_theme_wallpaper_title">Koristi boje pozadine</string>
+  <string name="morphe_theme_wallpaper_summary_off">Postavite pozadine i akcentnu boju na boje s vaše pozadine</string>
+  <string name="morphe_theme_wallpaper_summary_on">Boje teme prate vašu pozadinu</string>
+  <string name="morphe_theme_wallpaper_applied">Tema postavljena prema bojama vaše pozadine</string>
+  <string name="morphe_theme_material_you_strength_title">Intenzitet Material You boje</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Svijetla</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Srednje</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Živopisno</string>
   <string name="morphe_theme_entry_dark_pink">Tamno ružičasta</string>
   <string name="morphe_theme_entry_dark_blue">Tamno plava</string>
   <string name="morphe_theme_entry_dark_green">Tamno zelena</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Svijetlo narančasta</string>
   <string name="morphe_theme_entry_light_red">Svijetlo crvena</string>
   <string name="morphe_theme_accent_title">Akcentna boja</string>
+  <string name="morphe_theme_accent_summary">Poveznice, istaknuti dijelovi, glasovi za i ispunjeni gumbi</string>
   <string name="morphe_theme_accent_color_title">Prilagođena akcentna boja</string>
   <string name="morphe_theme_accent_color_summary">Boja poveznica, isticanja, narančaste boje za glasove podrške i ispunjenih gumba</string>
-  <string name="morphe_theme_dark_title">Pozadina tamne teme</string>
+  <string name="morphe_theme_dark_title">Tamna tema: glavna pozadina</string>
+  <string name="morphe_theme_dark_summary">Iza feedova, objava i komentara</string>
   <string name="morphe_theme_dark_color_title">Prilagođena tamna pozadina</string>
   <string name="morphe_theme_dark_color_summary">Boja pozadine tamne teme</string>
-  <string name="morphe_theme_dark_secondary_title">Sekundarna pozadina tamne teme</string>
+  <string name="morphe_theme_dark_secondary_title">Tamna tema: okviri i gumbi</string>
+  <string name="morphe_theme_dark_secondary_summary">Polje za pretraživanje, gumbi, kartice i drugi izdignuti okviri</string>
   <string name="morphe_theme_dark_secondary_color_title">Prilagođena tamna sekundarna pozadina</string>
   <string name="morphe_theme_dark_secondary_color_summary">Polje za pretraživanje, gumbi i izdignuti okviri tamne teme</string>
-  <string name="morphe_theme_light_title">Pozadina svijetle teme</string>
+  <string name="morphe_theme_light_title">Svijetla tema: glavna pozadina</string>
+  <string name="morphe_theme_light_summary">Iza feedova, objava i komentara</string>
   <string name="morphe_theme_light_color_title">Prilagođena svijetla pozadina</string>
   <string name="morphe_theme_light_color_summary">Boja pozadine svijetle teme</string>
-  <string name="morphe_theme_light_secondary_title">Sekundarna pozadina svijetle teme</string>
+  <string name="morphe_theme_light_secondary_title">Svijetla tema: okviri i gumbi</string>
+  <string name="morphe_theme_light_secondary_summary">Polje za pretraživanje, gumbi, kartice i ostali izdignuti okviri</string>
   <string name="morphe_theme_light_secondary_color_title">Prilagođena svijetla sekundarna pozadina</string>
   <string name="morphe_theme_light_secondary_color_summary">Polje za pretraživanje, gumbi i izdignuti okviri svijetle teme</string>
   <string name="morphe_theme_logo_title">Oboji Reddit logotip</string>

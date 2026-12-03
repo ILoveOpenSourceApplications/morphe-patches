@@ -1067,10 +1067,10 @@ Crossfade অন কৰিলে এই ছেটিঙবোৰ আপোনা
   <string name="morphe_music_discord_rpc_templates_category_title">পাঠ</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">চিহ্নিত শব্দবোৰ মসৃণভাৱে অ্যানিমেট কৰক</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">শব্দবোৰ গাইলৈ গৈ থাকোতে প্ৰতিটো শব্দক এটা কোমল সোৱিপ, গ্লো আৰু সামান্য লিফ্টৰ সৈতে হাইলাইট কৰে। বেটাৰী ৰাহি কৰিবলৈ বা ধীৰ ডিভাইচবোৰত সঠিক ফিলৰ বাবে ইয়াক বন্ধ কৰক</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Music-ত çal কৰক</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music-ত বিচৰা হৈছে</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Music-ত পোৱা নগ\'ল</string>
-  <string name="morphe_music_open_spotify_links_no_link">কোনো Spotify লিংক পোৱা নগ\'ল</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music-ত বজাও</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music-ত খোজুৱা হৈছে</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Music-ত বিচাৰি পোৱা নাগিল</string>
+  <string name="morphe_music_open_music_links_no_link">কোনো Spotify, Apple Music বা Deezer লিংক বিচাৰি পোৱা নগিল</string>
 </resources>

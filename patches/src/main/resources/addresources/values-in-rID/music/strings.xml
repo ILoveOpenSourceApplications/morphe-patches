@@ -179,7 +179,7 @@ Folder ekspor: %s"</string>
   <string name="morphe_music_crossfade_screen_summary">Padukan trek satu sama lain dengan mulus</string>
   <string name="morphe_music_crossfade_enabled_title">Aktifkan pudar silang</string>
   <!--- "TV Simply" and "visionOS" must be kept untranslated -->
-  <string name="morphe_music_crossfade_enabled_summary_unavailable">Untuk menggunakan crossfade, ubah \'Default client\' pada \'Spoof video streams\' menjadi \'TV Simply\' atau \'visionOS\'</string>
+  <string name="morphe_music_crossfade_enabled_summary_unavailable">Untuk menggunakan crossfade, ubah \'Klien bawaan\' pada \'Palsukan aliran video\' menjadi \'TV Simply\' atau \'visionOS\'</string>
   <string name="morphe_music_crossfade_curve_title">Kurva pemudaran</string>
   <string name="morphe_music_crossfade_curve_entry_equal_power">Daya yang sama</string>
   <string name="morphe_music_crossfade_curve_entry_ease_out_cubic">Genggaman yang halus</string>
@@ -1067,10 +1067,10 @@ Agar tetap berfungsi selama pemutaran latar belakang, atur penggunaan baterai Yo
   <string name="morphe_music_discord_rpc_templates_category_title">Teks</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Animasikan kata yang tersinkronisasi dengan mulus</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Menyoroti setiap kata dengan sapuan lembut, cahaya, dan sedikit pengangkatan saat dinyanyikan. Matikan untuk menghemat baterai atau untuk pengisian tajam pada perangkat yang lebih lambat</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Putar di YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Mencari di YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Tidak ditemukan di YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Tidak ada tautan Spotify yang ditemukan</string>
+  <string name="morphe_music_open_music_links_share_label">Putar di YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Mencari di YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Tidak ditemukan di YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Tidak ada tautan Spotify, Apple Music atau Deezer yang ditemukan</string>
 </resources>

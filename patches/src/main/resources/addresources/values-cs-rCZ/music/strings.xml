@@ -1067,10 +1067,10 @@ Aby funkce fungovala i při přehrávání na pozadí, nastavte spotřebu bateri
   <string name="morphe_music_discord_rpc_templates_category_title">Text</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Plynulá animace synchronizovaných slov</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Zvýrazňuje každé slovo jemným přejem, zářením a mírným zdvižením v okamžiku, kdy je zpíváno. Vypněte pro úsporu baterie nebo pro ostré vyplnění na pomalejších zařízeních</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Přehrát na YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Hledání v YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Na YouTube Music nenalezeno</string>
-  <string name="morphe_music_open_spotify_links_no_link">Nenalezen žádný odkaz na Spotify</string>
+  <string name="morphe_music_open_music_links_share_label">Přehrát na YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Hledání v YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Na YouTube Music nenalezeno</string>
+  <string name="morphe_music_open_music_links_no_link">Nenalezen žádný odkaz na Spotify, Apple Music ani Deezer</string>
 </resources>

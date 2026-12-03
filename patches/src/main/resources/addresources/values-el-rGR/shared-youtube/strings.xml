@@ -131,6 +131,55 @@ Second \"item\" text"</string>
   <string name="morphe_spoof_video_streams_client_type_title">Προεπιλεγμένο πρόγραμμα αναπαραγωγής</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Χρήση QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Χρήση του QuackJS αντί για το yt-dlp-ejs (WebView) για την απο-ασάφεια</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptlets μηχανής JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Κώδικας JavaScript που εκτελείται στη μηχανή JavaScript του WebView (V8), πριν φορτωθεί το JavaScript του προγράμματος αναπαραγωγής
+
+Η μηχανή αφαιρεί την αస్పράνεια μόνο των ροών βίντεο των πελατών που το απαιτούν"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Εκτελείται μία φορά όταν ξεκινά η μηχανή JavaScript, στο global scope, πριν φορτωθεί το JavaScript του προγράμματος αναπαραγωγής
+// Ένα σφάλμα εμφανίζεται σε μια ειδοποίηση. Επανεκκινήστε την εφαρμογή μετά από μια αλλαγή
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Αποτυχία scriptlets μηχανής JavaScript: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Scriptlets σελίδας ιστότοπου</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Κώδικας JavaScript που εκτελείται στη σελίδα του ιστότοπου την οποία ανοίγουν οι πελάτες Web και Mobile Web για να λάβουν τη συνεδρία streaming, όταν η σελίδα αρχίζει να φορτώνει
+
+Ένα σφάλμα μπορεί να σταματήσει τις ροές βίντεο αυτών των πελατών"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Εκτελείται μία φορά σε κάθε σελίδα, όταν η σελίδα αρχίζει να φορτώνει, πριν από τον player της σελίδας
+// Ένα σφάλμα εμφανίζεται σε μια ειδοποίηση toast. Επανεκκινήστε την εφαρμογή μετά από μια αλλαγή·
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Αποτυχία scriptlets σελίδας ιστότοπου: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Είσοδος με \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">Το \'Android VR\' απαιτεί ξεχωριστή είσοδο. Πατήστε εδώ για να συνεχίσετε</string>

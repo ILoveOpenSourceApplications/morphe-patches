@@ -131,6 +131,55 @@ Android System WebView を最新バージョンに更新するまで、ビデオ
   <string name="morphe_spoof_video_streams_client_type_title">デフォルトのクライアント</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">QuackJS を使用する</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">難読化解除に yt-dlp-ejs (WebView) の代わりに QuackJS を使用する</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScriptエンジン・スクリプトレット</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"プレイヤーのJavaScriptが読み込まれる前に、WebView (V8) のJavaScriptエンジンで実行されるJavaScriptコードです
+
+エンジンは、必要とするクライアントのビデオストリームのみを難読化解除します"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// JavaScriptエンジンが起動したときに、グローバルスコープで、プレイヤーのJavaScriptが読み込まれる前に一度だけ実行されます
+// エラーはトーストで表示されます。変更後はアプリを再起動してください
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScriptエンジン・スクリプトレットが失敗しました: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">ウェブサイトページのスクリプトレット</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"WebおよびモバイルWebクライアントがストリーミングセッションを取得するために開くウェブサイトページにおいて、ページの読み込み開始時に実行されるJavaScriptコードです
+
+エラーが発生すると、これらのクライアントのビデオストリームが停止する可能性があります"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// 各ページで、ページの読み込み開始時、かつページのプレイヤーが起動する前に1回実行されます
+// エラーはトーストに表示されます。変更後はアプリを再起動してください
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">ウェブサイトページのスクリプトレットに失敗しました: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\"Android VR\" ログイン</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\"Android VR\" では別途ログインが必要です。こちらをタップして続行してください</string>

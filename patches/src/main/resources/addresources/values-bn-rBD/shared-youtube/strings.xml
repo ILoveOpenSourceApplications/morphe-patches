@@ -131,6 +131,55 @@ Android System WebView খুলতে OK ট্যাপ করুন।"</stri
   <string name="morphe_spoof_video_streams_client_type_title">ডিফল্ট ক্লায়েন্ট</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">QuackJS ব্যবহার করুন</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Deobfuscation-এর জন্য yt-dlp-ejs (WebView)-এর পরিবর্তে QuackJS ব্যবহার করুন</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">JavaScript ইঞ্জিন স্ক্রিপ্টলেটস</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"প্লেয়ার JavaScript লোড হওয়ার আগে WebView (V8)-এর JavaScript ইঞ্জিনে রান করা JavaScript কোড
+
+ইঞ্জিনটি শুধুমাত্র সেই ক্লায়েন্টদের ভিডিও স্ট্রিমগুলোর ডিঅঅবফাসকেট করে যাদের এটি প্রয়োজন"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// প্লেয়ার JavaScript লোড হওয়ার আগে, গ্লোবাল স্কোপে, JavaScript ইঞ্জিন শুরু হলে একবার রান করে
+// একটি টোস্ট-এ ত্রুটি দেখানো হয়। পরিবর্তনের পর অ্যাপটি রিস্টার্ট করুন
+
+// প্লেয়ার ব্যবহৃত হওয়ার আগে এর কোড পরিবর্তন করুন
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// প্লেয়ার পেজ থেকে কী পড়বে তা সংজ্ঞায়িত করুন: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// একটি বিল্ট-ইন ফাংশন র‍্যাপ করুন, যা প্লেয়ার এবং ডিঅঅবফাসকেশন স্ক্রিপ্টগুলো কল করে
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">JavaScript ইঞ্জিন স্ক্রিপ্টলেটস ব্যর্থ হয়েছে: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">ওয়েবসাইট পেজ স্ক্রিপ্টলেটস</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"ওয়েবসাইট পেজে জাভাস্ক্রিপ্ট কোড চালানো হয় যা ওয়েব এবং মোবাইল ওয়েব ক্লায়েন্টগুলো স্ট্রিমিং সেশন পেতে খোলার পর পেজ লোড হতে শুরু করলে কার্যকর হয়
+
+একটি ত্রুটি এই ক্লায়েন্টগুলোর ভিডিও স্ট্রিম বন্ধ করে দিতে পারে"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// প্রতিটি পেজে একবার চালানো হয়, যখন পেজ লোড হতে শুরু করে, পেজের প্লেয়ারের আগে
+// একটি ত্রুটি নোটিফিকেশনে দেখানো হয়। পরিবর্তনের পর অ্যাপটি রিস্টার্ট করুন
+
+// পেজের প্লেয়ার এটি পড়ার আগে একটি মান সেট করুন
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// পেজের একটি ফাংশন র‍্যাপ করুন, যেমন এর নেটওয়ার্ক রিকোয়েস্টগুলো
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// পেজ যে ডেটা পড়ে তা পরিবর্তন করুন
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// পেজ লোড হওয়ার পর কোডটি চালান। console.error ডিবাগ লগে দেখানো হয়
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">ওয়েবসাইট পেজ স্ক্রিপ্টলেট ব্যর্থ হয়েছে: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">\'Android VR\' সাইন ইন</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\'-এর জন্য আলাদা সাইন-ইন প্রয়োজন। এগিয়ে যেতে এখানে ট্যাপ করুন</string>

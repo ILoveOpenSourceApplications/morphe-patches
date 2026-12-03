@@ -1067,10 +1067,10 @@ Til að halda þessu virku við spilun í bakgrunni, stilltu rafhlutunotkun YouT
   <string name="morphe_music_discord_rpc_templates_category_title">Texti</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Anímera samstillt orð smjöðlega</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Hágæfir hverju orði með mjúkum sveiflu, glóa og örlitlu lyftingu þegar það er sungið. Slökktu til að spara rafhlöðu eða fyrir skarplegra fyllingu á hægari tækjum</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Spila á YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Leita í YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Fannst ekki á YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Enginn Spotify-hlekkur fannst</string>
+  <string name="morphe_music_open_music_links_share_label">Spila á YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Leita í YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Fannst ekki á YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Enginn tengill fannst hjá Spotify, Apple Music eða Deezer</string>
 </resources>

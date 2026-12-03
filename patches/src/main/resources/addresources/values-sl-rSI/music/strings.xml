@@ -1062,10 +1062,10 @@ Da bi funkcija delovala tudi med predvajanjem v ozadju, nastavite porabo baterij
   <string name="morphe_music_discord_rpc_templates_category_title">Besedilo</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Gladko animiraj sinhronizirane besede</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Vsako besedo, ko je zapeta, poudari z nežnim prehodom, sijajem in rahlim dvigom. Izklopite za prihranek baterije ali za ostrejše prikazovanje na počasnejših napravah</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Vorvajaj na YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Iskanje na YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Na YouTube Music ni najdeno</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify povezava ni najdena</string>
+  <string name="morphe_music_open_music_links_share_label">Vorvajaj na YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Iskanje na YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Na YouTube Music ni najdeno</string>
+  <string name="morphe_music_open_music_links_no_link">Ni najdena povezava do Spotify, Apple Music ali Deezer</string>
 </resources>

@@ -131,6 +131,55 @@ Beartaigh OK chun Android System WebView a oscailt."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Cliant réamhshocraithe</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Úsáid QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Úsáid QuackJS in ionad yt-dlp-ejs (WebView) chun dí-ofuscú a dhéanamh</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptlets an injine JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Cóid JavaScript a rithtear san injine JavaScript WebView (V8), sula loadáiltear JavaScript an tseoileora
+
+Ní dhíobfoscaíonn an injine srutha físeáin na cliant a bhfuil sé riachtanach dóibh ach amháin"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Ritheann uair amháin nuair a thosaíonn injine JavaScript, sa scóp globálta, sula loadáiltear JavaScript an tseoileora
+// Taispeántar earráid i nfógra gearr. Atosaigh an app tar éis athruithe
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Éirigh siad míshéanach le scriptlets injine JavaScript: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Scrípteanna leathanas suíomh Gréasáin</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Ritheann cód JavaScript ar leathanach an shuímh láirge a osclaíonn na cliaint Gréasáin agus Cliant Gréasáin Móbaí chun an seisiún sruthaithe a fháil, nuair a thosaíonn an leathanach ag luchtú
+
+Seactra earráide nuair a stopann sruthanna físeáin na cliant seo"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Ritheann uair amháin in each leathanach, nuair a thosaíonn an leathanach ag luchtú, roimh phríomhphléirear na leathanaigh
+// Taispeántar earráid i nfógra gearr. Atosaigh an app tar éis athruithe
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Éirigh sciopléití leathanaigh shuímh láirge: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Logáil isteach ar \'Android VR\'</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">Teastaíonn logáil isteach ar leith le haghaidh \'Android VR\'. Tapáil anseo chun leanúint ar aghaidh</string>

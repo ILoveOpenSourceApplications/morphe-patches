@@ -618,10 +618,10 @@ Crossfade-ஐ ஆன் செய்வது இந்த அமைப்பு
   <string name="morphe_music_discord_rpc_templates_category_title">உரை</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">ஒத்திசைக்கப்பட்ட வார்த்தைகளை மென்மையாக அசைக்கவும்</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">பாடும்போது ஒவ்வொரு வார்த்தையையும் மென்மையான sweep, glow மற்றும் லேசான lift கொண்டு முன்னிலைப்படுத்துகிறது. பேட்டரியைச் சேமிக்க அல்லது மெதுவான சாதனங்களில் தெளிவான நிரப்பலுக்கு இதை அணைக்கவும்</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">YouTube Music-இல் இயக்கவும்</string>
-  <string name="morphe_music_open_spotify_links_searching">YouTube Music-இல் தேடுகிறது</string>
-  <string name="morphe_music_open_spotify_links_not_found">YouTube Music-இல் காணப்படவில்லை</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify இணைப்பு எதுவும் காணப்படவில்லை</string>
+  <string name="morphe_music_open_music_links_share_label">YouTube Music-இல் இயக்குங்கள்</string>
+  <string name="morphe_music_open_music_links_searching">YouTube Music-இல் தேடுகிறது</string>
+  <string name="morphe_music_open_music_links_not_found">YouTube Music-இல் கண்டறியப்படவில்லை</string>
+  <string name="morphe_music_open_music_links_no_link">Spotify, Apple Music அல்லது Deezer இணைப்புகள் எதுவும் கண்டறியப்படவில்லை</string>
 </resources>

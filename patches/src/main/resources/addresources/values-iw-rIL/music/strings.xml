@@ -1067,10 +1067,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">טקסט</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">הנפש מילים מסונכרנות בצורה חלקה</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">מדגיש כל מילה עם מעבר רך, זוהר והרמה קלה בזמן השירתה. כבה כדי לחסוך בסוללה או למילוי חד במכשירים איטיים יותר</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">נגן ב-YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">מחפש ב-YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">לא נמצא ב-YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">לא נמצא קישור ל-Spotify</string>
+  <string name="morphe_music_open_music_links_share_label">נגן ב-YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">מחפש ב-YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">לא נמצא ב-YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">לא נמצא קישור ל-Spotify, Apple Music או Deezer</string>
 </resources>

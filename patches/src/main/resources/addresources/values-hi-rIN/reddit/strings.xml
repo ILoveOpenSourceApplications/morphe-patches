@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">किनारे पूरी तरह से गोल हैं</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">किनारों के कोने गोल हैं</string>
   <string name="morphe_glass_navigation_bar_search_button_title">खोज बटन</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">फ़ोन पर सर्च नेविगेशन बार के बगल में एक गोल बटन है। इसे बार के अंदर रखने के लिए, Edit navigation bar में Search जोड़ें</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">खोज नेविगेशन बार के बगल में एक गोल बटन है, या टैबलेट पर साइड रेल के नीचे है। इसे बार के अंदर रखने के लिए, नेविगेशन बार एडिट करें में खोज जोड़ें</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">खोज होम के शीर्ष पर है</string>
   <string name="morphe_glass_navigation_bar_search_button_label">खोजें</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">लेबल दिखाएँ</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ पोस्ट खोलते समय मैच्योर कंटेंट चेतावनी को स्वचालित रूप से स्वीकार करता है। इसके लिए Reddit सेटिंग्स में मैच्योर कंटेंट सक्षम होना आवश्यक है</string>
   <string name="morphe_remove_notification_dialog_title">नोटिफ़िकेशन सुझाव डायलॉग हटाएँ</string>
   <string name="morphe_remove_notification_dialog_summary">किसी सबरेडिट पर जाने पर नोटिफ़िकेशन सुझाव डायलॉग अपने आप हटा देता है</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW कंटेंट को स्थायी रूप से अक्षम करें</string>
+  <string name="morphe_permanently_disable_nsfw_summary">सभी खातों और गुमनाम ब्राउजिंग के लिए NSFW कंटेंट और NSFW खोज परिणामों को अक्षम करता है। इसे वापस नहीं बदला जा सकता</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"सभी खातों और गुमनाम ब्राउजिंग के लिए NSFW कंटेंट और NSFW खोज परिणाम अक्षम कर दिए जाएंगे।
+
+इसे ऐप में बंद नहीं किया जा सकता। केवल ऐप डेटा साफ़ करने से ही इसे वापस बदला जा सकता है।"</string>
+  <string name="morphe_nsfw_blocked_title">NSFW कंटेंट स्थायी रूप से अक्षम है</string>
+  <string name="morphe_nsfw_blocked_message">यह कंटेंट उपलब्ध नहीं है क्योंकि NSFW कंटेंट स्थायी रूप से अक्षम है।</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW चेतावनी डायलॉग हटाएँ</string>
   <string name="morphe_remove_nsfw_dialog_summary">किसी सबरेडिट पर जाने पर NSFW कंटेंट की चेतावनी अपने आप स्वीकार कर लेता है</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">मटेरियल यू (प्राइमरी)</string>
   <string name="morphe_theme_entry_material_you_secondary">मटेरियल यू (सेकेंडरी)</string>
   <string name="morphe_theme_entry_material_you_tertiary">मटेरियल यू (टर्शियरी)</string>
+  <string name="morphe_theme_wallpaper_title">वॉलपेपर रंगों का उपयोग करें</string>
+  <string name="morphe_theme_wallpaper_summary_off">बैकग्राउंड और एक्सेंट रंग को आपके वॉलपेपर के रंगों पर सेट करें</string>
+  <string name="morphe_theme_wallpaper_summary_on">थीम के रंग आपके वॉलपेपर के अनुसार होंगे</string>
+  <string name="morphe_theme_wallpaper_applied">थीम आपके वॉलपेपर रंगों पर सेट है</string>
+  <string name="morphe_theme_material_you_strength_title">Material You रंग की तीव्रता</string>
+  <string name="morphe_theme_material_you_strength_entry_light">लाइट</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">मध्यम</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">विविड</string>
   <string name="morphe_theme_entry_dark_pink">गहरा गुलाबी</string>
   <string name="morphe_theme_entry_dark_blue">गहरा नीला</string>
   <string name="morphe_theme_entry_dark_green">गहरा हरा</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">हल्का नारंगी</string>
   <string name="morphe_theme_entry_light_red">हल्का लाल</string>
   <string name="morphe_theme_accent_title">एक्सेंट रंग</string>
+  <string name="morphe_theme_accent_summary">लिंक, हाइलाइट्स, अपवोट्स और भरे हुए बटन</string>
   <string name="morphe_theme_accent_color_title">कस्टम एक्सेंट रंग</string>
   <string name="morphe_theme_accent_color_summary">लिंक्स, हाइलाइट्स, अपवोट ऑरेंज और फ़िल्ड बटनों का रंग</string>
-  <string name="morphe_theme_dark_title">डार्क थीम बैकग्राउंड</string>
+  <string name="morphe_theme_dark_title">डार्क थीम: मुख्य बैकग्राउंड</string>
+  <string name="morphe_theme_dark_summary">फीड, पोस्ट और कमेंट्स के पीछे</string>
   <string name="morphe_theme_dark_color_title">कस्टम डार्क बैकग्राउंड</string>
   <string name="morphe_theme_dark_color_summary">डार्क थीम का बैकग्राउंड कलर</string>
-  <string name="morphe_theme_dark_secondary_title">डार्क थीम सेकेंडरी बैकग्राउंड</string>
+  <string name="morphe_theme_dark_secondary_title">डार्क थीम: बॉक्स और बटन</string>
+  <string name="morphe_theme_dark_secondary_summary">सर्च फ़ील्ड, बटन, कार्ड और अन्य उभरे हुए बॉक्स</string>
   <string name="morphe_theme_dark_secondary_color_title">कस्टम डार्क सेकेंडरी बैकग्राउंड</string>
   <string name="morphe_theme_dark_secondary_color_summary">डार्क थीम के सर्च फील्ड, बटन और रेज़्ड बॉक्स</string>
-  <string name="morphe_theme_light_title">लाइट थीम बैकग्राउंड</string>
+  <string name="morphe_theme_light_title">लाइट थीम: मुख्य बैकग्राउंड</string>
+  <string name="morphe_theme_light_summary">फीड, पोस्ट और कमेंट्स के पीछे</string>
   <string name="morphe_theme_light_color_title">कस्टम हल्की पृष्ठभूमि</string>
   <string name="morphe_theme_light_color_summary">लाइट थीम का बैकग्राउंड कलर</string>
-  <string name="morphe_theme_light_secondary_title">लाइट थीम सेकेंडरी बैकग्राउंड</string>
+  <string name="morphe_theme_light_secondary_title">लाइट थीम: बॉक्स और बटन</string>
+  <string name="morphe_theme_light_secondary_summary">सर्च फ़ील्ड, बटन, कार्ड और अन्य उभरे हुए बॉक्स</string>
   <string name="morphe_theme_light_secondary_color_title">कस्टम लाइट सेकेंडरी बैकग्राउंड</string>
   <string name="morphe_theme_light_secondary_color_summary">लाइट थीम के सर्च फ़ील्ड, बटन और रेज़्ड बॉक्स</string>
   <string name="morphe_theme_logo_title">Reddit लोगो को रंग दें</string>

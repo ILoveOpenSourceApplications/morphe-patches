@@ -131,6 +131,55 @@ Appuyez sur 'OK' pour ouvrir Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Client par défaut</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Utiliser \'QuackJS\'</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Utiliser \'QuackJS\' à la place de yt-dlp-ejs (WebView) pour la désobfuscation</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptlets du moteur JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Code JavaScript exécuté dans le moteur JavaScript de WebView (V8), avant le chargement du JavaScript du lecteur
+
+Le moteur désobfusque uniquement les flux vidéo des clients qui l'exigent"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// S'exécute une seule fois au démarrage du moteur JavaScript, dans la portée globale, avant le chargement du JavaScript du lecteur
+// Une erreur est affichée dans une notification. Redémarrez l'application après une modification
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Échec des scriptlets du moteur JavaScript : %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Scriptlets de page Web</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Code JavaScript exécuté dans la page du site Web que les clients Web et Mobile Web ouvrent pour obtenir la session de streaming, lors du chargement de la page
+
+Une erreur peut interrompre les flux vidéo de ces clients"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// S'exécute une fois par page, lors du chargement de la page, avant le lecteur de la page
+// Une erreur est affichée dans une notification. Redémarrez l'application après une modification
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Échec des scriptlets de la page du site Web : %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Connexion à \'Android VR\'</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' nécessite une connexion distincte. Appuyez ici pour continuer</string>

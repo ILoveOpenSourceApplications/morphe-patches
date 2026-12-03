@@ -20,10 +20,6 @@ Second \"item\" text"</string>
   <!-- interaction.ask.askFlyoutMenuPatch -->
   <!-- 'Summarize the video' should be translated using the same localized wording YouTube displays for the suggestion of the Ask panel. -->
   <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
-  <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
-  <string name="morphe_ask_summarize_flyout_menu_user_dialog_message">"Ask பயன்படுத்த உள்நுழைந்த கணக்கு தேவை.
-
-Ask வசதி இல்லாத நாடுகளில், சுருக்கம் மற்றும் பரிந்துரைக்கப்பட்ட கேள்விகள் காட்டப்படும், ஆனால் கேள்விகளைத் தட்டச்சு செய்ய முடியாது."</string>
   <string name="morphe_ask_summarize_loading">வீடியோ சுருக்கப்படுகிறது...</string>
   <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
   <!-- interaction.autoplay.autoplayControlPatch -->
@@ -321,7 +317,6 @@ Settings-ஐ அணுக, General → Toolbar → Show Settings button மூ�
   <!-- layout.captions.autoCaptionsPatch -->
   <string name="morphe_auto_captions_style_entry_default">இயல்பானது</string>
   <!-- layout.captions.autoTranslateCaptionsPatch -->
-  <string name="morphe_auto_translate_additional_languages_title">கூடுதல் தானியங்கி மொழிபெயர்ப்பு மொழிகள்</string>
   <!-- layout.captions.captionCookiesPatch -->
   <!-- layout.captions.captionsPatch -->
   <string name="morphe_captions_advanced_title">மேம்பட்டவை</string>
@@ -336,17 +331,22 @@ Settings-ஐ அணுக, General → Toolbar → Show Settings button மூ�
   <string name="morphe_copy_transcript_summary">கேப்ஷன்களின் மொழியில் உள்ள டிரான்ஸ்கிரிப்ட்டை நகலெடுக்கும் பொத்தானை டிரான்ஸ்கிரிப்ட் பேனலில் சேர்க்கிறது</string>
   <string name="morphe_copy_transcript_copied">டிரான்ஸ்கிரிப்ட் கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது</string>
   <string name="morphe_copy_transcript_empty">டிரான்ஸ்கிரிப்ட் கிடைக்கவில்லை</string>
+  <string name="morphe_export_transcript_title">டிரான்ஸ்கிரிப்ட்டைச் சேமிக்கவும்</string>
+  <string name="morphe_export_transcript_saved">டிரான்ஸ்கிரிப்ட் சேமிக்கப்பட்டது</string>
+  <string name="morphe_export_transcript_error">டிரான்ஸ்கிரிப்ட்டைச் சேமிக்க முடியவில்லை</string>
   <string name="morphe_copy_transcript_error">டிரான்ஸ்கிரிப்ட்டை நகலெடுக்க முடியவில்லை</string>
   <string name="morphe_copy_transcript_shorts_flyout_title">Shorts மெனுக்களில் காட்டு</string>
   <string name="morphe_copy_transcript_shorts_flyout_summary">Shorts மெனுக்களில் டிரான்ஸ்கிரிப்ட்டை நகலெடுக்கும் விருப்பத்தைச் சேர்க்கிறது</string>
   <string name="morphe_copy_transcript_timestamps_title">நேர முத்திரைகளைச் சேர்த்துக்கொள்</string>
   <string name="morphe_copy_transcript_timestamps_summary">நகலெடுக்கப்பட்ட டிரான்ஸ்கிரிப்ட்டின் ஒவ்வொரு வரியும் அதன் நேரத்துடன் தொடங்கும்</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
-  <string name="morphe_preferred_caption_language_summary">ஒவ்வொரு வீடியோவிற்கும் ஒரு தலைப்பு மொழியைத் தானாகவே தேர்ந்தெடுக்கும்</string>
   <!-- layout.captions.stableCaptionBlocksPatch -->
   <string name="morphe_caption_block_translation_failed">சில தலைப்பு மொழிபெயர்ப்புகள் கிடைக்கவில்லை. கிடைக்கக்கூடிய தலைப்புகள் காண்பிக்கப்படுகின்றன.</string>
   <string name="morphe_caption_blocks_too_large">இரண்டு தலைப்பு மொழிகளும் இந்த பிளேயரில் பொருந்தவில்லை. முதன்மை மொழி காண்பிக்கப்படுகிறது.</string>
   <string name="morphe_dual_captions_enabled_title">இருமொழி தலைப்புகள்</string>
+  <string name="morphe_caption_secondary_status_preparing">இரண்டாம் மொழி தயார் செய்யப்படுகிறது…</string>
+  <string name="morphe_caption_secondary_status_unavailable">இந்தக் கேப்ஷனுக்கு இரண்டாம் மொழி கிடைக்கவில்லை</string>
+  <string name="morphe_caption_secondary_status_retry">இரண்டாம் மொழியை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்கிறது…</string>
   <string name="morphe_secondary_caption_language_title">இரண்டாம் நிலை தலைப்பு மொழி</string>
   <string name="morphe_secondary_caption_language_summary">தலைப்புகளுடன் இரண்டாவது மொழியைக் காண்பிக்கும், மேலும் தலைப்பு மெனுவில் இருமொழி தலைப்புகள் மாற்றியைச் சேர்க்கும்</string>
   <string name="morphe_stable_caption_blocks_title">நிலையான தலைப்பு தொகுதிகள்</string>
@@ -999,4 +999,136 @@ Settings-ஐ அணுக, General → Toolbar → Show Settings button மூ�
   <string name="morphe_tablet">டேப்லெட்</string>
   <!-- 'Watch later' should be translated using the same localized wording YouTube displays for the playlist. -->
   <string name="morphe_watch_later">பின்னரே பார்க்கவும்</string>
+  <string name="morphe_community_captions_title">சமூகக் குறிப்புகளை இயக்கு</string>
+  <string name="morphe_community_captions_summary">பொதுவான துணைத்தலைப்புகளைக் கண்டறிய தற்போதைய YouTube வீடியோ ஐடியை NekoCap-க்கு அனுப்பவும். நீங்கள் ஒரு டிராக்-ஐத் தேர்ந்தெடுக்கும்போது மட்டுமே துணைத்தலைப்பு உள்ளடக்கங்கள் பெறப்படும்.</string>
+  <string name="morphe_community_captions_provider">NekoCap</string>
+  <string name="morphe_community_captions_track">%1$s · %2$s\n%3$s · %4$d விருப்பங்கள்</string>
+  <string name="morphe_community_captions_unknown_author">தெரியாத மொழிபெயர்ப்பாளர்</string>
+  <string name="morphe_community_captions_verified">சரிபார்க்கப்பட்டது</string>
+  <string name="morphe_community_captions_unverified">சரிபார்க்கப்படவில்லை</string>
+  <string name="morphe_community_captions_active">NekoCap · %1$s</string>
+  <string name="morphe_community_captions_selected">தேர்ந்தெடுக்கப்பட்டது · %1$s</string>
+  <string name="morphe_community_captions_no_video">சமூகக் கேப்ஷன்களை இயக்கி, வாட்ச் பிளேயரில் ஒரு வீடியோவைத் திறக்கவும்.</string>
+  <string name="morphe_community_captions_no_tracks">NekoCap டிராக்குகள் இன்னும் கிடைக்கவில்லை. கண்டறியும் வரை காத்திருந்து மீண்டும் முயற்சிக்கவும்.</string>
+  <string name="morphe_community_captions_off">NekoCap-ஐ ஆஃப் செய்யவும்</string>
+  <string name="morphe_community_captions_loading">சமூக துணைத்தலைப்புகள் ஏற்றப்படுகின்றன…</string>
+  <string name="morphe_community_captions_raw_format">இந்த NekoCap டிராக் ஆதரவற்ற துணைத்தலைப்பு கோப்பு வடிவத்தைப் பயன்படுத்துகிறது. தற்போதைய துணைத்தலைப்புகள் அப்படியே இருக்கும்.</string>
+  <string name="morphe_community_captions_error">சமூக துணைத்தலைப்புகளை ஏற்ற முடியவில்லை. தற்போதைய துணைத்தலைப்புகள் அப்படியே இருக்கும்.</string>
+  <string name="morphe_community_captions_ready">இந்த வீடியோவிற்கு சமூக துணைத்தலைப்புகள் அமைக்கப்பட்டுள்ளன</string>
+  <string name="morphe_caption_known_audio_languages_title">தெரிந்த மொழிகள்</string>
+  <string name="morphe_caption_original_language">அசல் வீடியோ மொழி</string>
+  <string name="morphe_caption_language_order_title">விருப்பமான மொழிகள்</string>
+  <string name="morphe_caption_language_order_empty">YouTube மொழியைத் தேர்வு செய்கிறது</string>
+  <string name="morphe_caption_favorites_title">விருப்பமான மொழிகள்</string>
+  <string name="morphe_caption_favorites_empty">விருப்பமான மொழிகள் எதுவுமில்லை</string>
+  <string name="morphe_caption_language_add">மொழியைச் சேர்க்கவும்</string>
+  <string name="morphe_caption_language_up">மேலே நகர்த்தவும்</string>
+  <string name="morphe_caption_language_down">கீழே நகர்த்தவும்</string>
+  <string name="morphe_caption_language_remove">நீக்கவும்</string>
+  <string name="morphe_caption_language_separator">", "</string>
+  <string name="morphe_caption_translation_menu_title">தானியங்கி மொழிபெயர்ப்பு மெனு</string>
+  <string name="morphe_caption_translation_menu_options">மெனு விருப்பங்கள்</string>
+  <string name="morphe_caption_translation_menu_recent">சமீபத்திய மொழிகளைக் காட்டவும்</string>
+  <string name="morphe_caption_translation_menu_additional">கூடுதல் மொழிகளைக் காட்டவும்</string>
+  <string name="morphe_caption_language_search">மொழிகளைத் தேடவும்</string>
+  <string name="morphe_caption_known_languages_empty">தெரிந்த மொழிகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை</string>
+  <string name="morphe_caption_language_app">செயலியின் மொழி</string>
+  <string name="morphe_caption_language_selected">தேர்ந்தெடுக்கப்பட்ட மொழிகள்</string>
+  <string name="morphe_caption_language_no_matches">பொருத்தமான மொழிகள் இல்லை</string>
+  <string name="morphe_caption_language_action">%1$s: %2$s</string>
+  <string name="morphe_caption_language_priority_hint">உங்களுடைய முதல் கிடைக்கக்கூடிய மொழி பயன்படுத்தப்படுகிறது.</string>
+  <string name="morphe_caption_language_available">கிடைக்கக்கூடிய மொழிகள்</string>
+  <string name="morphe_caption_language_limit">அதிகபட்சமாக %d மொழிகள் வரை. மற்றொன்றைச் சேர்க்க ஒன்றை நீக்கவும்.</string>
+  <string name="morphe_caption_language_modes">மொழி முறைகள்</string>
+  <string name="morphe_caption_language_priority_row">முன்னுரிமை %1$d, %2$s</string>
+  <string name="morphe_caption_reset_cc_title">கைமுறை விளக்கக்காட்டுத் தேர்வுகளை மீட்டமைக்கவும்</string>
+  <string name="morphe_caption_reset_cc_summary">சேமிக்கப்பட்ட ஆன் அல்லது ஆஃப் தேர்வை மறந்துவிட்டு தற்போதைய தெரிவுநிலை பயன்முறைக்குத் திரும்புங்கள்</string>
+  <string name="morphe_caption_reset_watch_cc">வீடியோக்களுக்கான தேர்வை மறந்துவிடு</string>
+  <string name="morphe_caption_reset_shorts_cc">Shorts-க்கான தேர்வை மறந்துவிடு</string>
+  <string name="morphe_caption_visibility_reset_hint">பயன்முறையை மாற்றுவது வீடியோக்கள் மற்றும் Shorts-க்கான நினைவூட்டப்பட்ட கைமுறை CC தேர்வுகளை நீக்கும்.</string>
+  <string name="morphe_caption_language_unsaved_title">சேமிக்கப்படாத மாற்றங்கள்</string>
+  <string name="morphe_caption_language_unsaved_message">உங்கள் மொழி விருப்பங்களைச் சேமிக்காமல் பின்செல்லவா?</string>
+  <string name="morphe_caption_language_discard">மாற்றங்களை நீக்கு</string>
+  <string name="morphe_caption_known_picker_hint">ஆடியோ நீங்கள் இங்கே தேர்ந்தெடுக்கும் மொழியில் இருக்கும்போது தானியங்கி தலைப்புகளை மறைக்கவும்.</string>
+  <string name="morphe_caption_secondary_picker_hint">இரண்டாவது துணைத்தலைப்பு மொழியைத் தேர்ந்தெடுக்கவும். ஒத்திகையிடும்போது, பிளேயரின் Captions மெனுவைத் திறந்து Bilingual captions-ஐ ஆன் செய்யவும்.</string>
+  <string name="morphe_caption_reset_cc_empty">கைமுறை துணைத்தலைப்பு விருப்பங்கள் எதுவும் சேமிக்கப்படவில்லை</string>
+  <string name="morphe_caption_reset_watch_done">வீடியோக்கள் தற்போதைய துணைத்தலைப்பு தெரிவுத்திறன் பயன்முறையைப் பயன்படுத்துகின்றன</string>
+  <string name="morphe_caption_reset_shorts_done">Shorts தற்போதைய துணைத்தலைப்பு தெரிவுத்திறன் பயன்முறையைப் பயன்படுத்துகின்றன</string>
+  <string name="morphe_caption_secondary_menu_hint">பிளேயர் மெனுவில் Bilingual captions-ஐ ஆன் செய்யவும்.</string>
+  <string name="morphe_caption_menu_favorites_summary">விருப்பமானவை: %s</string>
+  <string name="morphe_caption_menu_recent_enabled">சமீபத்திய மொழிகள் ஆன் செய்யப்பட்டுள்ளன</string>
+  <string name="morphe_caption_menu_additional_enabled">கூடுதல் மொழிகள் ஆன் செய்யப்பட்டுள்ளன</string>
+  <string name="morphe_caption_menu_default">இயல்பான YouTube மெனு</string>
+  <string name="morphe_caption_appearance_editor_title">தலைப்புகளைத் தனிப்பயனாக்குங்கள்</string>
+  <string name="morphe_caption_width_title">அகலம்</string>
+  <string name="morphe_caption_size_slider_title">அளவு</string>
+  <string name="morphe_caption_position_slider_title">நிலை</string>
+  <string name="morphe_caption_appearance_style">பாணி</string>
+  <string name="morphe_caption_appearance_back">பின்பு</string>
+  <string name="morphe_caption_appearance_layout">வடிவமைப்பு</string>
+  <string name="morphe_caption_appearance_background">பின்னணி</string>
+  <string name="morphe_caption_appearance_edge">விளிம்பு</string>
+  <string name="morphe_caption_appearance_profile_single">ஒற்றை</string>
+  <string name="morphe_caption_appearance_profile_bilingual">இருமொழி</string>
+  <string name="morphe_caption_appearance_primary">முதன்மை</string>
+  <string name="morphe_caption_appearance_secondary">இரண்டாம் நிலை</string>
+  <string name="morphe_caption_appearance_independent">ஒவ்வொரு மொழிக்கும் தனிப்பயனாக்கு</string>
+  <string name="morphe_caption_appearance_match_primary">முதன்மை தலைப்புகளுடன் பொருத்து</string>
+  <string name="morphe_caption_appearance_automatic_width">தானியங்கி அகலம்</string>
+  <string name="morphe_caption_appearance_automatic_position">தானியங்கி நிலை</string>
+  <string name="morphe_caption_appearance_gap">மொழிகளுக்கு இடையிலான இடைவெளி (dp)</string>
+  <string name="morphe_caption_appearance_primary_below">முதன்மை கீழே</string>
+  <string name="morphe_caption_appearance_primary_above">முதன்மை மேலே</string>
+  <string name="morphe_caption_appearance_none">எதுவுமில்லை</string>
+  <string name="morphe_caption_menu_appearance_title">அளவு மற்றும் நடை</string>
+  <string name="morphe_caption_menu_appearance_summary">தலைப்பு அளவு, வண்ணங்கள் மற்றும் நடையை சரிசெய்யவும்</string>
+  <string name="morphe_caption_appearance_editor_summary">அளவு, வண்ணங்கள் மற்றும் இருமொழி வடிவங்களைச் சரிசெய்யவும்</string>
+  <string name="morphe_caption_appearance_default_opacity">இயல்புநிலை ஒளிபுகும் தன்மையைப் பயன்படுத்தவும்</string>
+  <string name="morphe_caption_appearance_opacity">ஒளிபுகும் தன்மை</string>
+  <string name="morphe_caption_appearance_shared_layout">பகிர்ந்து கொள்ளப்பட்ட தளவமைப்பு</string>
+  <string name="morphe_caption_appearance_bottom">கீழே</string>
+  <string name="morphe_caption_appearance_top">மேலே</string>
+  <string name="morphe_caption_appearance_accessibility_override">ஆண்ட்ராய்டு தலைப்பு அமைப்புகளால் மாற்றியமைக்கப்பட்டுள்ளது.</string>
+  <string name="morphe_caption_appearance_auto_save">மாற்றங்கள் தானாகவே சேமிக்கப்படும்</string>
+  <string name="morphe_caption_appearance_reset_primary">முதன்மை வடிவத்தை மீட்டமைக்கவும்</string>
+  <string name="morphe_caption_appearance_reset_secondary">இரண்டாம் நிலை வடிவத்தை மீட்டமைக்கவும்</string>
+  <string name="morphe_caption_appearance_reset_bilingual">முழு இருமொழி விவரக்குறிப்பை மீட்டமைக்கவும்</string>
+  <string name="morphe_caption_appearance_reset_single">ஒற்றை சுயவிவரத்தை மீட்டமைக்கவும்</string>
+  <string name="morphe_caption_appearance_reset_primary_detail">முதன்மை உரை, அளவு, வரிப் பின்னணி மற்றும் விளிம்புகளின் இயல்புநிலை மதிப்புகளை மீட்டமைக்கவும். பகிரப்பட்ட அமைப்புகள் மற்றும் இரண்டாம் நிலை தோற்றம் அப்படியே இருக்கும்.</string>
+  <string name="morphe_caption_appearance_reset_secondary_detail">இரண்டாம் நிலை உரை, அளவு, வரிப் பின்னணி மற்றும் விளிம்புகளின் இயல்புநிலை மதிப்புகளை மீட்டமைக்கவும். பகிரப்பட்ட அமைப்புகள் மற்றும் முதன்மை தோற்றம் அப்படியே இருக்கும்.</string>
+  <string name="morphe_caption_appearance_reset_profile_detail">இந்த சுயவிவரத்திற்கான அனைத்து அமைப்புகளையும் அவற்றின் இயல்புநிலை மதிப்புகளுக்கு மீட்டமைக்கவும்.</string>
+  <string name="morphe_caption_appearance_shared_window">சாளரப் பின்னணி (பகிரப்பட்டது)</string>
+  <string name="morphe_caption_appearance_matches_primary">முதன்மைக்கு பொருந்துகிறது (%s)</string>
+  <string name="morphe_caption_appearance_matches_primary_style">முதன்மை பாணியுடன் பொருந்துகிறது</string>
+  <string name="morphe_caption_appearance_edge_default_detail">இயல்புநிலை (அசல் விளிம்பைப் பயன்படுத்தவும்)</string>
+  <string name="morphe_caption_appearance_font">எழுத்துரு குடும்பம்</string>
+  <string name="morphe_caption_appearance_text_color">உரை நிறம்</string>
+  <string name="morphe_caption_appearance_text_opacity">உரை ஒளிபுகும் தன்மை</string>
+  <string name="morphe_caption_appearance_line_color">வரிப் பின்னணி நிறம்</string>
+  <string name="morphe_caption_appearance_line_opacity">வரிப் பின்னணி ஒளிபுகும் தன்மை</string>
+  <string name="morphe_caption_appearance_window_color">சாளரப் பின்னணி நிறம்</string>
+  <string name="morphe_caption_appearance_window_opacity">சாளரப் பின்னணி ஒளிபுகும் தன்மை</string>
+  <string name="morphe_caption_appearance_shadow">விளிம்பு விளைவு</string>
+  <string name="morphe_caption_appearance_shadow_color">விளிம்பு நிறம்</string>
+  <string name="morphe_caption_appearance_outline">வெளிக்கோடு</string>
+  <string name="morphe_caption_appearance_text_group">உரை</string>
+  <string name="morphe_caption_appearance_line_group">வரிப் பின்னணி</string>
+  <string name="morphe_caption_appearance_window_group">சாளரப் பின்னணி</string>
+  <string name="morphe_caption_appearance_inherit">வாரிசுபெறு</string>
+  <string name="morphe_caption_appearance_default">இயல்புநிலை</string>
+  <string name="morphe_caption_appearance_sans_serif">சான்ஸ் செரிப்</string>
+  <string name="morphe_caption_appearance_serif">செரிப்</string>
+  <string name="morphe_caption_appearance_monospace">மோனோஸ்பேஸ்</string>
+  <string name="morphe_caption_appearance_condensed">சுருக்கப்பட்ட</string>
+  <string name="morphe_caption_appearance_hard_shadow">கடின நிழல்</string>
+  <string name="morphe_caption_appearance_soft_shadow">மென்மையான நிழல்</string>
+  <string name="morphe_caption_appearance_white">வெள்ளை</string>
+  <string name="morphe_caption_appearance_black">கருப்பு</string>
+  <string name="morphe_caption_appearance_yellow">மஞ்சள்</string>
+  <string name="morphe_caption_appearance_cyan">சியான்</string>
+  <string name="morphe_caption_appearance_green">பச்சை</string>
+  <string name="morphe_caption_appearance_red">சிவப்பு</string>
+  <string name="morphe_caption_appearance_blue">நீலம்</string>
+  <string name="morphe_caption_preview_primary">இந்த காலை பொழுது ஏரி அமைதியாக இருக்கிறது.</string>
+  <string name="morphe_caption_preview_secondary">இன்று காலை ஏரி அமைதியாக இருக்கிறது.</string>
 </resources>

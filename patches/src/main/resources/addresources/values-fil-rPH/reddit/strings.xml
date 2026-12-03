@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Ang mga dulo ay ganap na bilog</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Ang mga dulo ay may rounded corners</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Search button</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Ang Search ay isang bilog na button sa tabi ng navigation bar sa mga phone. Para ilagay ito sa loob ng bar, idagdag ang Search sa Edit navigation bar</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Ang Search ay isang bilog na button sa tabi ng navigation bar, o sa ilalim ng side rail sa mga tablet. Upang ilagay ito sa loob ng bar, idagdag ang Search sa Edit navigation bar</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Ang Search ay nasa itaas ng Home</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Hanapin</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Ipakita ang mga label</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Awtomatikong tinatanggap ang babala sa mature content kapag nagbubukas ng 18+ post. Kinakailangang naka-enable ang mature content sa mga setting ng Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Alisin ang notification suggestion dialog</string>
   <string name="morphe_remove_notification_dialog_summary">Awtomatikong itatanggal ang suhestiyon ng notipikasyon kapag binisita ang isang subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Permanenteng i-disable ang NSFW content</string>
+  <string name="morphe_permanently_disable_nsfw_summary">I-di-disable ang NSFW content at mga resulta ng NSFW search para sa lahat ng account at anonymous browsing. Hindi na ito maaaring bawiin</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Ang NSFW content at mga resulta ng NSFW search ay i-di-disable para sa lahat ng account at anonymous browsing.
+
+Hindi na ito maaaring i-off sa app. Mababawi lamang ito sa pamamagitan ng pag-clear ng app data."</string>
+  <string name="morphe_nsfw_blocked_title">Permanente nang naka-disable ang NSFW content</string>
+  <string name="morphe_nsfw_blocked_message">Hindi available ang content na ito dahil permanente nang naka-disable ang NSFW content.</string>
   <string name="morphe_remove_nsfw_dialog_title">Alisin ang NSFW warning dialog</string>
   <string name="morphe_remove_nsfw_dialog_summary">Awtomatikong tinatanggap ang babala sa NSFW na nilalaman kapag bumibisita sa isang subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (Primary)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Secondary)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (Tertiary)</string>
+  <string name="morphe_theme_wallpaper_title">Gamitin ang mga kulay ng wallpaper</string>
+  <string name="morphe_theme_wallpaper_summary_off">I-set ang mga background at accent color sa mga kulay mula sa iyong wallpaper</string>
+  <string name="morphe_theme_wallpaper_summary_on">Sumusunod ang mga kulay ng Theme sa iyong wallpaper</string>
+  <string name="morphe_theme_wallpaper_applied">Ang Theme ay naka-set sa mga kulay ng iyong wallpaper</string>
+  <string name="morphe_theme_material_you_strength_title">Lakas ng kulay ng Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Maliwanag</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Katamtaman</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Matingkad</string>
   <string name="morphe_theme_entry_dark_pink">Madilim na rosas</string>
   <string name="morphe_theme_entry_dark_blue">Madilim na asul</string>
   <string name="morphe_theme_entry_dark_green">Madilim na berde</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Maliwanag na orange</string>
   <string name="morphe_theme_entry_light_red">Maliwanag na pula</string>
   <string name="morphe_theme_accent_title">Accent na kulay</string>
+  <string name="morphe_theme_accent_summary">Mga link, highlight, upvote at mga filled button</string>
   <string name="morphe_theme_accent_color_title">Pasadyang accent color</string>
   <string name="morphe_theme_accent_color_summary">Kulay ng mga link, highlight, orange ng upvote at mga filled button</string>
-  <string name="morphe_theme_dark_title">Background ng madilim na tema</string>
+  <string name="morphe_theme_dark_title">Madilim na tema: pangunahing background</string>
+  <string name="morphe_theme_dark_summary">Sa likod ng mga feed, post at comment</string>
   <string name="morphe_theme_dark_color_title">Custom na madilim na likuran</string>
   <string name="morphe_theme_dark_color_summary">Kulay ng likuran ng madilim na tema</string>
-  <string name="morphe_theme_dark_secondary_title">Sekundaryong background ng madilim na tema</string>
+  <string name="morphe_theme_dark_secondary_title">Madilim na tema: mga box at button</string>
+  <string name="morphe_theme_dark_secondary_summary">Search field, mga button, card at iba pang mga raised box</string>
   <string name="morphe_theme_dark_secondary_color_title">Custom na sekundaryong background ng madilim na tema</string>
   <string name="morphe_theme_dark_secondary_color_summary">Field ng paghahanap, mga button at mga raised box ng madilim na tema</string>
-  <string name="morphe_theme_light_title">Likuran ng maliwanag na tema</string>
+  <string name="morphe_theme_light_title">Maliwanag na tema: pangunahing background</string>
+  <string name="morphe_theme_light_summary">Sa likod ng mga feed, post at comment</string>
   <string name="morphe_theme_light_color_title">Custom na maliwanag na likuran</string>
   <string name="morphe_theme_light_color_summary">Kulay ng likuran ng maliwanag na tema</string>
-  <string name="morphe_theme_light_secondary_title">Sekundaryong background ng maliwanag na tema</string>
+  <string name="morphe_theme_light_secondary_title">Light theme: mga box at button</string>
+  <string name="morphe_theme_light_secondary_summary">Search field, mga button, card at iba pang naka-angat na box</string>
   <string name="morphe_theme_light_secondary_color_title">Custom na sekundaryong background ng maliwanag na tema</string>
   <string name="morphe_theme_light_secondary_color_summary">Search field, mga button at mga raised box ng light theme</string>
   <string name="morphe_theme_logo_title">Kulayan ang Reddit logo</string>

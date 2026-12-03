@@ -1062,10 +1062,10 @@ Para mantê-lo funcionando durante a reprodução em segundo plano, defina o uso
   <string name="morphe_music_discord_rpc_templates_category_title">Texto</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Animar palavras sincronizadas suavemente</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Destaca cada palavra com um deslize suave, brilho e leve elevação enquanto é cantada. Desative para economizar bateria ou para um preenchimento nítido em dispositivos mais lentos</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Tocar no YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Pesquisando no YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Não encontrado no YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Nenhum link do Spotify encontrado</string>
+  <string name="morphe_music_open_music_links_share_label">Reproduzir no YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Procurando o YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Não encontrado no YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Nenhum link do Spotify, Apple Music ou Deezer encontrado</string>
 </resources>

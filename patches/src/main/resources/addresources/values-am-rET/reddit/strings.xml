@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">ጫፎቹ ሙሉ በሙሉ ክብ ናቸው</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">ጫፎቹ ክብ ማዕዘኖች አሏቸው</string>
   <string name="morphe_glass_navigation_bar_search_button_title">የፍለጋ ቁልፍ</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">ፍለጋ በስልኮች ላይ ከናቪጌሽን ባር አጠገብ ያለ ክብ በተን ነው። በባሩ ውስጥ ለማስቀመጥ፣ \"ናቪጌሽን ባርን አርም\" ውስጥ ፍለጋን ይጨምሩ</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">ፍለጋ ከናቪጌሽን ባሩ አጠገብ ያለ ክብ ቁልፍ ነው፣ ወይም በታብሌቶች ላይ ከጎን ባለው የናቪጌሽን ዘንግ ስር ይገኛል። በባሩ ውስጥ ለማስቀመጥ፣ \"ናቪጌሽን ባሩን አርትአ የፍለጋን\" ያክሉ</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">ፍለጋ በHome አናት ላይ ይገኛል</string>
   <string name="morphe_glass_navigation_bar_search_button_label">ፍለጋ</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">መለያዎችን አሳይ</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">የ18+ ፅሁፎችን ሲከፍቱ የበሰሉ ይዘቶች ማስጠንቀቂያን በራሱ ይቀበላል። ይህ እንዲያገለግል በReddit ቅንብሮች ውስጥ የበሰሉ ይዘቶች እንዲፈቀዱ ማድረግ ያስፈልጋል</string>
   <string name="morphe_remove_notification_dialog_title">የማሳወቂያ ጥቆማ ሳጥኑን አስወግድ</string>
   <string name="morphe_remove_notification_dialog_summary">አንድን subreddit በሚጎበኙበት ጊዜ የማሳወቂያ ጥቆማ ዲያሎጉን በራሱ ያስወግዳል</string>
+  <string name="morphe_permanently_disable_nsfw_title">የNSFW ይዘቶችን በቋሚነት አግድ</string>
+  <string name="morphe_permanently_disable_nsfw_summary">ለማንኛውም አካውንቶች እና ለስም አልባ ትصفህ የNSFW ይዘቶችን እና የNSFW ፍለጋ ውጤቶችን ያግዳል፡፡ ይህ ሊመለስ አይችልም</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"ለማንኛውም አካውንቶች እና ለስም አልባ ትصفህ የNSFW ይዘቶች እና የNSFW ፍለጋ ውጤቶች ይታገዳሉ።
+
+ይህ በ应用程序ው ውስጥ ሊጠፋ አይችልም። ሊመለስ የሚችለው የ应用程序ውን ዳታ በማጽዳት ብቻ ነው።"</string>
+  <string name="morphe_nsfw_blocked_title">የNSFW ይዘቶች በቋሚነት ታግደዋል</string>
+  <string name="morphe_nsfw_blocked_message">የNSFW ይዘቶች በቋሚነት ስለታገዱ ይህ ይዘት አይገኝም።</string>
   <string name="morphe_remove_nsfw_dialog_title">የNSFW ማስጠንቀቂያ ሳጥኑን አስወግድ</string>
   <string name="morphe_remove_nsfw_dialog_summary">አንድን subreddit በሚጎበኙበት ጊዜ የ NSFW ይዘት ማስጠንቀቂያን በራሱ ይቀበላል</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (ቀዳሚ)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (ሁለተኛ)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (ሶስተኛ)</string>
+  <string name="morphe_theme_wallpaper_title">የዎልፔፐር ቀለሞችን ይጠቀሙ</string>
+  <string name="morphe_theme_wallpaper_summary_off">የጀርባ ምስሎችን እና የጥበቃ ቀለሙን ከዎልፔፐርዎ ቀለሞች ጋር ያገናኙ</string>
+  <string name="morphe_theme_wallpaper_summary_on">የቲም ቀለሞች ዎልፔፐርዎን ይከተላሉ</string>
+  <string name="morphe_theme_wallpaper_applied">ቲም በዎልፔፐር ቀለሞችዎ ተሰርቷል</string>
+  <string name="morphe_theme_material_you_strength_title">የMaterial You የቀለም ጥንካሬ</string>
+  <string name="morphe_theme_material_you_strength_entry_light">ቀላል</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">መካከለኛ</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">ደመቅ ያለ</string>
   <string name="morphe_theme_entry_dark_pink">ጥቁር ሮዝ</string>
   <string name="morphe_theme_entry_dark_blue">ጥቁር ሰማያዊ</string>
   <string name="morphe_theme_entry_dark_green">ጥቁር አረንጓዴ</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">ቀላል ብርቱካናማ</string>
   <string name="morphe_theme_entry_light_red">ቀላል ቀይ</string>
   <string name="morphe_theme_accent_title">የጎላ ቀለም</string>
+  <string name="morphe_theme_accent_summary">ሊንኮች፣ ዋና ዋና ነጥቦች፣ የድምጽ ምርጫዎች እና የተሞሉ ቁልፎች</string>
   <string name="morphe_theme_accent_color_title">ብጁ የድምቀት ቀለም</string>
   <string name="morphe_theme_accent_color_summary">የሊንኮች፣ የድምቀቶች፣ የላይኛው ድምጽ ብርቱካናማ ቀለም እና የተሞሉ ቁልፎች ቀለም</string>
-  <string name="morphe_theme_dark_title">የጥቁር ጭብጥ ዳራ</string>
+  <string name="morphe_theme_dark_title">ጥቁር ገጽታ፦ ዋና ዳራ</string>
+  <string name="morphe_theme_dark_summary">ከፊዶች፣ ጽሁፎች እና አስተያየቶች በስተጀርባ</string>
   <string name="morphe_theme_dark_color_title">ብጁ ጥቁር ዳራ</string>
   <string name="morphe_theme_dark_color_summary">የጥቁር ጭብጥ የዳራ ቀለም</string>
-  <string name="morphe_theme_dark_secondary_title">የጥቁር ጭብጥ ሁለተኛ ደረጃ ዳራ</string>
+  <string name="morphe_theme_dark_secondary_title">ጥቁር ገጽታ፦ ሳጥኖች እና ቁልፎች</string>
+  <string name="morphe_theme_dark_secondary_summary">የፍለጋ መስክ፣ ቁልፎች፣ ካርዶች እና ሌሎች ጎልተው የወጡ ሳጥኖች</string>
   <string name="morphe_theme_dark_secondary_color_title">ብጁ ጥቁር ሁለተኛ ደረጃ ዳራ</string>
   <string name="morphe_theme_dark_secondary_color_summary">የጥቁር ጭብጥ የፍለጋ መስክ፣ ቁልፎች እና ከፍ ያሉ ሳጥኖች</string>
-  <string name="morphe_theme_light_title">የቀላጭ ጭብጥ ዳራ</string>
+  <string name="morphe_theme_light_title">ነጭ ገጽታ፦ ዋና ዳራ</string>
+  <string name="morphe_theme_light_summary">ከፊድ፣ ከፖስቶች እና ከአስተያየቶች በስተጀርባ</string>
   <string name="morphe_theme_light_color_title">ብጁ የቀላጭ ዳራ</string>
   <string name="morphe_theme_light_color_summary">የቀላጭ ጭብጥ የዳራ ቀለም</string>
-  <string name="morphe_theme_light_secondary_title">የቀለል ያለ ጭብጥ ሁለተኛ ደረጃ ዳራ</string>
+  <string name="morphe_theme_light_secondary_title">ቀለል ያለ ጭብጥ፦ ሳጥኖች እና ቁልፎች</string>
+  <string name="morphe_theme_light_secondary_summary">የፍለጋ መስክ፣ ቁልፎች፣ ካርዶች እና ሌሎች ከፍ ያሉ ሳጥኖች</string>
   <string name="morphe_theme_light_secondary_color_title">ብጁ የቀለል ያለ ሁለተኛ ደረጃ ዳራ</string>
   <string name="morphe_theme_light_secondary_color_summary">የቀለል ያለ ጭብጥ የፍለጋ መስክ፣ ቁልፎች እና ከፍ ያሉ ሳጥኖች</string>
   <string name="morphe_theme_logo_title">የReddit አርማን ቀለም ይቀይሩ</string>

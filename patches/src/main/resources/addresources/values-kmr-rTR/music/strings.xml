@@ -1067,10 +1067,10 @@ Ji bo ku di lîstinkirina li piştperdeyê de dewam bike, bikaranîna bataryayê
   <string name="morphe_music_discord_rpc_templates_category_title">Tekst</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Peydaniyên hevseng bi awayekî nerm animate bike</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Her peyvekî bi şûveyek nerm, ronahî û hinekî bilindkirinê nîşan dide gava ku tê stran kirin. Ji bo parastina bataryayê yan jî ji bo tijekirineke tûj li ser amûrên hêdî, vegire</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Li ser YouTube Music lê bide</string>
-  <string name="morphe_music_open_spotify_links_searching">Li YouTube Music digere</string>
-  <string name="morphe_music_open_spotify_links_not_found">Li ser YouTube Music nehat dîtin</string>
-  <string name="morphe_music_open_spotify_links_no_link">Tu lêkdanên Spotify nehatin dîtin</string>
+  <string name="morphe_music_open_music_links_share_label">Li ser YouTube Music bipilîne</string>
+  <string name="morphe_music_open_music_links_searching">Li YouTube Music digere</string>
+  <string name="morphe_music_open_music_links_not_found">Li ser YouTube Music nehat dîtin</string>
+  <string name="morphe_music_open_music_links_no_link">Tu linkên Spotify, Apple Music an Deezer nehatin dîtin</string>
 </resources>

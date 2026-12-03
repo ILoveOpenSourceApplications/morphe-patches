@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Sereyên wê bi temamî geş in</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Sereyên wê kûncekên geş kirî ne</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Bişkoja Search</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Lêgerîn li ser telefonan bişkojeke bazî ye ku li kêleka şirîta navîgasyonê ye. Ji bo ku wê bixin hundurê şirîtê, Lêgerînê li Edit navigation bar zêde bikin</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Lêgerîn bişkokeke gilger e li cem şirîta navberê, an li bin railê alîkariyê li ser tabletan. Ji bo ku wê bixe nav şirîtê, Lêgerînê di Edit navigation bar de zêde bike</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Search li serê Sêriê ye</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Lêgerîn</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Nîşanbidana navnîşanên</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Dema ku postek 18+ tê vekirin, hişyariya naveroka guncav bi şêweyekî otomatîk qebûl dike. Divê naveroka guncav di mîhengên Reddit de hatibe çalak kirin</string>
   <string name="morphe_remove_notification_dialog_title">Ragihînerê îfadekirinê derxiste</string>
   <string name="morphe_remove_notification_dialog_summary">Bi serî de pêşniyara daxuyaniya agahiyê paşde dikit dema ku tu subredditê dîsan serdan dikî</string>
+  <string name="morphe_permanently_disable_nsfw_title">Naforî NSFW bi taybetî betalkirin</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Naforî NSFW û encamên lêgerîna NSFW ji bo hemû hesab û gerîdana anonîm betal dike. Ev nayê vegerandin</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Naforî NSFW û encamên lêgerîna NSFW ji bo hemû hesab û gerîdana anonîm dê bêne aktîvkirin.
+
+Ev di hundirê sepanê de nayê vekirin. Tenê paqijkirina daneyên sepanê wê vegerîne."</string>
+  <string name="morphe_nsfw_blocked_title">Naforî NSFW bi taybetî hat betalkirin</string>
+  <string name="morphe_nsfw_blocked_message">Ev naverok bernivîs e ji ber ku naforî NSFW bi taybetî hat betalkirin.</string>
   <string name="morphe_remove_nsfw_dialog_title">Ragihînerê îfadekirinê ji holê erxe</string>
   <string name="morphe_remove_nsfw_dialog_summary">Otomatîkî pejirandina hişyariya naveroka Nsfw dema serdanek subredditê de</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (Sereke)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Duwem)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (Sêyem)</string>
+  <string name="morphe_theme_wallpaper_title">Rengên wallpaperê bikar bîne</string>
+  <string name="morphe_theme_wallpaper_summary_off">Paşbingeh û rengê bingehîn li gorî rengên wallpaperêya te belge bike</string>
+  <string name="morphe_theme_wallpaper_summary_on">Rengên temayê li gorî wallpaperêya te ne</string>
+  <string name="morphe_theme_wallpaper_applied">Temay li gorî rengên wallpaperêya te hatiye belgekirin</string>
+  <string name="morphe_theme_material_you_strength_title">Hêza rengê Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Ronahî</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Nivîn</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Zindî</string>
   <string name="morphe_theme_entry_dark_pink">Pembeke tarî</string>
   <string name="morphe_theme_entry_dark_blue">Şînê tarî</string>
   <string name="morphe_theme_entry_dark_green">Keskê tarî</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Porteqalîya ronahî</string>
   <string name="morphe_theme_entry_light_red">Sorîya ronahî</string>
   <string name="morphe_theme_accent_title">Rengê aksentê</string>
+  <string name="morphe_theme_accent_summary">Gihêr, destnîşan, dengên jor û bişkokên tije</string>
   <string name="morphe_theme_accent_color_title">Rengê lêzêdeyî yê taybet</string>
   <string name="morphe_theme_accent_color_summary">Rengê girêdanan, nîşanînan, rengê porteqalî yê vote-yên jor û bişkokên tije</string>
-  <string name="morphe_theme_dark_title">Paşxaneya temaya tarî</string>
+  <string name="morphe_theme_dark_title">Temaya tarî: paşxaneya sereke</string>
+  <string name="morphe_theme_dark_summary">Li pişt fîdan, post û şiroveyan</string>
   <string name="morphe_theme_dark_color_title">Paşxana tarî ya taybet</string>
   <string name="morphe_theme_dark_color_summary">Rengê paşxana temaya tarî</string>
-  <string name="morphe_theme_dark_secondary_title">Paşxaneya ducu ya temaya tarî</string>
+  <string name="morphe_theme_dark_secondary_title">Temaya tarî: qutî û bişkok</string>
+  <string name="morphe_theme_dark_secondary_summary">Qada lêgerînê, bişkok, kart û qutiyên din ên bilind</string>
   <string name="morphe_theme_dark_secondary_color_title">Paşxaneya ducu ya tarî ya taybet</string>
   <string name="morphe_theme_dark_secondary_color_summary">Qada lêgerîna, bişkok û sandoqên bilind ên temaya tarî</string>
-  <string name="morphe_theme_light_title">Paşxaneya temaya ronî</string>
+  <string name="morphe_theme_light_title">Temaya ron: paşxaneya sereke</string>
+  <string name="morphe_theme_light_summary">Li pişt feedan, postan û şîroveyan</string>
   <string name="morphe_theme_light_color_title">Paşxana ronî ya taybet</string>
   <string name="morphe_theme_light_color_summary">Rengê paşxana temaya ronî</string>
-  <string name="morphe_theme_light_secondary_title">Paşxaneya ducu ya temaya ronî</string>
+  <string name="morphe_theme_light_secondary_title">Temaya ron: qutî û bişkok</string>
+  <string name="morphe_theme_light_secondary_summary">Qada lêgerînegê, bişkok, kartan û qutiyên din ên bilind</string>
   <string name="morphe_theme_light_secondary_color_title">Paşxaneya ducu ya ronî ya taybet</string>
   <string name="morphe_theme_light_secondary_color_summary">Qada lêgerînê, bişkok û sandoqên bilind ên temayê ronî</string>
   <string name="morphe_theme_logo_title">Logo ya Reddit reng bike</string>

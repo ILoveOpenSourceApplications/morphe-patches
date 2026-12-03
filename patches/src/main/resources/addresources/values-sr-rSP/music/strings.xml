@@ -1064,10 +1064,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">Текст</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Глатка анимација синхронизованих речи</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Истиче сваку реч нежним прелазом, сјајем и благим подизањем док се пева. Искључите да бисте уштеделили батерију или за оштрије приказивање на споријим уређајима</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Пусти на YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Претраживање YouTube Music-а</string>
-  <string name="morphe_music_open_spotify_links_not_found">Није пронађено на YouTube Music-у</string>
-  <string name="morphe_music_open_spotify_links_no_link">Spotify линк није пронађен</string>
+  <string name="morphe_music_open_music_links_share_label">Пусти на YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Претраживање YouTube Music-a</string>
+  <string name="morphe_music_open_music_links_not_found">Није пронађено на YouTube Music-u</string>
+  <string name="morphe_music_open_music_links_no_link">Није пронађен линк за Spotify, Apple Music или Deezer</string>
 </resources>

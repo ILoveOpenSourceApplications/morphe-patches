@@ -180,7 +180,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_on">Iziphetho ziyindilinga ngokuphelele</string>
   <string name="morphe_glass_navigation_bar_round_ends_summary_off">Iziphetho zinemigca eyindilinga</string>
   <string name="morphe_glass_navigation_bar_search_button_title">Inkinobho yokusesha</string>
-  <string name="morphe_glass_navigation_bar_search_button_summary_on">Ukusesha kuyinkinobho eyindilinga eseduze nebhala lokuqondisa kumafoni. Ukuze uyifake phakathi kwebhala, faka uSesha kuHlela ibhala lokuqondisa</string>
+  <string name="morphe_glass_navigation_bar_search_button_summary_on">Ukusesha kuwunononina oyindilinga oseceleni kwebha yokuzisezela, noma ngaphansi kwe-side rail kuma-tablet. Ukuze ukubeke phakathi kwebha, faka uKusesha ku-Edit navigation bar</string>
   <string name="morphe_glass_navigation_bar_search_button_summary_off">Ukusesha kusephezulu kwe-Home</string>
   <string name="morphe_glass_navigation_bar_search_button_label">Sesha</string>
   <string name="morphe_glass_navigation_bar_show_labels_title">Khombisa ama-label</string>
@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Yamukela ngokuzenzakalela isixwayiso socishe ovuthile lapho uvula iphosti ye-18+. Kudingeka okuqukethwe okuvuthile kuvunyelwe kuzilungiselelo zeReddit</string>
   <string name="morphe_remove_notification_dialog_title">Susa i-dialog ya-notification suggestion</string>
   <string name="morphe_remove_notification_dialog_summary">Iqeda ngokuzenzakalela idayalogi yesiphakamiso sesaziso lapho uvakashela i-subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Vala okuphakathi kwezinto ze-NSFW unomphela</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Kuvala okuphakathi kwezinto ze-NSFW nemiphumela yokusesha ye-NSFW kuzo zonke izakhali nokubheka ngokungaziwa. Lokhu akuveleki ukukuhoxisa</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Okuphakathi kwezinto ze-NSFW nemiphumela yokusesha ye-NSFW kuzovalwa kuzo zonke izakhali nokubheka ngokungaziwa.
+
+Lokhu angeke kuvalwe ohlelweni lwe-app. Ukusula idatha ye-app kuphela okungakuhoxisa."</string>
+  <string name="morphe_nsfw_blocked_title">Okuphakathi kwezinto ze-NSFW kuvaliwe unomphela</string>
+  <string name="morphe_nsfw_blocked_message">Loku okuphakathi akutholakali ngoba okuphakathi kwezinto ze-NSFW kuvaliwe unomphela.</string>
   <string name="morphe_remove_nsfw_dialog_title">Susa i-dialog yewarning ye-NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Iamukela ngokuzenzakalela isixwayiso socingo lwe-NSFW lapho uvakashela i-subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
@@ -406,6 +413,14 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_material_you_primary">Material You (Primary)</string>
   <string name="morphe_theme_entry_material_you_secondary">Material You (Secondary)</string>
   <string name="morphe_theme_entry_material_you_tertiary">Material You (Tertiary)</string>
+  <string name="morphe_theme_wallpaper_title">Sebenzisa imibala ye-wallpaper</string>
+  <string name="morphe_theme_wallpaper_summary_off">Setha imbala yengemuva nembala ogqamile kube imibala evela ku-wallpaper yakho</string>
+  <string name="morphe_theme_wallpaper_summary_on">Imibala ye-Theme ilandela i-wallpaper yakho</string>
+  <string name="morphe_theme_wallpaper_applied">I-Theme isethiwe emibaleni ye-wallpaper yakho</string>
+  <string name="morphe_theme_material_you_strength_title">Amandla ombala we-Material You</string>
+  <string name="morphe_theme_material_you_strength_entry_light">Okukhanyayo</string>
+  <string name="morphe_theme_material_you_strength_entry_medium">Okusephakathi</string>
+  <string name="morphe_theme_material_you_strength_entry_vivid">Okugqamile</string>
   <string name="morphe_theme_entry_dark_pink">Opinki omnyama</string>
   <string name="morphe_theme_entry_dark_blue">Oluhlaza olumnyama</string>
   <string name="morphe_theme_entry_dark_green">Okuluhlaza okumnyama</string>
@@ -419,18 +434,23 @@ Second \"item\" text"</string>
   <string name="morphe_theme_entry_light_orange">Owolulwine olukhanyayo</string>
   <string name="morphe_theme_entry_light_red">Obomvu obukhanyayo</string>
   <string name="morphe_theme_accent_title">Umbala ogqamile</string>
+  <string name="morphe_theme_accent_summary">Izixhumanisi, okugqamisiwe, ukuvota ngezinkanyezi kanye nezinkinobho ezigcwele</string>
   <string name="morphe_theme_accent_color_title">Umbala ogqamile oyi-custom</string>
   <string name="morphe_theme_accent_color_summary">Umbala wezixhumanisi, okugqamile, i-orange ye-upvote nezinobho ezigcwele</string>
-  <string name="morphe_theme_dark_title">Isizindalo sesihloko esimnyama</string>
+  <string name="morphe_theme_dark_title">Indlela emnyama: ingemuva eliyinhloko</string>
+  <string name="morphe_theme_dark_summary">Emva kwe-feed, izithombe kanye nemibono</string>
   <string name="morphe_theme_dark_color_title">Isizindaba esimnyama esikhethekile</string>
   <string name="morphe_theme_dark_color_summary">Umbala wesizindaba sethemba elimnyama</string>
-  <string name="morphe_theme_dark_secondary_title">Isizindalo sesibili sethimu emnyama</string>
+  <string name="morphe_theme_dark_secondary_title">Indlela emnyama: amabhokisi nezinkinobho</string>
+  <string name="morphe_theme_dark_secondary_summary">Inkundla yokusesha, izinkinobho, amakhadi namabhokisi aphakeme</string>
   <string name="morphe_theme_dark_secondary_color_title">Isizindalo sesibili esikhethiwe semnyama</string>
   <string name="morphe_theme_dark_secondary_color_summary">Inkundla yokusesha, izinkinobho namabhokisi aphakeme ethimu emnyama</string>
-  <string name="morphe_theme_light_title">Isizindaba sethemba elikhanyayo</string>
+  <string name="morphe_theme_light_title">Indlela ekhanyayo: ingemuva eliyinhloko</string>
+  <string name="morphe_theme_light_summary">Ngemuva kwe-feeds, izintshumayelo namakhomenti</string>
   <string name="morphe_theme_light_color_title">Isizindaba esikhanyayo esikhethekile</string>
   <string name="morphe_theme_light_color_summary">Umbala wesizindaba sethemba elikhanyayo</string>
-  <string name="morphe_theme_light_secondary_title">Isizindalo sesibili sethimu ekhanyayo</string>
+  <string name="morphe_theme_light_secondary_title">I-theme ekhanyayo: amabhokisi nezinkinobho</string>
+  <string name="morphe_theme_light_secondary_summary">Inkundla yokusesha, izinkinobho, amakhadi namanye amabhokisi aphakeme</string>
   <string name="morphe_theme_light_secondary_color_title">Isizindalo sesibili esikhethiwe esikhanyayo</string>
   <string name="morphe_theme_light_secondary_color_summary">Inkundla yokusesha, izinkinobho namabhokisi aphakeme ethemba lokukhanya</string>
   <string name="morphe_theme_logo_title">Faka umbala kulogo weReddit</string>

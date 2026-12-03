@@ -21,7 +21,6 @@ Second \"item\" text"</string>
   <!-- 'Summarize the video' should be translated using the same localized wording YouTube displays for the suggestion of the Ask panel. -->
   <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
   <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
-  <!-- 'Ask' should be translated using the same localized wording YouTube displays for the Ask button under a video. -->
   <!-- interaction.autoplay.autoplayControlPatch -->
   <!-- interaction.cast.castingPatch -->
   <!-- interaction.channelsearch.channelSearchPatch -->
@@ -268,4 +267,6 @@ Second \"item\" text"</string>
   <!-- Shared YouTube strings -->
   <string name="morphe_search">શોધો</string>
   <!-- 'Watch later' should be translated using the same localized wording YouTube displays for the playlist. -->
+  <string name="morphe_caption_appearance_none">કોઈપણ નહિ </string>
+  <string name="morphe_caption_appearance_default">ડિફૉલ્ટ</string>
 </resources>

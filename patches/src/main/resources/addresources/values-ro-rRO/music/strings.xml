@@ -1062,10 +1062,10 @@ Activarea crossfade modifică aceste setări pentru tine. Aplicația va reporni 
   <string name="morphe_music_discord_rpc_templates_category_title">Text</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Animarea fluidă a cuvintelor sincronizate</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Evidențiază fiecare cuvânt cu o trecere soft, strălucire și o ușoară ridicare în momentul în care este cântat. Dezactivează pentru a economisi bateria sau pentru o afișare rapidă pe dispozitivele mai lente</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Redu pe YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Căutare pe YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Nu a fost găsit pe YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Nu a fost găsit niciun link Spotify</string>
+  <string name="morphe_music_open_music_links_share_label">Redu pe YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Se caută pe YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Nu a fost găsit pe YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Nu a fost găsit niciun link Spotify, Apple Music sau Deezer</string>
 </resources>

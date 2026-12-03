@@ -131,6 +131,55 @@ Gusa Sawa ili kufungua Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Kliyenti ya kawaida</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Tumia QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Tumia QuackJS badala ya yt-dlp-ejs (WebView) kwa ajili ya deobfuscation</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptlets za injini ya JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Kodi ya JavaScript inakimbizwa katika injini ya JavaScript ya WebView (V8), kabla ya JavaScript ya kidirisha cha kuchezea kupakiwa
+
+Injini huondoa uficho wa mitiririko ya video ya wateja wanaohitaji tu"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Inajiendesha mara moja wakati injini ya JavaScript inapoanza, katika upeo wa kimataifa, kabla ya JavaScript ya kidirisha cha kuchezea kupakiwa
+// Kosa linaonyeshwa katika notification. Anzisha upya programu baada ya mabadiliko
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Scriptlets za injini ya JavaScript zimeshindwa: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Scriptlet za ukurasa wa tovuti</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Kodi ya JavaScript inayojiendesha kwenye ukurasa wa tovuti ambao wateja wa Web na Mobile Web hufungua ili kupata kikao cha utiririshaji, wakati ukurasa unapoanza kupakia
+
+Kosa linaweza kusimamisha utiririshaji wa video wa wateja hawa"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Inajiendesha mara moja katika kila ukurasa, wakati ukurasa unapoanza kupakia, kabla ya kicheza video cha ukurasa
+// Kosa huonyeshwa kwenye notification. Anzisha upya programu baada ya mabadiliko
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Scriptlets za ukurasa wa tovuti zimeshindwa: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Kuingia kwa \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' inahitaji kuingia kando. Gusa hapa ili kuendelea</string>

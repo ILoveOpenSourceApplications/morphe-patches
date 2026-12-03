@@ -1067,10 +1067,10 @@ Damit dies während der Wiedergabe im Hintergrund funktioniert, setze die Akkunu
   <string name="morphe_music_discord_rpc_templates_category_title">Text</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Synchronisierte Wörter fließend animieren</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Hebt jedes Wort beim Singen mit einem sanften Wischer, Leuchten und leichtem Anheben hervor. Zum Energiesparen oder für eine scharfe Darstellung auf langsameren Geräten ausschalten</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Auf YouTube Music abspielen</string>
-  <string name="morphe_music_open_spotify_links_searching">Suche auf YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Auf YouTube Music nicht gefunden</string>
-  <string name="morphe_music_open_spotify_links_no_link">Kein Spotify-Link gefunden</string>
+  <string name="morphe_music_open_music_links_share_label">Auf YouTube Music abspielen</string>
+  <string name="morphe_music_open_music_links_searching">Suche auf YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Auf YouTube Music nicht gefunden</string>
+  <string name="morphe_music_open_music_links_no_link">Kein Spotify-, Apple Music- oder Deezer-Link gefunden</string>
 </resources>

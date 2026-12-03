@@ -131,6 +131,55 @@ Ustawić %2$s jako domyślnego klienta?"</string>
   <string name="morphe_spoof_video_streams_client_type_title">Domyślny klient</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Użyj QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Używa QuackJS zamiast yt-dlp-ejs (WebView) do deobfuskacji</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Skrypty silnika JS</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Kod JS uruchamiany w silniku JS komponentu WebView (V8) przed załadowaniem kodu JS odtwarzacza
+
+​Silnik deobfuskuje strumienie filmów tylko dla klientów, którzy tego wymagają"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Uruchamiany raz przy starcie silnika JS, w zasięgu globalnym, przed załadowaniem kodu JS odtwarzacza
+// Błąd jest wyświetlany w dymku. Uruchom ponownie aplikację po wprowadzeniu zmian
+
+// Zmień kod odtwarzacza przed jego użyciem
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('tekst do znalezienia', 'nowy tekst'), hash);
+
+// Zdefiniuj, co odtwarzacz odczytuje ze strony: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Owiń wbudowaną funkcję wywoływaną przez odtwarzacz i skrypty deobfuskujące
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Błąd skryptów silnika JS: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Skrypty strony internetowej</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Kod JS uruchamiany na stronie internetowej otwieranej przez klientów Web i Mobile Web w celu uzyskania sesji strumieniowania, w momencie rozpoczęcia ładowania strony
+
+​Błąd może zatrzymać strumienie filmów tych klientów"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Uruchamiany raz na każdej stronie w momencie rozpoczęcia jej ładowania, przed odtwarzaczem strony
+// Błąd jest wyświetlany w dymku. Uruchom ponownie aplikację po wprowadzeniu zmian
+
+// Ustaw wartość, zanim odtwarzacz strony ją odczyta
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Owiń funkcję strony, np. jej żądania sieciowe
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Zmień dane odczytywane przez stronę
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Uruchom kod po załadowaniu strony. console.error jest widoczne w dzienniku debugowania
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Skrypty strony internetowej nie powiodły się: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Logowanie \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\"Android VR\" wymaga osobnego logowania. Dotknij tutaj, aby kontynuować</string>

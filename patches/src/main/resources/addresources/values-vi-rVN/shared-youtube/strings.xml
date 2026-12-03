@@ -131,6 +131,55 @@ Nhấn OK để mở Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Client mặc định</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Sử dụng QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Sử dụng QuackJS thay vì yt-dlp-ejs (WebView) để khử xáo trộn</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptlet của công cụ JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Mã JavaScript chạy trong công cụ JavaScript của WebView (V8), trước khi JavaScript của trình phát được tải
+
+Công cụ chỉ giải mã các luồng video của những khách hàng yêu cầu điều đó"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Chạy một lần khi công cụ JavaScript khởi động, trong phạm vi toàn cục, trước khi JavaScript của trình phát được tải
+// Một lỗi sẽ được hiển thị trong thông báo toast. Khởi động lại ứng dụng sau khi thay đổi
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Scriptlet của công cụ JavaScript bị lỗi: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Các scriptlet của trang web</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Mã JavaScript chạy trong trang web mà các máy khách Web và Mobile Web mở để lấy phiên phát trực tuyến, khi trang bắt đầu tải
+
+Một lỗi có thể làm dừng các luồng video của các máy khách này"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Chạy một lần trong mỗi trang, khi trang bắt đầu tải, trước trình phát của trang
+// Một lỗi sẽ được hiển thị trong thông báo. Khởi động lại ứng dụng sau khi thay đổi
+
+// Set a value before the player of the page reads it
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Wrap a function of the page, such as its network requests
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Change the data the page reads
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Run code once the page is loaded. console.error is shown in the debug log
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Scriptlet của trang web bị lỗi: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Đăng nhập \'Android VR\'</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' yêu cầu đăng nhập riêng. Nhấn vào đây để tiếp tục</string>

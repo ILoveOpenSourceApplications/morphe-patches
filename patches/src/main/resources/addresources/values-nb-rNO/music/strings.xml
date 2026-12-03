@@ -1067,10 +1067,10 @@ For at dette skal fungere under avspilling i bakgrunnen, må batteribruken for Y
   <string name="morphe_music_discord_rpc_templates_category_title">Tekst</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">Animer synkroniserte ord jevnt</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">Uthever hvert ord med en myk sveip, glød og et lett løft når det synges. Slå av for å spare batteri eller for en skarpere utfylling på tregere enheter</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">Spill på YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">Søker i YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">Ikke funnet på YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_no_link">Ingen Spotify-lenke funnet</string>
+  <string name="morphe_music_open_music_links_share_label">Spill av på YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">Søker i YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">Ikke funnet på YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">Ingen Spotify-, Apple Music- eller Deezer-lenke funnet</string>
 </resources>

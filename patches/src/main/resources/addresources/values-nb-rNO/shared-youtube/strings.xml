@@ -131,6 +131,55 @@ Trykk OK for å åpne Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Standardklient</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Bruk QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Bruk QuackJS i stedet for yt-dlp-ejs (WebView) for deobfuskering</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Skriptletter for JavaScript-motor</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"JavaScript-kode som kjøres i WebView-en sin JavaScript-motor (V8), før spillerens JavaScript lastes inn
+
+Motoren deobfuskere kun videostrømmene til klientene som krever det"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Kjøres én gang når JavaScript-motoren starter, i det globale området, før spillerens JavaScript lastes inn
+// En feil vises i en varsling. Start appen på nytt etter en endring
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Skriptletter for JavaScript-motor mislyktes: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Skriptletter for nettsider</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"JavaScript-kode som kjøres på nettsiden som Web- og Mobile Web-klientene åpner for å hente strømmingssesjonen, når siden begynner å lastes
+
+En feil kan stoppe videostrømmene til disse klientene"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Kjøres én gang på hver side, når siden begynner å lastes, før spilleren på siden
+// En feil vises i et varsel. Start appen på nytt etter en endring
+
+// Set en verdi før spilleren på siden leser den
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Pakk inn en funksjon på siden, for eksempel nettverksforespørsler
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Endre dataene siden leser
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Kjør kode når siden er lastet. console.error vises i feilsøkingsloggen
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Skriptlett for nettside mislyktes: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Pålogging for \"Android VR\"</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\"Android VR\" krever en separat pålogging. Trykk her for å fortsette</string>

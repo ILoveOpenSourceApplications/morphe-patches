@@ -1067,10 +1067,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">دەق</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">جوڵاندنی وشە هاوخونراوەکان بە شێوەیەکی نەرم</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">هەر وشەیەک بە شێوەیەکی نەرم و درەوشاوە و کەمێک بەرزبوونەوە نیشان دەدات کاتێک دەوترێت. بۆ پاشکەوتکردنی باتری یان بۆ بەکارهێنانی ئامێری خاوتر، گوێی بپایە</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">لێبدان لە YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">گەڕان لە YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">لە YouTube Music نەدۆرا</string>
-  <string name="morphe_music_open_spotify_links_no_link">هیچ لینکێکی Spotify نەدۆرا</string>
+  <string name="morphe_music_open_music_links_share_label">لێبدە لە YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">گەڕان لە YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">نەدۆزرایەوە لە YouTube Music</string>
+  <string name="morphe_music_open_music_links_no_link">هیچ لینکێکی Spotify, Apple Music یاخود Deezer نەدۆزرایەوە</string>
 </resources>

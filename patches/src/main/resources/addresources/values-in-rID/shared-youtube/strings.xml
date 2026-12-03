@@ -131,6 +131,55 @@ Ketuk OK untuk membuka Android System WebView."</string>
   <string name="morphe_spoof_video_streams_client_type_title">Klien bawaan</string>
   <string name="morphe_spoof_video_streams_player_js_quack_title">Gunakan QuackJS</string>
   <string name="morphe_spoof_video_streams_player_js_quack_summary">Gunakan QuackJS sebagai pengganti yt-dlp-ejs (WebView) untuk deobfuscation</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_title">Scriptlet mesin JavaScript</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_summary">"Kode JavaScript yang dijalankan di mesin JavaScript WebView (V8), sebelum JavaScript pemutar dimuat
+
+Mesin hanya melakukan deobfuskasi pada aliran video klien yang memerlukannya"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_hint">"// Berjalan sekali saat mesin JavaScript dimulai, dalam cakupan global, sebelum JavaScript pemutar dimuat
+// Kesalahan ditampilkan dalam notification. Mulai ulang aplikasi setelah ada perubahan
+
+// Change the code of the player before it is used
+const playerSetter = setPlayer;
+setPlayer = (code, hash) =&gt; playerSetter(code.replace('text to find', 'new text'), hash);
+
+// Define what the player reads from the page: window, document, navigator, self
+globalThis.navigator = { userAgent: 'Mozilla/5.0' };
+
+// Wrap a built-in function, which the player and the deobfuscation scripts call
+const split = String.prototype.split;
+String.prototype.split = function (...args) {
+  return split.apply(this, args);
+};"</string>
+  <string name="morphe_spoof_video_streams_player_js_scriptlets_failed">Scriptlet mesin JavaScript gagal: %s</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_title">Skriplet halaman situs web</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_summary">"Kode JavaScript dijalankan di halaman situs web yang dibuka oleh klien Web dan Mobile Web untuk mendapatkan sesi streaming, saat halaman mulai dimuat
+
+Kesalahan dapat menghentikan aliran video dari klien-klien ini"</string>
+  <!-- Translate only the lines that start with //, the other lines are code. -->
+  <string name="morphe_spoof_video_streams_website_scriptlets_hint">"// Berjalan sekali di setiap halaman, saat halaman mulai dimuat, sebelum pemutar halaman
+// Kesalahan ditampilkan dalam notifikasi. Mulai ulang aplikasi setelah ada perubahan
+
+// Setel nilai sebelum pemutar halaman membacanya
+Object.defineProperty(window, 'exampleFlag', { value: false });
+
+// Bungkus fungsi halaman, seperti permintaan jaringannya
+const pageFetch = window.fetch;
+window.fetch = function (input, init) {
+  return pageFetch.apply(this, arguments);
+};
+
+// Ubah data yang dibaca halaman
+const parse = JSON.parse;
+JSON.parse = function (text, reviver) {
+  return parse.apply(this, arguments);
+};
+
+// Jalankan kode setelah halaman dimuat. console.error ditampilkan di log debug
+document.addEventListener('DOMContentLoaded', () =&gt; {
+  console.error(document.title);
+});"</string>
+  <string name="morphe_spoof_video_streams_website_scriptlets_failed">Scriptlet halaman situs web gagal: %s</string>
   <!-- Ensure this translation matches the translation of morphe_spoof_video_streams_no_clients_suggest_vr_toast -->
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Masuk \'Android VR\'</string>
   <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">\'Android VR\' memerlukan masuk secara terpisah. Ketuk di sini untuk melanjutkan</string>

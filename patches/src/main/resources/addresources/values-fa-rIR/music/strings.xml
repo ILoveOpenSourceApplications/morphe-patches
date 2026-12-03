@@ -1067,10 +1067,10 @@ Second \"item\" text"</string>
   <string name="morphe_music_discord_rpc_templates_category_title">متن</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_title">انیمیشن نرم کلمات همگام‌سازی شده</string>
   <string name="morphe_music_lyrics_word_smooth_sweep_summary">هر کلمه را با یک حرکت نرم، درخشش و کمی بالا بردن صدا هنگام خواندن، هایلایت می‌کند. برای صرفه‌جویی در مصرف باتری یا برای پر کردن دقیق صدا در دستگاه‌های کندتر، آن را خاموش کنید.</string>
-  <!-- misc.spotify.openSpotifyLinksPatch -->
+  <!-- misc.musiclinks.openMusicLinksPatch -->
   <!-- Name of the share target in the system share sheet. -->
-  <string name="morphe_music_open_spotify_links_share_label">پخش در YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_searching">در حال جستجو در YouTube Music</string>
-  <string name="morphe_music_open_spotify_links_not_found">در YouTube Music یافت نشد</string>
-  <string name="morphe_music_open_spotify_links_no_link">هیچ لینک Spotify یافت نشد</string>
+  <string name="morphe_music_open_music_links_share_label">پخش در YouTube Music</string>
+  <string name="morphe_music_open_music_links_searching">در حال جستجو در YouTube Music</string>
+  <string name="morphe_music_open_music_links_not_found">در YouTube Music یافت نشد</string>
+  <string name="morphe_music_open_music_links_no_link">هیچ لینکی برای Spotify، Apple Music یا Deezer یافت نشد</string>
 </resources>
